@@ -1,0 +1,168 @@
+:root {
+  color: #101218;
+  background: #f5f2ed;
+  --ink: #101218;
+  --paper: #f5f2ed;
+  --coral: #ff6655;
+  --lilac: #c7b9f8;
+}
+
+::selection { background: #c7b9f8; color: #101218; }
+:focus-visible { outline-color: #ff6655; }
+.wrap { width: min(100% - 80px, 1320px); }
+.section-pad { padding-block: 120px; }
+h1, h2, h3 { font-family: "Space Grotesk", sans-serif; font-weight: 700; }
+h2 { font-size: 64px; line-height: 1.05; }
+h1 em, h2 em { font-style: normal; font-weight: inherit; }
+.eyebrow { color: #594581; letter-spacing: 0; font-size: 11px; }
+.eyebrow span { background: #ff6655; width: 26px; height: 3px; }
+.eyebrow--light { color: #f5f2ed; }
+.button { min-height: 55px; border-radius: 999px; font-size: 12px; letter-spacing: 0; }
+.button--dark, .button--light { background: #ff6655; color: #101218; }
+.button--dark:not(:disabled):hover, .button--light:not(:disabled):hover { background: #ff8678; }
+.button:disabled { opacity: .8; }
+.site-header { background: #f5f2ed; }
+.brand { color: #101218; gap: 5px; }
+.brand__name { font-family: "Space Grotesk", sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 0; }
+.brand__name span { font-weight: 700; }
+.brand__sub { color: #655b70; letter-spacing: 1px; font-size: 8px; }
+.brand--light { color: #f5f2ed; }
+.brand--light .brand__sub { color: #c7b9f8; }
+.desktop-nav { font-size: 12px; }
+.desktop-nav a:hover, .mobile-nav-link:hover { color: #a63c32; }
+.header-cta { min-height: 44px; }
+
+.hero { min-height: 640px; height: min(740px, calc(100svh - 120px)); }
+.hero__image { object-position: center 45%; }
+.hero__shade { background: linear-gradient(90deg, rgba(16,18,24,.92) 0%, rgba(16,18,24,.68) 37%, rgba(16,18,24,.08) 80%), linear-gradient(0deg, rgba(16,18,24,.38), transparent 35%); }
+.hero__copy { max-width: 720px; }
+.hero h1 { font-size: 88px; line-height: .98; margin: 24px 0; }
+.hero h1 em { color: #c7b9f8; }
+.hero__description { max-width: 470px; font-size: 15px; line-height: 1.8; }
+.hero__micro { font-size: 11px; }
+.hero__bottom { font-weight: 700; letter-spacing: .5px; }
+.intro, .founding { background: #f5f2ed; }
+.intro__body, .section-heading > p, .founding__description { color: #55545b; font-size: 14px; }
+.intro__signature { font-family: "Space Grotesk", sans-serif; font-size: 20px; font-style: normal; font-weight: 600; color: #6a518e; line-height: 1.4; }
+.experiences { background: #eae5e0; }
+.section-heading > p { max-width: 390px; }
+.experience-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 26px; }
+.experience-card__image { height: auto; aspect-ratio: 1.5; border-radius: 8px; background: #d3c7c4; }
+.experience-card__image span { font-family: "Space Grotesk", sans-serif; font-style: normal; font-size: 14px; font-weight: 600; }
+.experience-card:nth-child(1) img { object-position: center; }
+.experience-card:nth-child(2) img { object-position: center 40%; }
+.experience-card:nth-child(3) img { object-position: center 42%; }
+.experience-card:nth-child(4) img { object-position: center; }
+.experience-card__title { align-items: baseline; margin-top: 20px; }
+.experience-card__title span { color: #a24238; font-weight: 700; }
+.experience-card h3 { font-size: 25px; line-height: 1.15; }
+.experience-card > p { color: #55545b; font-size: 13px; max-width: 460px; }
+.image-note { color: #605c62; font-size: 11px; }
+.how { background: #101218; color: #f5f2ed; }
+.how__intro > p:not(.eyebrow), .step p { color: #d1cdd4; }
+.step__number { font-family: "Space Grotesk", sans-serif; color: #c7b9f8; font-size: 18px; font-weight: 700; }
+.step h3 { font-size: 21px; }
+.step__arrow { color: #ff8678; }
+.founding__mark { border-color: #c7b9f8; color: #101218; font-family: "Space Grotesk", sans-serif; font-weight: 700; }
+.founding__mark span { color: #e15446; }
+.founding__micro { color: #625e65; }
+.faq { background: #eae5e0; }
+.faq__intro, .faq__list details p { color: #55545b; }
+.faq__list details { border-color: #c8c0c3; }
+.faq__list details:last-child { border-color: #c8c0c3; }
+.faq__list summary svg { color: #a24238; }
+.closing { background: #c7b9f8; color: #101218; }
+.closing .eyebrow, .closing p:not(.eyebrow) { color: #292330; }
+.footer { background: #101218; color: #d1cdd4; }
+.footer svg { color: #c7b9f8; }
+
+@media (max-width: 900px) {
+  .wrap { width: calc(100% - 48px); }
+  .section-pad { padding-block: 90px; }
+  h2 { font-size: 52px; }
+  .hero h1 { font-size: 72px; }
+  .experience-card__image { height: auto; }
+}
+
+@media (max-width: 650px) {
+  .wrap { width: calc(100% - 40px); }
+  .section-pad { padding-block: 76px; }
+  .site-header { height: 68px; }
+  .brand__name { font-size: 18px; }
+  .brand__sub { font-size: 7px; }
+  .hero { height: auto; min-height: 700px; min-height: min(760px, calc(100svh - 68px)); }
+  .hero__image { object-position: 53% center; }
+  .hero__shade { background: linear-gradient(0deg, rgba(16,18,24,.97) 0%, rgba(16,18,24,.82) 37%, rgba(16,18,24,.08) 82%), linear-gradient(90deg, rgba(16,18,24,.2), transparent); }
+  .hero__content { min-height: inherit; align-items: flex-end; }
+  .hero__copy { padding: 220px 0 58px; }
+  .hero h1 { font-size: 49px; line-height: .99; margin: 18px 0; }
+  .hero__description { font-size: 13px; line-height: 1.7; }
+  .hero__actions { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 20px; }
+  .hero__actions .button { width: auto; max-width: none; }
+  .hero__micro { font-size: 10px; margin-top: 16px; }
+  .hero__bottom { bottom: 17px; font-size: 8px; }
+  h2 { font-size: 39px; line-height: 1.08; }
+  .intro__body { font-size: 13px; }
+  .intro__signature { font-size: 18px; }
+  .experience-grid { grid-template-columns: 1fr; gap: 34px; }
+  .experience-card__image { height: auto; aspect-ratio: 1.22; }
+  .experience-card h3 { font-size: 23px; }
+  .experience-card > p { font-size: 13px; }
+  .how h2 { max-width: 440px; }
+  .step h3 { font-size: 20px; }
+  .mobile-join { background: #f5f2ed; }
+  .mobile-join span { color: #534e55; }
+}
+
+@media (max-width: 380px) {
+  .hero h1 { font-size: 44px; }
+  .hero__copy { padding-top: 200px; }
+  h2 { font-size: 36px; }
+}
+
+.brand { flex: 0 0 auto; width: 220px; }
+.brand img { width: 100%; height: auto; }
+.desktop-nav { font-size: 16px; gap: 30px; }
+.button { font-size: 17px; min-height: 52px; }
+.text-link, .mobile-nav-link { font-size: 15px; }
+.eyebrow, .hero__bottom, .experience-card__title span { font-size: 14px; }
+.hero h1 { font-size: 88px; line-height: 1.05; }
+.hero__description { max-width: 550px; font-size: 20px; line-height: 1.55; }
+.hero__micro, .founding__micro, .image-note { font-size: 14px; line-height: 1.6; }
+.intro__body, .section-heading > p, .founding__description, .how__intro > p:not(.eyebrow), .faq__intro, .closing p:not(.eyebrow) { font-size: 18px; line-height: 1.65; }
+.section-heading > p { max-width: 470px; }
+.intro__body { padding-top: 36px; }
+.experience-card h3 { font-size: 27px; line-height: 1.2; }
+.experience-card > p, .step p { font-size: 17px; line-height: 1.65; }
+.experience-card__image span { font-size: 16px; max-width: calc(100% - 48px); }
+.faq__list summary { font-size: 17px; }
+.faq__list details p { font-size: 18px; line-height: 1.65; }
+.footer p, .footer__inner > span { font-size: 16px; }
+.hero__bottom { letter-spacing: 0; }
+
+@media (max-width: 900px) {
+  .desktop-nav, .header-cta { display: none; }
+  .mobile-nav-link { display: flex; align-items: center; gap: 8px; font-weight: 700; }
+}
+
+@media (max-width: 650px) {
+  .brand { width: 180px; }
+  .button { font-size: 16px; }
+  .hero { min-height: 740px; height: auto; }
+  .hero__copy { padding: 220px 0 80px; }
+  .hero h1 { font-size: 48px; line-height: 1.05; }
+  .hero__description { font-size: 18px; line-height: 1.5; }
+  .hero__micro { max-width: 360px; font-size: 14px; }
+  .intro__body, .section-heading > p, .founding__description, .how__intro > p:not(.eyebrow), .faq__intro, .closing p:not(.eyebrow) { font-size: 17px; }
+  .intro__body { padding-top: 0; }
+  .experience-card h3 { font-size: 24px; }
+  .experience-card > p, .step p { font-size: 16px; }
+  .faq__list details p { font-size: 17px; }
+  .footer p, .footer__inner > span { font-size: 15px; }
+  .hero__bottom { font-size: 12px; }
+}
+
+@media (max-width: 380px) {
+  .brand { width: 165px; }
+  .hero h1 { font-size: 43px; }
+}
