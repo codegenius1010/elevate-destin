@@ -1,8 +1,12 @@
 import React from 'react'
 import { createRoot } from 'react-dom/client'
-import { ArrowDown, ArrowRight, Instagram, Plus } from 'lucide-react'
+import { ArrowDown, ArrowRight, Camera, Gift, Instagram, Plus, Users } from 'lucide-react'
+import { Brand, DmButton, EVENT, EVENT_PAGE_URL, EVENT_PILLARS, INSTAGRAM_PROFILE_URL } from './shared.jsx'
 import './styles.css'
 import './refresh.css'
+import './event.css'
+
+const PILLAR_ICONS = { users: Users, camera: Camera, gift: Gift }
 
 // Update this URL if the Instagram group invitation changes.
 const INSTAGRAM_GROUP_INVITE_URL = 'https://ig.me/j/ENzCLTbCvCcuTiFY/'
@@ -53,7 +57,8 @@ const faqs = [
 	['Is Elevate Destin for men and women?', "Yes. It's a mixed social community for adults who enjoy connecting with others and trying new experiences."],
 	['Where will events take place?', 'Experiences will be centered around Destin, 30A, and nearby Emerald Coast communities. Specific locations will be shared when gatherings are announced.'],
 	['How do I hear about events?', 'Join the Instagram community to stay in the loop about upcoming opportunities to get together.'],
-	['Do events cost anything?', 'Any event-specific cost, if applicable, will be communicated before you decide to attend.'],
+	['Do events cost anything?', `Our first event, ${EVENT.name}, is free and invite only. Just DM “${EVENT.keyword}” to get on the list. If a future event has a cost, we’ll share it up front before you decide to attend.`],
+	['Can I come to an event alone?', 'Yes, and plenty of people will. Our events are built for meeting new people, so coming solo is completely normal.'],
 ]
 
 function JoinButton({ children = 'Join the Community', variant = 'dark', className = '' }) {
@@ -70,18 +75,15 @@ function JoinButton({ children = 'Join the Community', variant = 'dark', classNa
 	)
 }
 
-function Brand({ light = false }) {
-	return <a className={`brand ${light ? 'brand--light' : ''}`} href="#top" aria-label="Elevate Destin home"><img src={light ? '/images/logo-dark.svg' : '/images/logo-light.svg'} alt="" width="920" height="190" /></a>
-}
-
 function App() {
 	return (
 		<>
+			<a className="announce" href={EVENT_PAGE_URL}><strong>{EVENT.name}</strong> · {EVENT.tagline}<em className="announce__extra"> · Free & invite only</em><span>Get the details →</span></a>
 			<header className="site-header" id="top">
 				<div className="header-inner wrap">
 					<Brand />
 					<nav className="desktop-nav" aria-label="Main navigation">
-						<a href="#experience">The Experience</a><a href="#how-it-works">How It Works</a><a href="#faq">FAQ</a>
+						<a href={EVENT_PAGE_URL}>{EVENT.name}</a><a href="#experience">The Experience</a><a href="#how-it-works">How It Works</a><a href="#faq">FAQ</a>
 					</nav>
 					<JoinButton className="header-cta" />
 					<a className="mobile-nav-link" href="#experience">Explore <ArrowDown size={14} aria-hidden="true" /></a>
@@ -89,21 +91,36 @@ function App() {
 			</header>
 
 			<main>
-				<section className="hero" aria-labelledby="hero-title">
-					{/* Replace concept imagery with genuine event photography when available. */}
-					<img className="hero__image" src="/images/hero-social.webp" alt="Concept illustration of friends socializing at a rooftop gathering overlooking a marina" fetchPriority="high" />
+				<section className="hero hero--event" aria-labelledby="hero-title">
+					{/* Featured event hero: swap back to the evergreen hero after The White Social. */}
+					<img className="hero__image" src="/images/white-party.webp" alt="Concept illustration of friends dressed in white laughing together at an evening party" fetchPriority="high" />
 					<div className="hero__shade" />
 					<div className="hero__content wrap">
 						<div className="hero__copy">
-							<p className="eyebrow eyebrow--light"><span /> DESTIN · 30A · THE EMERALD COAST</p>
-							<h1 id="hero-title">Good people.<br /><em>Better plans.</em></h1>
-							<p className="hero__description">Meet new people. Make real friends. Find your next favorite night out. Elevate Destin brings together good company and memorable experiences across the Emerald Coast.</p>
-							<div className="hero__actions"><JoinButton variant="light" /><a className="text-link text-link--light" href="#experience">Explore the Experience <ArrowDown size={16} aria-hidden="true" /></a></div>
-							<p className="hero__micro">A welcoming social community for men and women who love getting out and making connections.</p>
-							{!INSTAGRAM_GROUP_INVITE_URL && <p className="invite-notice invite-notice--light">Community invitation coming soon.</p>}
+							<p className="eyebrow eyebrow--light"><span /> OUR FIRST EVENT · {EVENT.when.toUpperCase()}</p>
+							<h1 id="hero-title">{EVENT.name}</h1>
+							<p className="ws-script">{EVENT.tagline}</p>
+							<p className="hero__description">An all-white holiday night out in Destin. Meet new people, get professional photos, and help local kids this season. Free and invite only.</p>
+							<div className="hero__actions"><DmButton variant="light" event="dm_white_click_home" /><a className="text-link text-link--light" href={EVENT_PAGE_URL}>See the details <ArrowRight size={16} aria-hidden="true" /></a></div>
+							<p className="hero__micro">Elevate Destin is a social community for men and women on the Emerald Coast. Good people. Better plans.</p>
 						</div>
 					</div>
-					<div className="hero__bottom wrap"><span>GOOD PEOPLE. GOOD PLACES.</span><span>THE EMERALD COAST, FLORIDA</span></div>
+					<div className="hero__bottom wrap"><span>GOOD PEOPLE. BETTER PLANS.</span><span>DESTIN · 30A · THE EMERALD COAST</span></div>
+				</section>
+
+				<section className="upnext section-pad" aria-labelledby="upnext-title">
+					<div className="wrap upnext__grid">
+						<div>
+							<p className="eyebrow"><span /> UP NEXT</p>
+							<h2 id="upnext-title">Dress in white.<br /><em>Do some good.</em></h2>
+							<p className="upnext__lede">{EVENT.name} is our first gathering: a dressed-up holiday social with a purpose. Come solo or bring friends. We’ll handle the introductions.</p>
+							<ul className="upnext__pillars">
+								{EVENT_PILLARS.map(({ icon, title, text }) => { const Icon = PILLAR_ICONS[icon]; return <li key={title}><Icon size={28} strokeWidth={1.5} aria-hidden="true" /><div><strong>{title}</strong><span>{text}</span></div></li> })}
+							</ul>
+							<div className="upnext__actions"><DmButton event="dm_white_click_upnext" /><a className="text-link" href={EVENT_PAGE_URL}>Event details <ArrowRight size={16} aria-hidden="true" /></a></div>
+						</div>
+						<a className="upnext__flyer" href={EVENT_PAGE_URL} aria-label={`${EVENT.name} event details`}><img src="/images/white-social-invite.webp" alt={`${EVENT.name} flyer: ${EVENT.tagline}`} loading="lazy" width="1199" height="1312" /></a>
+					</div>
 				</section>
 
 				<section className="intro section-pad" id="experience">
@@ -123,7 +140,7 @@ function App() {
 								<p>{experience.description}</p>
 							</article>)}
 						</div>
-						<p className="image-note">Concept imagery and experiences we're exploring, not scheduled events.</p>
+						<p className="image-note">Concept imagery of experiences we're planning. First up: <a href={EVENT_PAGE_URL}><u>{EVENT.name}</u></a>.</p>
 					</div>
 				</section>
 
@@ -133,14 +150,14 @@ function App() {
 					</div>
 				</section>
 
-				<section className="founding section-pad"><div className="wrap founding__inner"><div className="founding__mark" aria-hidden="true">E<span>✳</span>D</div><p className="eyebrow"><span /> A NOTE FROM ELEVATE DESTIN</p><h2>Be part of what <em>we're creating.</em></h2><p className="founding__description">Elevate Destin is growing from the ground up. If you're looking for more connection, more experiences, and more reasons to get out and enjoy the Emerald Coast, we'd love to have you join us.</p><JoinButton>Get Invited</JoinButton><p className="founding__micro">We're building our first gatherings now. Details will be shared with the community.</p></div></section>
+				<section className="founding section-pad"><div className="wrap founding__inner"><div className="founding__mark" aria-hidden="true">E<span>✳</span>D</div><p className="eyebrow"><span /> A NOTE FROM ELEVATE DESTIN</p><h2>Be part of what <em>we're creating.</em></h2><p className="founding__description">Elevate Destin is growing from the ground up. If you're looking for more connection, more experiences, and more reasons to get out and enjoy the Emerald Coast, we'd love to have you join us.</p><JoinButton>Get Invited</JoinButton><p className="founding__micro">Our first gathering, <a href={EVENT_PAGE_URL}><u>{EVENT.name}</u></a>, is happening {EVENT.when.toLowerCase()}.</p></div></section>
 
 				<section className="faq section-pad" id="faq"><div className="wrap faq__grid"><div><p className="eyebrow"><span /> THE DETAILS</p><h2>A few things<br /><em>you might ask.</em></h2><p className="faq__intro">Everything starts with a little conversation.</p></div><div className="faq__list">{faqs.map(([question, answer]) => <details key={question}><summary>{question}<Plus size={19} aria-hidden="true" /></summary><p>{answer}</p></details>)}</div></div></section>
 
 				<section className="closing"><div className="wrap closing__inner"><p className="eyebrow eyebrow--light"><span /> YOUR INVITATION IS HERE</p><h2>Your next great connection <em>starts here.</em></h2><p>More friendships. More experiences. More reasons to love where you live.</p><JoinButton variant="light">Join Elevate Destin</JoinButton></div></section>
 			</main>
-			<footer className="footer"><div className="wrap footer__inner"><Brand light /><p>Elevate Destin · Destin & the Emerald Coast</p><span>© 2026 Elevate Destin</span><Instagram size={19} aria-hidden="true" /></div></footer>
-			<div className="mobile-join"><JoinButton variant="dark" />{!INSTAGRAM_GROUP_INVITE_URL && <span>Invitation coming soon</span>}</div>
+			<footer className="footer"><div className="wrap footer__inner"><Brand light /><p>Elevate Destin · Destin & the Emerald Coast</p><span>© 2026 Elevate Destin</span><a href={INSTAGRAM_PROFILE_URL} target="_blank" rel="noopener noreferrer" aria-label="Elevate Destin on Instagram"><Instagram size={19} aria-hidden="true" /></a></div></footer>
+			<div className="mobile-join"><DmButton event="dm_white_click_sticky" /></div>
 		</>
 	)
 }
