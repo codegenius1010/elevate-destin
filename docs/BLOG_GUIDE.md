@@ -37,6 +37,8 @@ imageAlt: "Couple at The White Social in Destin"   # optional; defaults to the p
 sources:
   - https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park
 factCheckedAt: 2027-01-08
+related:                                # optional; up to 3 published post slugs shown as related posts
+  - romantic-restaurants-in-destin
 ---
 
 Open with the answer in the first paragraph, and use the primary keyword there.
@@ -78,7 +80,7 @@ Warnings (not blocking): title over 60 characters, keyword missing from the desc
 - A `<title>`, meta description, canonical URL, and Open Graph and Twitter tags.
 - `BlogPosting` and `BreadcrumbList` JSON-LD, plus `FAQPage` when it has an FAQ section.
 - A sitemap entry with `lastmod` taken from `updated`.
-- A table of contents, a call-to-action box for its cluster, a sources list, and three related posts.
+- A table of contents, a call-to-action box for its cluster, a sources list, and three related posts (the `related` list first, then posts from the same cluster). When you publish a post, add it to the `related` list of one or two older posts so it gets links from them.
 - Prerendered HTML. Article text is not included in the JavaScript bundle, so the site stays fast as the blog grows.
 
 ## Editing by hand
