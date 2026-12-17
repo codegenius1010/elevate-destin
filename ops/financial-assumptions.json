@@ -1,0 +1,20 @@
+{
+	"_note": "Owner-only internal planning assumptions. Provisional owner-supplied contribution estimates per reservation, NOT verified net-profit figures. Never import into src/ or public/.",
+	"currency": "USD",
+	"contributionEstimatePerReservation": {
+		"fire-and-ice": 257,
+		"signature-evening": 431,
+		"boudoir-night:essentials": 1013,
+		"boudoir-night:collection": 1401,
+		"boudoir-night:luxe": 1736
+	},
+	"costInputs": {
+		"charcuterieAndStrawberriesPerReservation": null,
+		"consumablesPerReservation": null,
+		"photographyFulfillment": null,
+		"paymentProcessingRate": null,
+		"monthlyAdvertising": null,
+		"monthlyInsurance": null,
+		"monthlyOverhead": null
+	}
+}

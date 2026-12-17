@@ -1,0 +1,18 @@
+{
+	"_note": "Owner-only. Not part of the website build output. Set a gate to true only with documentation (who confirmed, when, reference). Live booking or payments stay disabled until every gate is true.",
+	"gates": {
+		"floridaDohSpaRequirements": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"cityOfDestinZoningHomeBusiness": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"hoaNeighborhoodRestrictions": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"liabilityInsurancePayingGuests": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"alcoholFoodOccupancyReview": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"spaMaintenanceSanitationSafety": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"coldPlungeInstalledTested": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"projectorAndLedCandleSetup": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"paymentProcessingConfiguredTested": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"bookingTermsAndWaiversApproved": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"guestAccessPrivacyEmergencyProcedures": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"boudoirNightDurationAndAddOnTiming": { "confirmed": false, "by": null, "date": null, "reference": null },
+		"giftCardTermsReviewed": { "confirmed": false, "by": null, "date": null, "reference": null }
+	}
+}

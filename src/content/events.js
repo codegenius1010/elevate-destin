@@ -1,0 +1,97 @@
+// Events. See docs/CONTENT_MANAGEMENT_GUIDE.md for every field.
+//
+// status: 'draft' (never rendered in production, not in the sitemap) | 'published'
+// An event is "past" once its date is before the build date, so it moves from
+// Upcoming to Past Events automatically on the next build; its page becomes a recap.
+//
+// PRIVACY: for location.visibility 'private', never add an address. The content
+// validator fails the build if you do. Content files ship to the browser.
+
+export const events = [
+	{
+		slug: 'new-years-eve-2026',
+		status: 'published',
+		title: "New Year's Eve at Elevate",
+		shortTitle: "New Year's Eve",
+		kicker: 'Up next',
+		date: '2026-12-31',
+		time: null, // e.g. '8:00 PM – 1:00 AM' once confirmed
+		introHeading: ['Ring in the new year', 'with us.'],
+		summary: "Ring in 2027 with the Elevate Destin community at an intimate New Year's Eve house party.",
+		description: [
+			"We're closing out our first year the best way we know how: good people, good music, and a countdown to midnight together.",
+			'This one is a private house party, so the details go to our community first. Join the Instagram community to hear when invitations open.',
+		],
+		location: {
+			visibility: 'private',
+			publicLabel: 'Private residence on the Emerald Coast',
+			note: 'The address is shared only with invited guests.',
+		},
+		// Planned experience. Shown as "what we're planning" until confirmed is set to true.
+		highlights: {
+			confirmed: false,
+			items: ['Ambient LED and outdoor lighting', 'Firepit', 'Hot tub', 'Music', 'Midnight celebration'],
+		},
+		rsvpUrl: null, // Do not add until RSVPs are actually open.
+		cover: null, // Add NYE artwork once it exists. Don't reuse photos from other events as if they were from this one.
+		gallery: null,
+		videos: [],
+		sponsors: [],
+		entertainment: [],
+		photographer: null,
+		impact: null,
+		related: ['white-social-2026'],
+	},
+	{
+		slug: 'white-social-2026',
+		status: 'published',
+		title: 'The White Social',
+		shortTitle: 'The White Social',
+		kicker: 'Our first event',
+		tagline: 'A Night for a Cause',
+		date: '2026-12-12',
+		time: null,
+		introHeading: ['Good people. Good cause.', 'One great night.'],
+		summary: "Our first event: an all-white holiday social at Harry T's Lighthouse in Destin that brought people together and collected toys for local kids.",
+		description: [
+			"On December 12, 2026, Elevate Destin hosted its very first event. Guests dressed in white, came solo or with friends, and filled Harry T's Lighthouse in Destin for a night of music, conversation, and new connections.",
+			'The White Social was a holiday social with a purpose. Guests brought new toys for children supported by the Emerald Coast Children’s Advocacy Center, so a great night out also did some good.',
+		],
+		recapIntro: 'Here is how our first night came together, captured by Breanne Ponack Photography.',
+		location: {
+			visibility: 'public',
+			venue: "Harry T's Lighthouse",
+			city: 'Destin',
+			region: 'FL',
+			country: 'US',
+			address: null, // Venue street address is optional; add it only if you want it shown.
+		},
+		highlights: {
+			confirmed: true,
+			items: [
+				'An all-white dress code, from dressed-up to coastal casual',
+				'DJ sets from IZECK and OCTAVIO',
+				'Professional photos by Breanne Ponack Photography',
+				'A holiday toy drive for local kids',
+			],
+		},
+		rsvpUrl: null,
+		cover: { image: 'ws-10' },
+		gallery: 'white-social-2026',
+		videos: ['ws-highlight-reel', 'ws-dance-floor'],
+		// Add verified sponsors only, with documented approval:
+		// { name, url, logo: '/media/events/white-social-2026/sponsors/<file>', approved: true }
+		sponsors: [],
+		entertainment: [
+			{ name: 'IZECK', role: 'DJ', url: null },
+			{ name: 'OCTAVIO', role: 'DJ', url: null },
+		],
+		photographer: {
+			name: 'Breanne Ponack Photography',
+			instagram: 'breanneponackphotography',
+			url: 'https://www.instagram.com/breanneponackphotography/',
+		},
+		impact: 'eccac-toy-drive-2026',
+		related: ['new-years-eve-2026'],
+	},
+]

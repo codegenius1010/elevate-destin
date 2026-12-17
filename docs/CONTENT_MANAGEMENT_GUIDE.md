@@ -1,0 +1,73 @@
+# Content Management Guide
+
+All site content lives in plain JavaScript files in `src/content/`. You don't need a CMS. To publish, edit a file, run `npm run check`, and deploy `dist/`.
+
+The build validates content (`src/content/schema.js`). When something is wrong, it stops with a message that names the file and field, for example `events[white-social-2026].gallery[3]: media "ws-99" not found`. Warnings are printed but don't stop the build.
+
+## Statuses
+
+| Status | Meaning |
+| --- | --- |
+| `draft` | Not built in production. Viewable in `npm run dev` by adding `?preview` to the URL. Never in the sitemap or navigation. |
+| `published` | Live, and listed in the sitemap. |
+| `coming-soon` | (Services, podcast, Date Nights) The page is live but explains that the offering isn't available yet. No prices or booking. |
+
+## Events (`src/content/events.js`)
+
+Each event has a `slug`, which becomes `/events/<slug>/`, along with `status`, `date` (`YYYY-MM-DD`), `title`, `summary`, and `location`.
+
+- **Upcoming or past is automatic.** Events dated today or later (Central time) count as upcoming. After the date passes, the next build moves the event into the recap layout. Rebuild after each event.
+- **Private locations.** For house parties and private homes, use:
+  ```js
+  location: { visibility: 'private', publicLabel: 'Private residence in Destin', note: 'Address shared with confirmed guests.' }
+  ```
+  Validation rejects any other key, such as an address or coordinates, on a private location. Private events also get no `Event` structured data, so a location never leaks to search engines.
+- **Unconfirmed details.** Set `highlights.confirmed: false` until the details are final. The page then shows only "details to be announced."
+- **Recap fields:** `cover`, `gallery` (media ids), `videos`, `credits` (DJs, photographer), `sponsors`, and `impact` (an initiative id).
+- **Sponsors** only appear with `approved: true`. Set it only once you have written approval, and keep that approval on file. Never list a business that hasn't agreed.
+
+## Community impact (`initiatives.js`)
+
+Record only what is documented. `outcomes` (such as toys collected or dollars raised) stays empty until a count is confirmed. Add delivery photos only after you have permission from the recipient organization.
+
+## Podcast (`podcast.js`, `site.js → podcastSettings`)
+
+- Change the show name, hosts, and platform links in `podcastSettings`. The site updates everywhere.
+- Add episodes to `episodes` using the schema documented in that file. An episode needs a title, a date, at least a short summary, and either a YouTube id or an audio URL. Link a business with `business.profile` (its spotlight slug).
+
+## Local spotlight (`businesses.js`)
+
+Add a business only after the interview or feature has actually happened and the owner has approved the text. Each profile needs a real story (at least 400 characters), the category, and the website or Instagram the owner wants linked. `/local-spotlight/` stays `noindex` until the first business is published.
+
+## Business services (`services.js`)
+
+Services list outcomes, not prices. Validation rejects dollar amounts and phrases like "starting at" in service copy, because no pricing has been approved. Merchant services stay `coming-soon`, with no claims about savings, rates, commissions, or the Beacon relationship, until those are verified in writing.
+
+## Forms (`forms.js`)
+
+Each form defines its fields, required flags, and analytics events. Every submission includes:
+
+- `form`
+- `segment`: `podcast-guests`, `business-prospects`, `partners`, or `date-nights`
+- `page`
+- UTM data
+- `submittedAt`
+
+Use `segment` to route submissions in your CRM, such as GoHighLevel. Keep the Date Nights segment out of general marketing automations.
+
+## Date Nights (`date-nights.js`)
+
+See [DATE_NIGHT_EXPERIENCE_PLAN.md](DATE_NIGHT_EXPERIENCE_PLAN.md). The short version:
+
+- `dateNights.bookingMode` controls the division: `draft`, `coming-soon`, `waitlist`, or `live`. It is `coming-soon` today.
+- A package can only be `live` when the booking mode is `live`, its duration is set, every amenity it includes is approved, and every launch gate in `ops/launch-readiness.json` is confirmed. The build enforces each of these.
+- This file is public. Validation rejects any key that looks private, such as `address`, `arrival…`, `accessCode`, `lat`/`lng`, `custody…`, `cost…`, `margin…`, or `contribution…`. Private data belongs in `ops/` or in the booking system.
+- Guides (`guides`) publish only when at least 6 third-party entries each have `verifiedAt` and `source` filled in.
+
+## Previewing
+
+```sh
+npm run dev                                 # drafts visible with ?preview
+BUILD_DATE=2027-01-02 npm run build         # see the site as of a date
+npm run check                               # what CI should run
+```
