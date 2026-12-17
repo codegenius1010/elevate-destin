@@ -1,0 +1,5 @@
+# Netlify / Cloudflare Pages redirects. Other hosts fall back to the prerendered
+# meta-refresh page at /white-social/ (see docs/SEO_AND_ANALYTICS.md).
+/white-social              /events/white-social-2026/  301
+/white-social/             /events/white-social-2026/  301
+/white-social/index.html   /events/white-social-2026/  301
