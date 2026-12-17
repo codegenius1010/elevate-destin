@@ -122,6 +122,7 @@ export function validateContent(content) {
 	}
 
 	if (content.dateNights) validateDateNights(content.dateNights, err, warn)
+	if (content.blog) validateBlog(content.blog, media, err, warn)
 
 	return { errors, warnings }
 }
@@ -174,4 +175,65 @@ function validateDateNights(dn, err, warn) {
 		for (const e of entries) if (!e.verifiedAt || !e.source) err(`guides/${g.slug}/${e.name}`, 'each entry needs verifiedAt and source')
 	}
 	if (!dn.settings.photographyPartner.url) warn('dateNights', 'Second Skin Boudoir URL is not set; partner links are hidden')
+}
+
+// ── Blog ──
+// Publishing bar for articles: real depth, a clear target keyword, internal links to the
+// offerings, and checked facts. Internal links are also checked against real routes at build time.
+const STOP = new Set(['a', 'an', 'and', 'the', 'in', 'of', 'for', 'to', 'on', 'at', 'with', 'fl', 'florida'])
+const tokens = (s) => String(s ?? '').toLowerCase().replace(/['\u2019]/g, '').split(/[^a-z0-9]+/)
+const keywordWords = (k) => tokens(k).filter((w) => w && !STOP.has(w))
+const stem = (w) => w.replace(/(ies|es|s)$/, '')
+const covers = (haystack, keyword) => {
+	const words = new Set(tokens(haystack).map(stem))
+	return keywordWords(keyword).every((w) => words.has(stem(w)))
+}
+export const BLOG_RULES = { minWords: 900, minSections: 3, minInternalLinks: 3, titleMax: 70, titleWarn: 60, descMin: 70, descMax: 170 }
+
+function validateBlog(blog, media, err, warn) {
+	const clusters = new Set(blog.clusters.map((c) => c.id))
+	const seen = new Set()
+	const keywords = new Map()
+	for (const p of blog.posts) {
+		const where = `blog/${p.slug}`
+		if (!SLUG.test(p.slug ?? '')) err(where, 'slug (the file name) must be lowercase-with-hyphens')
+		if (seen.has(p.slug)) err(where, 'duplicate slug')
+		seen.add(p.slug)
+		if (!STATUSES.includes(p.status)) err(where, `status must be one of ${STATUSES.join(', ')}`)
+		if (!clusters.has(p.cluster)) err(where, `cluster must be one of ${[...clusters].join(', ')}`)
+		if (!clusters.has(p.cta)) err(where, `cta must be one of ${[...clusters].join(', ')}`)
+		if (p.status !== 'published') continue
+
+		const title = p.seoTitle ?? p.title
+		if (!text(p.title)) err(where, 'title is required')
+		else if (title.length > BLOG_RULES.titleMax) err(where, `SEO title is ${title.length} characters; keep it under ${BLOG_RULES.titleMax} (set seoTitle to shorten it)`)
+		else if (title.length > BLOG_RULES.titleWarn) warn(where, `SEO title is ${title.length} characters; Google usually shows about ${BLOG_RULES.titleWarn}`)
+		const dl = (p.description ?? '').length
+		if (dl < BLOG_RULES.descMin || dl > BLOG_RULES.descMax) err(where, `description is ${dl} characters; write ${BLOG_RULES.descMin}-${BLOG_RULES.descMax} (ideally 120-158)`)
+		if (!ISO_DATE.test(p.date ?? '')) err(where, 'date must be YYYY-MM-DD')
+		if (!ISO_DATE.test(p.updated ?? '') || p.updated < p.date) err(where, 'updated must be YYYY-MM-DD and not before date')
+
+		if (!text(p.primaryKeyword)) err(where, 'primaryKeyword is required (from seo/keyword-plan.json)')
+		else {
+			const k = p.primaryKeyword.toLowerCase()
+			if (keywords.has(k)) err(where, `primaryKeyword "${k}" is already targeted by ${keywords.get(k)}. Two posts on one keyword compete with each other; update that post instead`)
+			keywords.set(k, where)
+			if (!covers(title, k)) err(where, `the title must contain the primary keyword "${k}"`)
+			if (!covers(p.description, k)) warn(where, 'the description should contain the primary keyword')
+			if (!covers(p.excerpt, k)) warn(where, 'the first paragraph should mention the primary keyword')
+		}
+
+		if (p.h1Count) err(where, 'do not use "# " headings in the body; the title is the page\'s only H1')
+		if (p.wordCount < BLOG_RULES.minWords) err(where, `${p.wordCount} words is too thin to publish (needs at least ${BLOG_RULES.minWords} words of original writing)`)
+		if (p.toc.length < BLOG_RULES.minSections) err(where, `needs at least ${BLOG_RULES.minSections} "## " sections`)
+		if (p.internalLinks.length < BLOG_RULES.minInternalLinks) err(where, `needs at least ${BLOG_RULES.minInternalLinks} links to other pages on this site`)
+		const ctaHref = blog.clusters.find((c) => c.id === p.cta)?.cta.href.split('#')[0]
+		if (ctaHref && !p.internalLinks.includes(ctaHref)) warn(where, `link to ${ctaHref} in the body, not only in the closing call to action`)
+		if (!p.sources.length) err(where, 'sources must list where the facts came from (at least one URL)')
+		for (const src of p.sources) if (!/^https:\/\//.test(src)) err(where, `source "${src}" must be an https URL`)
+		if (!ISO_DATE.test(p.factCheckedAt ?? '')) err(where, 'factCheckedAt (YYYY-MM-DD) is required: the date names, hours, and details were verified')
+		if (p.image && !media[p.image]) err(where, `image "${p.image}" is not an approved, processed photo`)
+		if (p.image && !text(p.imageAlt) && !media[p.image]?.alt) err(where, 'imageAlt is required')
+		for (const f of p.faqs) if (!text(f.answer)) err(where, `FAQ "${f.question}" has no answer`)
+	}
 }

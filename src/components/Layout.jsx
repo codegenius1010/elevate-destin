@@ -24,7 +24,7 @@ function Header() {
 	useEffect(() => {
 		if (!open) return
 		const onKey = (e) => { if (e.key === 'Escape') { setOpen(false); toggleRef.current?.focus() } }
-		const onResize = () => { if (window.innerWidth > 1080) setOpen(false) }
+		const onResize = () => { if (window.innerWidth > 1240) setOpen(false) }
 		document.addEventListener('keydown', onKey)
 		window.addEventListener('resize', onResize)
 		document.documentElement.classList.add('menu-open')
@@ -108,6 +108,7 @@ function Footer() {
 								<li><a href="/podcast/">{content.podcast.name} podcast</a></li>
 								<li><a href="/podcast/become-a-guest/">Become a guest</a></li>
 								<li><a href="/local-spotlight/">Local Spotlight</a></li>
+								<li><a href="/blog/">Blog</a></li>
 							</ul>
 						</div>
 						<div>

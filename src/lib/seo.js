@@ -82,6 +82,7 @@ export function eventLd(site, event, image) {
 		},
 		image: image ? [abs(site, image)] : undefined,
 		organizer: { '@type': 'Organization', name: site.name, url: `${site.url}/` },
+		...(event.entertainment?.length ? { performer: event.entertainment.map((e) => ({ '@type': 'Person', name: e.name, ...(e.url ? { sameAs: e.url } : {}) })) } : {}),
 		url: `${site.url}/events/${event.slug}/`,
 	}
 }
@@ -138,3 +139,32 @@ export function localBusinessLd(site, b) {
 		sameAs: (b.socials ?? []).map((s) => s.url).filter(Boolean),
 	}
 }
+
+export function blogPostingLd(site, post, image) {
+	const url = `${site.url}/blog/${post.slug}/`
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'BlogPosting',
+		'@id': `${url}#article`,
+		mainEntityOfPage: url,
+		headline: post.title,
+		description: post.description,
+		datePublished: post.date,
+		dateModified: post.updated ?? post.date,
+		wordCount: post.wordCount,
+		keywords: [post.primaryKeyword, ...(post.secondaryKeywords ?? [])].filter(Boolean).join(', '),
+		articleSection: post.clusterLabel,
+		inLanguage: 'en-US',
+		...(image ? { image: [abs(site, image)] } : {}),
+		author: { '@type': 'Organization', name: post.author ?? site.name, url: `${site.url}/` },
+		publisher: { '@id': `${site.url}/#organization` },
+		isPartOf: { '@type': 'Blog', '@id': `${site.url}/blog/#blog`, name: `${site.name} Blog` },
+	}
+}
+
+/** FAQPage data. Google shows FAQ rich results only for some sites, but the markup still describes the page. */
+export const faqLd = (faqs) => !faqs?.length ? null : ({
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
+	mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+})

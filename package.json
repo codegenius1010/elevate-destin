@@ -4,12 +4,15 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-blog.mjs",
     "dev": "vite",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/prerender.mjs",
+    "build": "node scripts/build-blog.mjs && vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node scripts/prerender.mjs",
     "preview": "vite preview",
     "media": "node scripts/process-media.mjs",
     "test": "node --test \"tests/*.test.mjs\"",
-    "check": "npm run build && npm test"
+    "check": "npm run build && npm test",
+    "blog": "node scripts/build-blog.mjs",
+    "blog:next": "node scripts/blog-next.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.0",
@@ -21,6 +24,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
+    "marked": "^18.4.2",
     "sharp": "^0.35.6"
   }
 }

@@ -31,6 +31,11 @@ export const getInitiative = (content, id) => content.initiatives.find((i) => i.
 export const getEpisodes = (content, opts) => content.episodes.filter((e) => isPublished(e, opts)).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
 export const getBusinesses = (content, opts) => content.businesses.filter((b) => isPublished(b, opts))
 export const getServices = (content) => content.services.filter((s) => s.status !== 'hidden')
+/** Published posts whose date has arrived, newest first. A future date schedules a post. */
+export const getPosts = (content, now, opts = {}) => content.blog.posts
+	.filter((p) => isPublished(p, opts) && (opts.includeDrafts || p.date <= localDate(now)))
+	.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
+export const getCluster = (content, id) => content.blog.clusters.find((c) => c.id === id) ?? null
 export const categoryLabel = (content, id) => content.spotlightCategories.find((c) => c.id === id)?.label ?? id
 
 /** "Saturday, December 12, 2026", formatted identically on server and client. */

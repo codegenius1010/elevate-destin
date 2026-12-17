@@ -61,9 +61,11 @@ export function EventCard({ event }) {
 
 /** The next upcoming event, as a featured panel. */
 export function UpcomingFeature({ event, headingLevel: H = 'h3' }) {
+	const cover = useMedia(event.cover?.image)
 	return (
-		<article className="upcoming">
+		<article className={`upcoming${cover ? ' upcoming--media' : ''}`}>
 			<div className="upcoming__glow" aria-hidden="true" />
+			{cover && <div className="upcoming__media"><Picture media={cover} sizes="(max-width: 1000px) 100vw, 420px" alt="" /></div>}
 			<div className="upcoming__date"><DateBlock date={event.date} light /></div>
 			<div className="upcoming__body">
 				<p className="upcoming__kicker">{event.kicker ?? 'Up next'}</p>

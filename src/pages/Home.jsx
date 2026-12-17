@@ -73,7 +73,9 @@ export default function Home({ upcoming, recap, initiative, businesses, services
 								<h2 id="recap-title">{recap.title}: <em>our first night.</em></h2>
 								<p className="lede">{recap.description[0]}</p>
 								<ul className="checklist">{recap.highlights.items.map((h) => <li key={h}>{h}</li>)}</ul>
-								<p className="credit-line"><Camera size={16} aria-hidden="true" /> Photos by <a href={recap.photographer.url} target="_blank" rel="noopener noreferrer">{recap.photographer.name}</a> (@{recap.photographer.instagram}) · <Music size={16} aria-hidden="true" /> Music by {recap.entertainment.map((e) => e.name).join(' and ')}</p>
+								<p className="credit-line"><Camera size={16} aria-hidden="true" /> Photos by <a href={recap.photographer.url} target="_blank" rel="noopener noreferrer">{recap.photographer.name}</a> (@{recap.photographer.instagram}) · <Music size={16} aria-hidden="true" /> Music by {recap.entertainment.map((e, i) => (
+									<React.Fragment key={e.name}>{i > 0 && ' and '}{e.url ? <a href={e.url} target="_blank" rel="noopener noreferrer">{e.name}</a> : e.name}{e.instagram && ` (@${e.instagram})`}</React.Fragment>
+								))}</p>
 								<div className="actions">
 									<ButtonLink href={`/events/${recap.slug}/`} variant="ink">See the full recap</ButtonLink>
 								</div>

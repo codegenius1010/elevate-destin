@@ -7,13 +7,17 @@ import { episodes } from './podcast.js'
 import { businesses, spotlightCategories } from './businesses.js'
 import { services } from './services.js'
 import { forms } from './forms.js'
+import { blogClusters, posts } from './blog.js'
 import { dateNights, amenities, packages, addOns, availabilityTemplate, bookingTerms, occasions, campaigns, dateNightFaqs, guides } from './date-nights.js'
 import whiteSocialManifest from './media/white-social-2026.js'
 import whiteSocialGenerated from './media/generated/white-social-2026.js'
+import nyeManifest from './media/nye-2026.js'
+import nyeGenerated from './media/generated/nye-2026.js'
 
 // Register each media collection: [editorial manifest, generated dimensions].
 const mediaCollections = {
 	'white-social-2026': [whiteSocialManifest, whiteSocialGenerated],
+	'nye-2026': [nyeManifest, nyeGenerated],
 }
 
 export function buildMedia(collections) {
@@ -41,6 +45,7 @@ export const content = {
 	spotlightCategories,
 	services,
 	forms,
+	blog: { clusters: blogClusters, posts },
 	dateNights: { settings: dateNights, amenities, packages, addOns, availabilityTemplate, bookingTerms, occasions, campaigns, faqs: dateNightFaqs, guides },
 	media: buildMedia(mediaCollections),
 	mediaManifests: Object.fromEntries(Object.entries(mediaCollections).map(([k, [m]]) => [k, m])),

@@ -10,13 +10,14 @@ import BusinessProfile from './pages/BusinessProfile.jsx'
 import Business from './pages/Business.jsx'
 import Partners from './pages/Partners.jsx'
 import About from './pages/About.jsx'
+import { BlogIndex, BlogPost } from './pages/Blog.jsx'
 import { NotFound, Privacy, Redirect } from './pages/Misc.jsx'
 import DateNightsLanding, { BookPage, GiftCardsPage, GuidePage, PackagePage, ValentinesPage } from './pages/DateNights.jsx'
 import {
 	getBusinesses, getEpisodes, getEvent, getGallery, getInitiative, getMedia, getPastEvents,
-	getServices, getUpcomingEvents, isPast, formatDate,
+	getServices, getUpcomingEvents, isPast, formatDate, getPosts, getCluster,
 } from './content/queries.js'
-import { breadcrumbLd, eventLd, localBusinessLd, organizationLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
+import { blogPostingLd, breadcrumbLd, eventLd, faqLd, localBusinessLd, organizationLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
 
 /** Retired URLs that must keep working. */
 export const REDIRECTS = { '/white-social/': { to: '/events/white-social-2026/', label: 'The White Social' } }
@@ -265,6 +266,39 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 		}
 	}
 
+	if (path === '/blog/') {
+		const c = crumbs({ label: 'Blog', href: path })
+		const posts = getPosts(content, now, opts)
+		return page(BlogIndex, { posts, clusters: content.blog.clusters, crumbs: c }, {
+			title: `Destin Blog: Date Nights, Things to Do & Local Business | ${site.name}`,
+			description: 'Ideas for date nights, things to do in Destin and on 30A, and practical marketing advice for Emerald Coast businesses, from the Elevate Destin team.',
+			crumbs: c,
+			noindex: posts.length === 0,
+			jsonLd: [{ '@context': 'https://schema.org', '@type': 'Blog', '@id': `${site.url}/blog/#blog`, name: `${site.name} Blog`, url: `${site.url}/blog/`, publisher: { '@id': `${site.url}/#organization` } }],
+		})
+	}
+
+	m = path.match(/^\/blog\/([a-z0-9-]+)\/$/)
+	if (m) {
+		const posts = getPosts(content, now, opts)
+		const post = posts.find((p) => p.slug === m[1])
+		if (post) {
+			const cluster = getCluster(content, post.cluster)
+			const c = crumbs({ label: 'Blog', href: '/blog/' }, { label: post.title, href: path })
+			const image = getMedia(content, post.image)
+			const related = [...posts.filter((p) => p.slug !== post.slug && p.cluster === post.cluster), ...posts.filter((p) => p.cluster !== post.cluster)].slice(0, 3)
+			return page(BlogPost, { post, body: content.blogBodies?.[post.slug] ?? null, cluster, cta: getCluster(content, post.cta)?.cta, related, crumbs: c }, {
+				title: post.seoTitle ?? post.title,
+				description: post.description,
+				image: image?.og ?? image?.src,
+				imageAlt: post.imageAlt ?? image?.alt,
+				ogType: 'article',
+				crumbs: c,
+				jsonLd: [blogPostingLd(site, { ...post, clusterLabel: cluster?.label }, image?.og ?? image?.src), faqLd(post.faqs)],
+			})
+		}
+	}
+
 	if (path === '/privacy/') {
 		const c = crumbs({ label: 'Privacy', href: path })
 		return page(Privacy, { crumbs: c }, { title: `Privacy | ${site.name}`, description: 'How Elevate Destin handles information you send us through this website.', crumbs: c })
@@ -288,6 +322,8 @@ export function listRoutes(content, now) {
 		{ path: '/business/', priority: '0.7' },
 		{ path: '/partners/', priority: '0.5' },
 		{ path: '/about/', priority: '0.6' },
+		{ path: '/blog/', priority: '0.7', sitemap: getPosts(content, now).length > 0 },
+		...getPosts(content, now).map((p) => ({ path: `/blog/${p.slug}/`, priority: '0.6', lastmod: p.updated })),
 		{ path: '/privacy/', priority: '0.2', sitemap: false },
 		// Date Nights: drafts are never listed or built.
 		{ path: '/date-nights/', priority: '0.8' },
