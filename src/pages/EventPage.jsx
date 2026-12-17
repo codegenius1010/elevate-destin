@@ -24,6 +24,9 @@ function Hero({ event, past, crumbs }) {
 	)
 }
 
+// "https://www.example.com/path" -> "example.com"
+const displayDomain = (url) => new URL(url).hostname.replace(/^www\./, '')
+
 function Credits({ event }) {
 	const { photographer, entertainment, sponsors } = event
 	if (!photographer && !entertainment?.length && !sponsors?.length) return null
@@ -62,8 +65,18 @@ function Credits({ event }) {
 						<h3 className="sponsors__title">With thanks to our sponsors</h3>
 						<ul>
 							{sponsors.filter((s) => s.approved).map((s) => (
-								<li key={s.name}>
-									{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.logo ? <img src={s.logo} alt={s.name} loading="lazy" /> : s.name}</a> : s.logo ? <img src={s.logo} alt={s.name} loading="lazy" /> : s.name}
+								<li key={s.name} className="sponsor">
+									{s.logo ? <img src={s.logo} alt={s.name} loading="lazy" /> : <p className="sponsor__name">{s.name}</p>}
+									{s.url && (
+										<a className="text-link" href={s.url} target="_blank" rel="noopener noreferrer" data-track="partner_profile_click" data-track-partner={`sponsor_site_${s.instagram ?? s.name}`}>
+											<span>{s.urlLabel ?? displayDomain(s.url)}</span><span className="sr-only"> ({s.name} website, opens in a new tab)</span>
+										</a>
+									)}
+									{s.instagram && (
+										<a className="text-link" href={`https://www.instagram.com/${s.instagram}/`} target="_blank" rel="noopener noreferrer" data-track="partner_profile_click" data-track-partner={`sponsor_ig_${s.instagram}`}>
+											<span>@{s.instagram}</span><span className="sr-only"> ({s.name} on Instagram, opens in a new tab)</span>
+										</a>
+									)}
 								</li>
 							))}
 						</ul>

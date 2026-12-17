@@ -87,9 +87,18 @@ export const events = [
 		cover: { image: 'ws-10' },
 		gallery: 'white-social-2026',
 		videos: ['ws-highlight-reel', 'ws-dance-floor'],
-		// Add verified sponsors only, with documented approval:
-		// { name, url, logo: '/media/events/white-social-2026/sponsors/<file>', approved: true }
-		sponsors: [],
+		// Add verified sponsors only, with documented approval. url, urlLabel (link text; defaults to the domain),
+		// instagram (bare handle, no @) and logo are optional:
+		// { name, url: 'https://...', instagram: 'handle', logo: '/media/events/white-social-2026/sponsors/<file>', approved: true }
+		sponsors: [
+			{ name: 'Terra Handcrafted', url: 'https://terrahandcrafted.com', instagram: 'terrahandcrafted', approved: true },
+			{ name: 'Filter Esthetics 30A', url: 'https://hellorevelle.com/professionals/riann-farquhar-fl', urlLabel: 'Booking page', instagram: 'filter_esthetics_30a', approved: true },
+			{ name: 'Om Relaxation Spa', url: 'https://omrelaxationspa.com', instagram: 'omrelaxationspa', approved: true },
+			{ name: 'Destin Weight Loss & Wellness', url: 'https://destinweightlossandwellness.com', instagram: 'destinweightlossandwellness2.0', approved: true },
+			{ name: 'Studio Thirty A', url: 'https://yogastudio30a.com', instagram: 'yogastudiothirtya', approved: true },
+			{ name: 'Crab Island Cruises', url: 'https://crabislandcruises.com', instagram: 'crabisland_cruises', approved: true },
+			{ name: 'Second Skin Boudoir', url: 'https://secondskinboudoir.com', instagram: 'secondskinboudoir', approved: true },
+		],
 		entertainment: [
 			{ name: 'IZECK', role: 'DJ', instagram: 'izeckmusicofficial', url: 'https://www.instagram.com/izeckmusicofficial/' },
 			{ name: 'DJTYPER', role: 'DJ', instagram: 'djtyper', url: 'https://www.instagram.com/djtyper/' },

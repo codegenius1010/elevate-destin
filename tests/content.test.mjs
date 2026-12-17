@@ -61,6 +61,17 @@ test('sponsors require documented approval', () => {
 	assert.ok(validateContent(c).errors.some((e) => e.includes('approved: true')))
 })
 
+test('sponsor website must be https and instagram a bare handle', () => {
+	const c = clone()
+	const sponsors = c.events.find((e) => e.slug === 'white-social-2026').sponsors
+	sponsors.push({ name: 'Good Co', url: 'https://goodco.com', instagram: 'good.co_', approved: true })
+	assert.deepEqual(validateContent(c).errors.filter((e) => e.includes('Good Co')), [])
+	sponsors.push({ name: 'Bad Co', url: 'http://badco.com', instagram: '@badco', approved: true })
+	const errors = validateContent(c).errors.filter((e) => e.includes('Bad Co'))
+	assert.ok(errors.some((e) => e.includes('https URL')))
+	assert.ok(errors.some((e) => e.includes('bare handle')))
+})
+
 test('a published guide needs verified third-party entries', () => {
 	const c = clone()
 	c.dateNights.guides[0].status = 'published'
