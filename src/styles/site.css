@@ -290,10 +290,6 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .lightbox__count { font-weight: 700; }
 .lightbox__figure { flex: 1; min-height: 0; margin: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 72px 16px; }
 .lightbox__figure img { max-height: calc(100dvh - 190px); width: auto; max-width: 100%; object-fit: contain; }
-.lightbox__figure figcaption { text-align: center; max-width: 70ch; padding-top: 14px; font-size: .9375rem; display: grid; gap: 2px; }
-.lightbox__caption { font-weight: 700; }
-.lightbox__alt { color: var(--muted-light); }
-.lightbox__credit { color: var(--lilac); font-size: .875rem; }
 .lightbox__btn { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line-dark); background: rgba(16,18,24,.6); color: var(--paper); cursor: pointer; }
 .lightbox__btn:hover { background: var(--coral); color: var(--ink); }
 .lightbox__nav { position: absolute; top: 50%; transform: translateY(-50%); }
