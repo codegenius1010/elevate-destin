@@ -172,6 +172,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .division__media { aspect-ratio: 4 / 4.4; overflow: hidden; background: var(--ink); }
 .division__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .division__link:hover .division__media img { transform: scale(1.04); }
+.division--date-nights .division__media img { object-position: 50% 30%; }
 .division__candle { width: 100%; height: 100%; background: radial-gradient(circle at 50% 70%, rgba(220,196,156,.55), rgba(201,171,123,.12) 32%, transparent 60%), var(--char); }
 .division__body { padding: 22px 22px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .division__body p { color: var(--muted); font-size: 1rem; }

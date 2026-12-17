@@ -56,7 +56,8 @@ export const site = {
 			text: 'A private spa and romantic retreat for two in Destin, designed for couples who want to disconnect and reconnect.',
 			href: '/date-nights/',
 			cta: 'Explore Date Nights',
-			image: null,
+			// White Social guests standing in until property photography exists (see DATE_NIGHT_MEDIA_GUIDE.md).
+			image: 'ws-22',
 		},
 		{
 			id: 'media',
@@ -74,7 +75,7 @@ export const site = {
 			text: 'Websites, marketing, local SEO, payments, and automation for local businesses, from people who live and work here.',
 			href: '/business/',
 			cta: 'Business solutions',
-			image: 'ws-20',
+			image: 'ws-24',
 		},
 	],
 }
