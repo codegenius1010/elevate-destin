@@ -64,6 +64,7 @@ export function Picture({ id, media: given, sizes = '100vw', priority = false, c
 	const found = useMedia(id)
 	const media = given ?? found
 	if (!media) return null
+	fit = fit ?? media.focus // the photo's own focal point, unless the caller overrides it
 	return (
 		<img
 			className={className}
