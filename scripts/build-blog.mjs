@@ -120,6 +120,7 @@ export function compilePost(raw, file) {
 		imageAlt: data.imageAlt ?? null,
 		author: data.author ?? 'Elevate Destin',
 		sources: list(data.sources),
+		related: list(data.related),
 		factCheckedAt: data.factCheckedAt ?? null,
 		excerpt: plain(marked.parse(body.split(/\r?\n\r?\n/).find((p) => p.trim() && !p.trim().startsWith('#')) ?? '')).slice(0, 300),
 		toc,

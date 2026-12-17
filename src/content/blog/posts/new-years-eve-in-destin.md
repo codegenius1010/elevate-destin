@@ -25,6 +25,10 @@ sources:
   - https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/
   - https://www.destinvacation.com/blog/2026/10/8630/new-years-eve-happenings-along-beaches-of-30a-miramar-beach-destin-florida
 factCheckedAt: 2026-12-17
+related:
+  - things-to-do-in-destin-in-december
+  - destin-nightlife
+  - things-to-do-in-destin-in-january
 ---
 
 New Year’s Eve in Destin comes down to one choice: which fireworks you want to be standing under. This year, December 31 falls on a Thursday, and the big public celebrations are at HarborWalk Village on the Destin Harbor, The Village of Baytowne Wharf in Sandestin, and Seaside on 30A, with The Boardwalk on Okaloosa Island and Pier Park in Panama City Beach as bookends. Most have an early family show and a midnight show, so you can pick the one that fits your crew. Below is what each venue has posted for this year, how they compare, and how to plan the night so you spend it celebrating instead of sitting in traffic.

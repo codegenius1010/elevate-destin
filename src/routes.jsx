@@ -286,7 +286,9 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 			const cluster = getCluster(content, post.cluster)
 			const c = crumbs({ label: 'Blog', href: '/blog/' }, { label: post.title, href: path })
 			const image = getMedia(content, post.image)
-			const related = [...posts.filter((p) => p.slug !== post.slug && p.cluster === post.cluster), ...posts.filter((p) => p.cluster !== post.cluster)].slice(0, 3)
+			// Picked in the post's front matter first, then the same topic, then the rest.
+			const picked = (post.related ?? []).map((s) => posts.find((p) => p.slug === s)).filter(Boolean)
+			const related = [...new Set([...picked, ...posts.filter((p) => p.cluster === post.cluster), ...posts])].filter((p) => p.slug !== post.slug).slice(0, 3)
 			return page(BlogPost, { post, body: content.blogBodies?.[post.slug] ?? null, cluster, cta: getCluster(content, post.cta)?.cta, related, crumbs: c }, {
 				title: post.seoTitle ?? post.title,
 				description: post.description,

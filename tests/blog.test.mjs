@@ -143,3 +143,13 @@ test('apostrophes do not break the title keyword check', () => {
 	const { meta } = compilePost(postSource({ title: "New Year's Eve in Destin for Couples", keyword: 'new years eve in destin' }), 'nye.md')
 	assert.ok(!blogErrors(withPosts(meta)).some((e) => e.includes('title must contain')))
 })
+
+test('related posts: picked in front matter, and must be published posts', () => {
+	const extra = 'related:\n  - b\n  - missing\n'
+	const a = compilePost(postSource({ extra }), 'a.md').meta
+	assert.deepEqual(a.related, ['b', 'missing'])
+	const b = { ...compilePost(postSource({ title: 'Romantic Restaurants in Destin', keyword: 'romantic restaurants in destin' }), 'b.md').meta, cluster: 'social' }
+	const errors = blogErrors(withPosts(a, b))
+	assert.ok(errors.some((e) => e.includes('related post "missing" is not a published post')))
+	assert.ok(!errors.some((e) => e.includes('related post "b"')))
+})

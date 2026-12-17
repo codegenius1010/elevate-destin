@@ -56,7 +56,9 @@
       "relevance": 3,
       "articleType": "month-by-month annual events guide",
       "angle": "The Destin year in events, month by month (festivals, rodeos, seafood festivals, holiday events), with where Elevate's own social events fit. Evergreen; refresh each January.",
-      "status": "queued"
+      "status": "published",
+      "slug": "events-in-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-for-couples",
@@ -77,7 +79,9 @@
       "relevance": 3,
       "articleType": "listicle guide",
       "angle": "The best things to do in Destin as a couple, from sunset cruises to quiet beaches, ending with a private spa evening (Elevate Date Nights). The live SERP is Tripadvisor, GetYourGuide, Reddit and Facebook: beat them with local specificity.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-for-couples",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "destin-nightlife",
@@ -98,7 +102,9 @@
       "relevance": 2,
       "articleType": "area guide",
       "angle": "Destin after dark by area (Harbor, Baytowne, Okaloosa Island, 30A), for every kind of night out, plus Elevate's social nights for meeting people.",
-      "status": "queued"
+      "status": "published",
+      "slug": "destin-nightlife",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-in-january",
@@ -118,7 +124,9 @@
       "relevance": 2,
       "articleType": "seasonal guide",
       "angle": "Destin's quiet season done right: weather, January events, snowbird favorites, and cozy date nights (hot tub plus firepit).",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-in-january",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-on-30a",
@@ -138,7 +146,9 @@
       "relevance": 2,
       "articleType": "area guide",
       "angle": "Town-by-town guide to Scenic Highway 30A (Seaside, Rosemary, Alys, WaterColor, Grayton, Seagrove), from a Destin local's view.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-on-30a",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "missed-call-text-back",
@@ -158,7 +168,9 @@
       "relevance": 3,
       "articleType": "explainer + how-to",
       "angle": "What missed-call text back is, why local service businesses lose leads without it, how to set it up, and what to watch for (consent, A2P 10DLC registration).",
-      "status": "queued"
+      "status": "published",
+      "slug": "missed-call-text-back",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "credit-card-processing-fees-small-business",
@@ -178,7 +190,9 @@
       "relevance": 3,
       "articleType": "explainer",
       "angle": "How card processing pricing works (interchange, assessments, markup; flat vs interchange-plus vs tiered), how to read a statement, and when a processing review pays off. Cite card-network and CFPB/FTC sources; never quote Elevate rates.",
-      "status": "queued"
+      "status": "published",
+      "slug": "credit-card-processing-fees-for-small-business",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "local-seo-for-small-business",
@@ -198,7 +212,9 @@
       "relevance": 3,
       "articleType": "pillar guide",
       "angle": "Local SEO for Emerald Coast businesses: Google Business Profile, reviews, citations, location pages, and seasonal tourist search. Pillar page for the business cluster; other business posts link here.",
-      "status": "queued"
+      "status": "published",
+      "slug": "local-seo-for-small-business",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "small-business-website-cost",
@@ -218,7 +234,9 @@
       "relevance": 3,
       "articleType": "cost guide",
       "angle": "Honest cost ranges by approach (DIY builder, template, custom), the ongoing costs people forget (hosting, domain, maintenance), and what drives the price. Cite published price sources; no Elevate pricing.",
-      "status": "queued"
+      "status": "published",
+      "slug": "how-much-does-a-website-cost-for-a-small-business",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "how-to-optimize-google-business-profile",
@@ -238,7 +256,9 @@
       "relevance": 3,
       "articleType": "checklist how-to",
       "angle": "A step-by-step Google Business Profile checklist, with Emerald Coast specifics (service areas, seasonal hours, tourist reviews). The head term 'google business profile optimization' (6,600/mo, kd 49) is a stretch target.",
-      "status": "queued"
+      "status": "published",
+      "slug": "how-to-optimize-google-business-profile",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "romantic-getaway-destin",
@@ -259,7 +279,9 @@
       "relevance": 3,
       "articleType": "trip planner",
       "angle": "Plan a romantic Destin weekend: where to stay, a 2-day itinerary, dinners, and a private spa night.",
-      "status": "queued"
+      "status": "published",
+      "slug": "romantic-getaway-destin-florida",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "romantic-restaurants-destin",
@@ -279,7 +301,9 @@
       "relevance": 2,
       "articleType": "listicle",
       "angle": "Waterfront and special-occasion restaurants for date night, verified against each restaurant's own site. Feeds the draft /guides/date-night-ideas-in-destin/ guide.",
-      "status": "queued"
+      "status": "published",
+      "slug": "romantic-restaurants-in-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "valentines-day-destin",
@@ -299,7 +323,9 @@
       "relevance": 3,
       "articleType": "seasonal guide",
       "angle": "Valentine's Day ideas in Destin for every budget, ending with the Valentine's Signature Evening (only link /date-nights/valentines/ once that campaign is published). Low volume, high intent: publish by mid-January.",
-      "status": "queued"
+      "status": "published",
+      "slug": "valentines-day-in-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "couples-massage-destin",
@@ -319,7 +345,9 @@
       "relevance": 2,
       "articleType": "comparison guide",
       "angle": "Where to book a couples massage in Destin and Miramar Beach (resort spas and day spas), what it costs at published prices, and a private-spa alternative. Elevate does not offer massage: never imply it does.",
-      "status": "queued"
+      "status": "published",
+      "slug": "couples-massage-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-for-adults",
@@ -339,7 +367,9 @@
       "relevance": 2,
       "articleType": "listicle guide",
       "angle": "Grown-up Destin: tastings, sunset sails, live music, wellness, and social events. Different angle from the couples and nightlife posts; link to both.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-for-adults",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "30a-events",
@@ -359,7 +389,9 @@
       "relevance": 3,
       "articleType": "annual events guide",
       "angle": "The recurring 30A events calendar (food, wine, music, art) by season. Refresh each January.",
-      "status": "queued"
+      "status": "published",
+      "slug": "30a-events",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "bachelorette-party-destin",
@@ -379,7 +411,9 @@
       "relevance": 2,
       "articleType": "planner",
       "angle": "Plan a Destin bachelorette weekend: itinerary, boat days, dinners, and private-event ideas. Searches peak in January for spring and summer trips.",
-      "status": "queued"
+      "status": "published",
+      "slug": "bachelorette-party-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "destin-spa",
@@ -400,7 +434,9 @@
       "relevance": 2,
       "articleType": "listicle",
       "angle": "Resort spas and day spas around Destin compared (verified services and booking links), plus a private hot tub and cold plunge experience for two.",
-      "status": "queued"
+      "status": "published",
+      "slug": "spas-in-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-when-it-rains",
@@ -420,7 +456,9 @@
       "relevance": 1,
       "articleType": "listicle",
       "angle": "Rainy-day plans in Destin for adults, couples and families. The 'indoor things to do in destin' variant reports 1,900/mo.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-when-it-rains",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-in-february",
@@ -440,7 +478,9 @@
       "relevance": 2,
       "articleType": "seasonal guide",
       "angle": "February in Destin: Mardi Gras, Valentine's, weather, and quiet-season perks. CTA to Date Nights.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-in-february",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "things-to-do-in-destin-in-december",
@@ -460,7 +500,9 @@
       "relevance": 2,
       "articleType": "seasonal guide",
       "angle": "December and holiday events in Destin. Publish by early November each year.",
-      "status": "queued"
+      "status": "published",
+      "slug": "things-to-do-in-destin-in-december",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "free-things-to-do-in-destin",
@@ -479,7 +521,9 @@
       "relevance": 1,
       "articleType": "listicle",
       "angle": "Free beaches, parks, sunsets, fireworks and community events. Brand and traffic builder.",
-      "status": "queued"
+      "status": "published",
+      "slug": "free-things-to-do-in-destin",
+      "publishedAt": "2026-12-17"
     },
     {
       "id": "unique-date-night-ideas",
@@ -499,7 +543,320 @@
       "relevance": 1,
       "articleType": "listicle",
       "angle": "National audience: unique date ideas, with an Emerald Coast section. Traffic and brand; weak local conversion.",
-      "status": "queued"
+      "status": "published",
+      "slug": "unique-date-night-ideas",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "crab-island-destin",
+      "primaryKeyword": "crab island destin",
+      "secondaryKeywords": [
+        "crab island",
+        "how to get to crab island",
+        "crab island rules",
+        "crab island tide"
+      ],
+      "volume": 22200,
+      "kd": 0,
+      "cpc": 2.11,
+      "intent": "informational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "visitor guide",
+      "angle": "What Crab Island is, how to get there (rentals, tours, no swimming across the pass), official rules (alcohol, glass, anchoring), tides and timing, safety. Elevate offers no boat tours: point readers to licensed operators and to Elevate events for the evening.",
+      "status": "published",
+      "slug": "crab-island-destin",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "best-time-to-visit-destin",
+      "primaryKeyword": "best time to visit destin",
+      "secondaryKeywords": [
+        "destin weather by month",
+        "when to go to destin",
+        "destin off season",
+        "destin water temperature by month"
+      ],
+      "volume": 1900,
+      "kd": 0,
+      "cpc": 1.3,
+      "intent": "informational",
+      "peakMonth": 3,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "month-by-month planner with a climate table",
+      "angle": "Season by season with NOAA normals (one table of highs, lows, rain), crowds, prices, hurricane season, spring break, events. Covers \"destin weather by month\" too, so no separate weather article.",
+      "status": "published",
+      "slug": "best-time-to-visit-destin",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "destin-sunset-cruise",
+      "primaryKeyword": "destin sunset cruise",
+      "secondaryKeywords": [
+        "sunset cruise destin fl",
+        "romantic sunset cruise destin",
+        "destin dinner cruise"
+      ],
+      "volume": 1600,
+      "kd": 8,
+      "cpc": 4.62,
+      "intent": "commercial",
+      "peakMonth": 6,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "comparison guide",
+      "angle": "Types of sunset cruises (sailing, catamaran, dinner, dolphin, private charter), what to ask before booking, timing by season. Elevate runs no boats: present Date Nights as the after-sunset part of the evening.",
+      "status": "published",
+      "slug": "destin-sunset-cruise",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "harborwalk-village-destin",
+      "primaryKeyword": "destin harborwalk village",
+      "secondaryKeywords": [
+        "harborwalk village destin",
+        "things to do at harborwalk village",
+        "harborwalk destin fireworks",
+        "destin harbor"
+      ],
+      "volume": 49500,
+      "kd": 16,
+      "cpc": 1.94,
+      "intent": "navigational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "local guide",
+      "angle": "A visitor guide to HarborWalk Village and the Destin harbor: what is there, parking, fireworks (official source only), boardwalk, nearby. Official site first; HarborWalk did not resolve for one writer, so fall back to Destin-FWB tourism pages.",
+      "status": "published",
+      "slug": "harborwalk-village-destin",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "things-to-do-in-destin-in-march",
+      "primaryKeyword": "things to do in destin in march",
+      "secondaryKeywords": [
+        "destin in march",
+        "destin spring break",
+        "destin weather in march"
+      ],
+      "volume": 390,
+      "kd": 0,
+      "cpc": 1.69,
+      "intent": "informational",
+      "peakMonth": 2,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "monthly guide",
+      "angle": "March in Destin: spring break crowds and rules, weather (NOAA), events with confirmed dates, fishing, what locals do. Searches peak in January-February.",
+      "status": "published",
+      "slug": "things-to-do-in-destin-in-march",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "things-to-do-in-destin-in-october",
+      "primaryKeyword": "things to do in destin in october",
+      "secondaryKeywords": [
+        "destin in october",
+        "destin fishing rodeo",
+        "destin seafood festival"
+      ],
+      "volume": 390,
+      "kd": 0,
+      "cpc": 0.6,
+      "intent": "informational",
+      "peakMonth": 9,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "monthly guide",
+      "angle": "October in Destin: Fishing Rodeo, Seafood Festival, weather and water, fewer crowds, Halloween. Searches peak August-September.",
+      "status": "published",
+      "slug": "things-to-do-in-destin-in-october",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "ai-receptionist-for-small-business",
+      "primaryKeyword": "ai receptionist for small business",
+      "secondaryKeywords": [
+        "ai phone answering service",
+        "ai receptionist",
+        "virtual receptionist for small business"
+      ],
+      "volume": 4400,
+      "kd": 31,
+      "cpc": 61.23,
+      "intent": "commercial",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "explainer + buyer checklist",
+      "angle": "What an AI receptionist does, where it helps (after-hours, overflow, booking), limits and risks (accuracy, handoff to a human, call-recording consent in Florida as a two-party state: verify from the statute), what to ask a vendor. Elevate offers AI automation: no prices or guarantees.",
+      "status": "published",
+      "slug": "ai-receptionist-for-small-business",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "how-to-accept-credit-card-payments-small-business",
+      "primaryKeyword": "how to accept credit card payments small business",
+      "secondaryKeywords": [
+        "how to accept credit cards",
+        "merchant account vs payment processor",
+        "card reader for small business"
+      ],
+      "volume": 880,
+      "kd": 6,
+      "cpc": 68.17,
+      "intent": "commercial",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "how-to",
+      "angle": "Options (payment facilitators, merchant accounts, POS, online and invoicing), setup steps, PCI basics, choosing a processor. Link the processing-fees post. Merchant Services is coming soon; the free processing review is available now.",
+      "status": "published",
+      "slug": "how-to-accept-credit-card-payments-small-business",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "how-to-get-more-google-reviews",
+      "primaryKeyword": "how to get more google reviews",
+      "secondaryKeywords": [
+        "how to ask for google reviews",
+        "google review link",
+        "get google reviews for my business"
+      ],
+      "volume": 590,
+      "kd": 14,
+      "cpc": 17.5,
+      "intent": "informational",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "how-to",
+      "angle": "Getting reviews within Google policy: review link and QR code, when and how to ask, no incentives or gating (Google policy and the FTC 2024 rule on fake reviews), replying. Link the Business Profile post.",
+      "status": "published",
+      "slug": "how-to-get-more-google-reviews",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "how-to-respond-to-negative-reviews",
+      "primaryKeyword": "how to respond to negative reviews",
+      "secondaryKeywords": [
+        "responding to bad reviews",
+        "negative review response examples",
+        "can you remove a google review"
+      ],
+      "volume": 480,
+      "kd": 8,
+      "cpc": 4.95,
+      "intent": "informational",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "how-to with templates",
+      "angle": "A calm reply framework, templates written as examples (not real reviews), when to report a review under Google policy, what not to do (legal threats, private details).",
+      "status": "published",
+      "slug": "how-to-respond-to-negative-reviews",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "marketing-for-restaurants",
+      "primaryKeyword": "marketing for restaurants",
+      "secondaryKeywords": [
+        "restaurant marketing ideas",
+        "seo for restaurants",
+        "restaurant social media marketing"
+      ],
+      "volume": 720,
+      "kd": 9,
+      "cpc": 37.21,
+      "intent": "commercial",
+      "peakMonth": 3,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "ideas guide",
+      "angle": "Restaurant marketing for a tourist market: Google profile and menu, reviews, local SEO, social media, email or SMS (consent), off-season locals. Covers \"seo for restaurants\" as a section.",
+      "status": "published",
+      "slug": "marketing-for-restaurants",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "small-business-marketing-ideas",
+      "primaryKeyword": "small business marketing ideas",
+      "secondaryKeywords": [
+        "local marketing ideas",
+        "low cost marketing ideas for small business",
+        "marketing ideas for local business"
+      ],
+      "volume": 720,
+      "kd": 19,
+      "cpc": 18.42,
+      "intent": "informational",
+      "peakMonth": 3,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "ideas list",
+      "angle": "Practical ideas for Emerald Coast small businesses, grouped by cost and effort, linking the existing business posts. Include community and podcast angles (Local Spotlight, become a guest) where honest.",
+      "status": "published",
+      "slug": "small-business-marketing-ideas",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "google-business-profile-suspended",
+      "primaryKeyword": "google business profile suspended",
+      "secondaryKeywords": [
+        "google business profile suspension",
+        "reinstate google business profile",
+        "google business profile appeal"
+      ],
+      "volume": 320,
+      "kd": 5,
+      "cpc": 13.67,
+      "intent": "informational",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "troubleshooting how-to",
+      "angle": "Why profiles get suspended, the difference between suspension types, the appeal process and evidence, preventing it. Google help pages only.",
+      "status": "published",
+      "slug": "google-business-profile-suspended",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "how-much-does-seo-cost",
+      "primaryKeyword": "how much does seo cost",
+      "secondaryKeywords": [
+        "seo pricing",
+        "local seo cost",
+        "seo cost for small business"
+      ],
+      "volume": 590,
+      "kd": 32,
+      "cpc": 11.44,
+      "intent": "commercial",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "cost explainer",
+      "angle": "Pricing models (monthly retainer, project, hourly), what drives cost, red flags (guaranteed rankings), what to ask. Third-party cost ranges only from named, fetched sources. No Elevate prices.",
+      "status": "published",
+      "slug": "how-much-does-seo-cost",
+      "publishedAt": "2026-12-17"
     }
   ],
   "landingPages": [

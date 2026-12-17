@@ -235,5 +235,10 @@ function validateBlog(blog, media, err, warn) {
 		if (p.image && !media[p.image]) err(where, `image "${p.image}" is not an approved, processed photo`)
 		if (p.image && !text(p.imageAlt) && !media[p.image]?.alt) err(where, 'imageAlt is required')
 		for (const f of p.faqs) if (!text(f.answer)) err(where, `FAQ "${f.question}" has no answer`)
+		for (const r of p.related ?? []) {
+			const target = blog.posts.find((q) => q.slug === r)
+			if (!target || target.status !== 'published') err(where, `related post "${r}" is not a published post`)
+			else if (r === p.slug) err(where, 'a post cannot list itself as related')
+		}
 	}
 }
