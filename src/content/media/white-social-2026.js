@@ -6,6 +6,8 @@
 // - `featured: true` marks images used outside the gallery (homepage, cards).
 // - Array order = gallery display order.
 // - `role` places an image in a page section ('hero', 'charity', 'og').
+// - `focus` (optional) is the part to keep when a wide banner crops the photo, as a CSS
+//   object-position: 'center top' keeps faces in a group shot. Defaults to the center.
 // After editing, run: npm run media -- --src "<path to delivery folder>"
 // See docs/MEDIA_ASSET_GUIDE.md.
 
@@ -24,7 +26,7 @@ const photo = (n, alt, extra = {}) => ({
 })
 
 export const whiteSocialPhotos = [
-	photo(10, 'A large group of guests dressed in white posing together in front of the stage at The White Social', { featured: true, role: ['hero', 'og'] }),
+	photo(10, 'A large group of guests dressed in white posing together in front of the stage at The White Social', { featured: true, role: ['hero', 'og'], focus: 'center top' }),
 	photo(19, 'Guests in white dancing under stage lights with the Elevate logo glowing on the screen behind them', { featured: true, role: ['hero'] }),
 	photo(24, 'The DJ booth framed by lighting trusses, with the Elevate logo lit up on the screen', { featured: true }),
 	photo(3, 'Two friends in white throw their arms up and laugh in a teal hallway'),
