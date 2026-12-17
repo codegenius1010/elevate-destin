@@ -103,11 +103,6 @@ export function Gallery({ items, label, initial = INITIAL }) {
 						</div>
 						<figure className="lightbox__figure">
 							<img key={current.id} src={current.src} srcSet={current.srcset} sizes="(max-width: 900px) 100vw, 80vw" alt={current.alt} width={current.width} height={current.height} />
-							<figcaption>
-								{current.caption && <span className="lightbox__caption">{current.caption}</span>}
-								<span className="lightbox__alt">{current.alt}</span>
-								{current.credit && <span className="lightbox__credit">Photo: {current.credit}</span>}
-							</figcaption>
 						</figure>
 						<button type="button" className="lightbox__btn lightbox__nav lightbox__nav--prev" onClick={() => go(-1)} aria-label="Previous photo"><ChevronLeft size={28} aria-hidden="true" /></button>
 						<button type="button" className="lightbox__btn lightbox__nav lightbox__nav--next" onClick={() => go(1)} aria-label="Next photo"><ChevronRight size={28} aria-hidden="true" /></button>

@@ -24,20 +24,20 @@ const photo = (n, alt, extra = {}) => ({
 })
 
 export const whiteSocialPhotos = [
-	photo(10, 'A large group of guests dressed in white posing together in front of the stage at The White Social', { featured: true, role: ['hero', 'og'], caption: 'The White Social crew' }),
+	photo(10, 'A large group of guests dressed in white posing together in front of the stage at The White Social', { featured: true, role: ['hero', 'og'] }),
 	photo(19, 'Guests in white dancing under stage lights with the Elevate logo glowing on the screen behind them', { featured: true, role: ['hero'] }),
 	photo(24, 'The DJ booth framed by lighting trusses, with the Elevate logo lit up on the screen', { featured: true }),
 	photo(3, 'Two friends in white throw their arms up and laugh in a teal hallway'),
 	photo(1, 'Two guests in white sit on a lit staircase, one striking a playful pose'),
 	photo(2, 'Two friends in white smiling on a staircase lit with warm string lights'),
-	photo(6, 'Two friends smiling cheek to cheek in front of a pile of donated toys', { featured: true, role: ['charity'], caption: 'Guests brought new toys for local kids' }),
+	photo(6, 'Two friends smiling cheek to cheek in front of a pile of donated toys', { featured: true, role: ['charity'] }),
 	photo(7, 'Two guests smiling in front of toys collected for the holiday toy drive', { role: ['charity'] }),
 	photo(20, 'Three friends in white shirts and tops smiling together in a hallway', { featured: true }),
 	photo(37, 'Two friends in white tops posing in front of windows with holiday lights'),
 	photo(38, 'Two friends smiling together, one in a white corset top and one in a white tie-front blouse'),
 	photo(27, 'A man in a white shirt and cap posing with a friend in a white jacket'),
-	photo(26, 'A DJ in a white cap and headphones mixing at the decks in front of the Elevate visuals', { featured: true, caption: 'Music by IZECK (@izeckmusicofficial) and DJTYPER (@djtyper)' }),
-	photo(32, 'Two DJs in white working the decks side by side', { caption: 'Music by IZECK (@izeckmusicofficial) and DJTYPER (@djtyper)' }),
+	photo(26, 'A DJ in a white cap and headphones mixing at the decks in front of the Elevate visuals', { featured: true }),
+	photo(32, 'Two DJs in white working the decks side by side'),
 	photo(23, 'A DJ in a white cap holds his headphones to one ear, lit by projected visuals'),
 	photo(25, 'A DJ in a green cap at the decks, the Elevate logo glowing behind him'),
 	photo(28, 'The host speaks into a microphone in front of the DJ booth'),
@@ -68,7 +68,7 @@ export const whiteSocialPhotos = [
 	photo(29, 'A smiling guest brushes her hair back while holding a glass of wine'),
 	photo(30, 'A guest in a black dress raises a glass of white wine and smiles over her shoulder'),
 	photo(31, 'A guest in a black dress smiles while holding a glass of white wine'),
-	photo(42, 'A photographer kneels with her camera beside a lit Christmas tree near the stage', { caption: 'Behind the lens' }),
+	photo(42, 'A photographer kneels with her camera beside a lit Christmas tree near the stage'),
 ]
 
 export const whiteSocialVideos = [
