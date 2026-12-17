@@ -30,7 +30,15 @@ export const events = [
 		// Planned experience. Shown as "what we're planning" until confirmed is set to true.
 		highlights: {
 			confirmed: false,
-			items: ['Ambient LED and outdoor lighting', 'Firepit', 'Hot tub', 'Music', 'Midnight celebration'],
+			items: [
+				'An upscale private home',
+				'Great people from the Elevate community',
+				'Ambient LED and outdoor lighting',
+				'Firepit',
+				'Music',
+				'Photos to remember the night',
+				'Midnight celebration',
+			],
 		},
 		rsvpUrl: null, // Do not add until RSVPs are actually open.
 		cover: null, // Add NYE artwork once it exists. Don't reuse photos from other events as if they were from this one.
