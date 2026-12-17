@@ -69,6 +69,8 @@ export function validateContent(content) {
 		for (const s of e.sponsors ?? []) {
 			if (!text(s.name)) err(where, 'sponsor name is required')
 			if (!s.approved) err(where, `sponsor "${s.name}" needs approved: true (documented approval to be listed)`)
+			if (s.url && !/^https:\/\/[^\s/]+\.[^\s]+$/.test(s.url)) err(where, `sponsor "${s.name}" url must be a full https URL`)
+			if (s.instagram && !/^[A-Za-z0-9._]{1,30}$/.test(s.instagram)) err(where, `sponsor "${s.name}" instagram must be the bare handle, without @ or a URL`)
 		}
 		if (e.impact && !content.initiatives.find((i) => i.id === e.impact)) err(where, `impact "${e.impact}" does not exist`)
 		if (e.rsvpUrl && !/^https:\/\//.test(e.rsvpUrl)) err(where, 'rsvpUrl must be an https URL')
