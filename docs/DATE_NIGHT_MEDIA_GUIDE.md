@@ -22,7 +22,7 @@ The Date Nights pages currently use typography and color instead of photography,
 | Cold plunge detail, water and ice texture (after installation) | Fire & Ice |
 | Firepit close-up with two mugs or glasses | Fire & Ice, Signature |
 | Robes, towels, and slippers styled on a bench | Amenities |
-| Interior lounge with the dining setup | Signature Evening |
+| Interior lounge with the charcuterie and strawberries set out | Signature Evening |
 | Charcuterie board, overhead | Add-on |
 | Projector "firepit cinema" glow (no identifiable screen content) | Add-on |
 | Hands, silhouettes, and backs of heads for couple moments | Throughout (low-risk for consent) |

@@ -31,7 +31,7 @@ export function revenueSummary(reservations, catalog) {
 
 /**
  * Estimated contribution = revenue − (direct costs + processing fees + allocated overhead).
- * costs: { consumables, restaurant, photography, processingFees, advertising, insurance, overhead }
+ * costs: { consumables, charcuterie, photography, processingFees, advertising, insurance, overhead }
  */
 export function contributionMargin(revenue, costs) {
 	const total = Object.values(costs).reduce((a, b) => a + (Number(b) || 0), 0)

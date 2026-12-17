@@ -204,7 +204,7 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 		return page(DateNightsLanding, { packages: dnPackages, giftCardsPublished: Boolean(dnCampaign('gift-cards')) }, {
 			...dnMeta,
 			title: 'Destin Date Night: Private Spa Experience for Couples | Elevate Date Nights',
-			description: 'A private spa and romantic retreat for two in Destin, Florida: hot tub, cold plunge, firepit, and dinner for two. Hourly private experiences for couples, from $299 per couple.',
+			description: 'A private spa and romantic retreat for two in Destin, Florida: hot tub, cold plunge, firepit, and charcuterie for two. Hourly private experiences for couples, from $299 per couple.',
 			crumbs: c,
 			jsonLd: [{
 				'@context': 'https://schema.org', '@type': 'ItemList', name: 'Elevate Date Nights experiences',

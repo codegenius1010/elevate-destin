@@ -8,7 +8,7 @@ Public booking requires **every** gate in `ops/launch-readiness.json` to be conf
 
 If `bookingMode` or any package is set to `live` while a gate is open, `npm run build` fails, and the error lists the open gates.
 
-## Gates (14, all open as of Dec 17 2026)
+## Gates (13, all open as of Dec 17 2026)
 
 ### Regulatory and legal
 - [ ] `floridaDohSpaRequirements`: confirm whether Florida DOH public bathing or spa rules apply to a paid private hot tub and cold plunge, and comply
@@ -26,7 +26,6 @@ If `bookingMode` or any package is set to `live` while a gate is open, `npm run 
 - [ ] `guestAccessPrivacyEmergencyProcedures`: rotating access, emergency sheet, on-call response
 
 ### Partners and systems
-- [ ] `restaurantDeliveryArrangements`: any dining partner confirmed in writing (never imply a partnership without permission)
 - [ ] `paymentProcessingConfiguredTested`: processor live and webhooks verified end to end; refunds, credits, and damage authorizations tested
 - [ ] `boudoirNightDurationAndAddOnTiming`: Boudoir length decided; Keepsake and Extra Hour timing resolved
 

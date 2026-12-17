@@ -79,7 +79,7 @@ Last updated: 2026-12-17
 - [x] Booking engine in `server/date-nights/` with tests: DST-safe slots, single resource, 45-minute reset, quiet hours, holds, verified webhooks, statuses, cancellation, damage authorization, gift cards, campaign counts, reporting
 - [x] Launch gates (`ops/launch-readiness.json`) enforced at build time
 - [ ] Owner decisions: Boudoir Night length, Keepsake and Extra Hour timing, Thursday, backend and payment processor
-- [ ] All 14 launch gates confirmed, then backend, admin, waivers, and payments built and tested
+- [ ] All 13 launch gates confirmed, then backend, admin, waivers, and payments built and tested
 - [ ] Explicit authorization to enable live booking
 
 See `DATE_NIGHT_EXPERIENCE_PLAN.md` and the other `DATE_NIGHT_*` docs.

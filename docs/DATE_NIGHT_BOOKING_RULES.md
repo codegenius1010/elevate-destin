@@ -32,7 +32,7 @@ Here is how a full Friday works out: 3:00–4:30, reset to 5:15; 5:15–6:45, re
 | Extra Hour | $150 | +60 min | Any | Schedule room |
 | Firepit Cinema | $100 | none | Per eligibility | Projector setup |
 | LED Candle Fireplace | $75 | none | Per eligibility | Installed |
-| Charcuterie | $95 | none | Per eligibility | none |
+| Charcuterie and Strawberries | $95 | none | Fire & Ice only (included in Signature and Boudoir) | none |
 | Additional Photos | $25 each | after the session | Photo packages | none |
 | Full Gallery | $149 | after the session | Photo packages | none |
 

@@ -9,7 +9,7 @@
 		"boudoir-night:luxe": 1736
 	},
 	"costInputs": {
-		"restaurantPerDinner": null,
+		"charcuterieAndStrawberriesPerReservation": null,
 		"consumablesPerReservation": null,
 		"photographyFulfillment": null,
 		"paymentProcessingRate": null,

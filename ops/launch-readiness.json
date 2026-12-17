@@ -9,7 +9,6 @@
 		"spaMaintenanceSanitationSafety": { "confirmed": false, "by": null, "date": null, "reference": null },
 		"coldPlungeInstalledTested": { "confirmed": false, "by": null, "date": null, "reference": null },
 		"projectorAndLedCandleSetup": { "confirmed": false, "by": null, "date": null, "reference": null },
-		"restaurantDeliveryArrangements": { "confirmed": false, "by": null, "date": null, "reference": null },
 		"paymentProcessingConfiguredTested": { "confirmed": false, "by": null, "date": null, "reference": null },
 		"bookingTermsAndWaiversApproved": { "confirmed": false, "by": null, "date": null, "reference": null },
 		"guestAccessPrivacyEmergencyProcedures": { "confirmed": false, "by": null, "date": null, "reference": null },

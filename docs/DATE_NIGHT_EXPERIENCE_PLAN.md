@@ -13,7 +13,7 @@ Elevate Date Nights is a private, couples-only spa evening at a private residenc
 | Built only when published (needs 6+ verified entries) | `/guides/date-night-ideas-in-destin/` |
 | Homepage | The fourth division card and the "An Evening That's Entirely Yours." feature. Join the Community stays the primary CTA. |
 | Navigation | Home · Social Events · Date Nights · Podcast · Discover Local · For Businesses · Join the Community |
-| Launch gates | 14 of 14 **open** (`ops/launch-readiness.json`). The build refuses `live` until each one is confirmed with a name and date. |
+| Launch gates | 13 of 13 **open** (`ops/launch-readiness.json`). The build refuses `live` until each one is confirmed with a name and date. |
 
 ## Packages (prices per couple)
 

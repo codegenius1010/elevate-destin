@@ -53,7 +53,7 @@ export const amenities = [
 	{ id: 'led-lighting', name: 'Ambient LED lighting', text: 'Warm, low lighting set for the mood of the evening.', outdoor: false, approved: true },
 	{ id: 'music', name: 'Music and house speakers', text: 'Your soundtrack, through speakers throughout the space.', outdoor: false, approved: true },
 	{ id: 'robes', name: 'Robes and towels', text: 'Soft robes and fresh towels, ready when you arrive.', outdoor: false, approved: true },
-	{ id: 'dining', name: 'Romantic dining', text: 'Dinner for two, delivered and set for the evening.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
+	{ id: 'charcuterie', name: 'Charcuterie and strawberries', text: 'A charcuterie board and fresh strawberries, set out for the two of you.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
 	{ id: 'couples-photography', name: 'Professional couples photography', text: 'A short professional session, so you leave with photos of the night.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
 	{ id: 'led-candle-fireplace', name: 'LED candle fireplace', text: 'A glowing candle fireplace for the evening.', outdoor: false, approved: false },
 ]
@@ -87,13 +87,13 @@ export const packages = [
 		price: 599,
 		durationMinutes: 150,
 		recommended: true,
-		summary: 'The full evening: everything in Fire & Ice, an extra hour, dinner for two, and a short professional photo session.',
+		summary: 'The full evening: everything in Fire & Ice, an extra hour, charcuterie and strawberries, and a short professional photo session.',
 		description: [
-			'Our Signature Evening adds time and the details that turn a night out into an occasion: dinner delivered for two, charcuterie and strawberries, the glow of an LED candle fireplace, and a short professional couples photo session so you have something to keep.',
+			'Our Signature Evening adds time and the details that turn a night out into an occasion: a charcuterie board with fresh strawberries, the glow of an LED candle fireplace, and a short professional couples photo session so you have something to keep.',
 			'Two and a half hours, entirely yours.',
 		],
-		includes: [...FIRE_AND_ICE_INCLUDES, 'dining', 'led-candle-fireplace', 'charcuterie', 'couples-photography'],
-		includeLabels: ['Everything in the Fire & Ice Ritual', 'An additional hour', 'Delivered dinner for two', 'LED candle fireplace', 'Charcuterie and strawberries', 'A 15-minute professional couples photo session', 'Ten edited photographs'],
+		includes: [...FIRE_AND_ICE_INCLUDES, 'led-candle-fireplace', 'charcuterie', 'couples-photography'],
+		includeLabels: ['Everything in the Fire & Ice Ritual', 'An additional hour', 'LED candle fireplace', 'Charcuterie and strawberries', 'A 15-minute professional couples photo session', 'Ten edited photographs'],
 		photoSession: { minutes: 15, editedPhotos: 10 },
 		// "$250 value" comparison: publish only after substantiation and approval.
 		photoValue: { amount: 250, approved: false },
@@ -118,10 +118,10 @@ export const packages = [
 		maxPerDay: 1,
 		summary: 'Our most intimate experience: a private couples boudoir session with Second Skin Boudoir, followed by your Signature Evening.',
 		description: [
-			'Boudoir Night begins with a professionally guided couples photography session with Second Skin Boudoir, our independent photography partner. Afterward, the evening slows down: the spa, dinner, and the rest of the Signature Evening, just for the two of you.',
+			'Boudoir Night begins with a professionally guided couples photography session with Second Skin Boudoir, our independent photography partner. Afterward, the evening slows down: the spa, charcuterie and strawberries, and the rest of the Signature Evening, just for the two of you.',
 			'Only one Boudoir Night is offered per day.',
 		],
-		includes: [...FIRE_AND_ICE_INCLUDES, 'dining', 'led-candle-fireplace', 'charcuterie', 'couples-photography'],
+		includes: [...FIRE_AND_ICE_INCLUDES, 'led-candle-fireplace', 'charcuterie', 'couples-photography'],
 		collections: [
 			{ id: 'essentials', name: 'Essentials', price: 1199, items: ['60-minute couples boudoir photography session', '10 professionally edited images', 'Signature Evening inclusions'] },
 			{ id: 'collection', name: 'Collection', price: 1599, recommended: true, items: ['60-minute couples boudoir photography session', '25 professionally edited images', 'Signature Evening inclusions'] },
@@ -143,7 +143,7 @@ export const addOns = [
 	{ id: 'extra-hour', name: 'Extra Hour', price: 150, extraMinutes: 60, eligible: ['fire-and-ice', 'signature-evening'], timing: 'prepaid', requires: ['schedule'], status: 'coming-soon' },
 	{ id: 'firepit-cinema', name: 'Firepit Cinema', detail: 'Sign in to your own streaming account; we never store passwords.', price: 100, extraMinutes: 0, eligible: ['fire-and-ice', 'signature-evening', 'boudoir-night'], timing: 'prepaid', requires: ['projector'], status: 'coming-soon' },
 	{ id: 'led-candle-fireplace', name: 'LED Candle Fireplace', price: 75, extraMinutes: 0, eligible: ['fire-and-ice', 'signature-evening', 'boudoir-night'], provides: 'led-candle-fireplace', timing: 'prepaid', requires: [], status: 'coming-soon' },
-	{ id: 'charcuterie', name: 'Charcuterie and Strawberries', price: 95, extraMinutes: 0, eligible: ['fire-and-ice', 'signature-evening', 'boudoir-night'], provides: 'charcuterie', timing: 'prepaid', requires: [], status: 'coming-soon' },
+	{ id: 'charcuterie', name: 'Charcuterie and Strawberries', price: 95, extraMinutes: 0, eligible: ['fire-and-ice'], provides: 'charcuterie', timing: 'prepaid', requires: [], status: 'coming-soon' },
 	{ id: 'additional-photos', name: 'Additional Edited Photos', price: 25, priceUnit: 'each', extraMinutes: 0, eligible: ['signature-evening', 'fire-and-ice'], requiresPhotography: true, timing: 'post-session', requires: [], status: 'coming-soon' },
 	{ id: 'full-gallery', name: 'Full Curated Photo Gallery', price: 149, extraMinutes: 0, eligible: ['signature-evening', 'fire-and-ice'], requiresPhotography: true, timing: 'post-session', requires: [], status: 'coming-soon' },
 ]
@@ -244,7 +244,7 @@ export const dateNightFaqs = [
 	['What is included?', 'Each experience lists its inclusions above. Robes, towels, glassware, and an ice bucket are always provided.'],
 	['What should we wear?', 'Bring swimwear for the hot tub and cold plunge, and something comfortable for the rest of the evening. Robes are provided.'],
 	['Is photography included?', 'The Signature Evening includes a 15-minute professional couples photo session with ten edited photos. Boudoir Night includes a couples boudoir session with our photography partner, Second Skin Boudoir. Using any photo for marketing is always optional.'],
-	['Is dinner included?', 'Dinner for two is delivered with the Signature Evening and Boudoir Night. You can share dietary needs and food allergies when you book.'],
+	['Is food included?', 'The Signature Evening and Boudoir Night include a charcuterie board with fresh strawberries, and it can be added to the Fire & Ice Ritual. We do not serve dinner. You can share dietary needs and food allergies when you book.'],
 	['Can we bring drinks?', 'Yes, it is BYOB. Glassware and an ice bucket are provided.'],
 	['What is the cancellation policy?', 'Our proposed policy is a full refund with at least 48 hours’ notice and a credit for later cancellations. Final terms will be shared before booking opens.'],
 	['How do we get there?', 'Private arrival instructions are sent after your booking is confirmed.'],
