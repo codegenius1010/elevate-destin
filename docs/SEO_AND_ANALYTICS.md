@@ -14,6 +14,7 @@ Built in `src/lib/seo.js` and `src/routes.jsx`:
   - **VideoObject** for recap videos.
   - **PodcastEpisode** for published episodes.
   - **LocalBusiness** for spotlight profiles.
+  - **BlogPosting** for blog articles, plus **FAQPage** when an article has an FAQ section.
   - **Service** for Date Nights packages. Offers and prices are included only when a package is live.
 - Prerendered HTML: search engines and social previews see full content without running JavaScript.
 - `sitemap.xml` with published, indexable pages only, and `robots.txt` pointing to it. Drafts, unpublished Date Nights pages, and noindex pages are excluded.
@@ -28,7 +29,7 @@ On other hosts, add the equivalent 301 rule. For Vercel, use `vercel.json` `redi
 
 ## Local SEO notes
 
-- Target phrases are naturally "Destin events", "Emerald Coast community", "Destin date night", "private spa experience Destin", and "Destin podcast". **Search volumes have not been checked.** Validate them in Google Search Console or Keyword Planner before investing in content.
+- Keyword research (search volume, difficulty, intent, seasonality) was run on 2026-12-17 with DataForSEO and lives in [seo/keyword-plan.json](../seo/keyword-plan.json). The blog works through that plan (see [BLOG_GUIDE.md](BLOG_GUIDE.md)). Transactional "service + city" keywords such as "web design destin" are listed under `landingPages` for future service pages.
 - **Never** put the Date Nights property address in any schema, page, sitemap, or Google Business Profile. If you create a Business Profile, use a service-area business with the address hidden.
 - Guides (for example `/guides/date-night-ideas-in-destin/`) publish only with verified third-party details. See `CONTENT_MANAGEMENT_GUIDE.md`.
 

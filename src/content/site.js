@@ -37,6 +37,7 @@ export const site = {
 		{ label: 'Podcast', href: '/podcast/', visible: true },
 		{ label: 'Discover Local', href: '/local-spotlight/', visible: true },
 		{ label: 'For Businesses', href: '/business/', visible: true },
+		{ label: 'Blog', href: '/blog/', visible: true },
 	],
 
 	divisions: [

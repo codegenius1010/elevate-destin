@@ -33,6 +33,16 @@ const dataTag = (path) => `<script id="ed-data" type="application/json">${JSON.s
 const page = ({ html, head }, path) => template.replace('<!--app-head-->', head).replace('<!--app-html-->', html).replace('<!--app-data-->', dataTag(path))
 
 const routes = listRoutes(siteContent, now)
+
+// 2b. Blog posts may only link to pages that are actually built (no links to drafts or typos).
+const built = new Set(routes.map((r) => r.path))
+const linkErrors = siteContent.blog.posts
+	.filter((p) => built.has(`/blog/${p.slug}/`))
+	.flatMap((p) => p.internalLinks.filter((l) => !built.has(l)).map((l) => `blog/${p.slug}: links to ${l}, which is not a published page`))
+if (linkErrors.length) {
+	for (const e of linkErrors) console.error(`  error    ${e}`)
+	process.exit(1)
+}
 for (const route of routes) {
 	const result = render(route.path, { now })
 	if (result.status === 404) throw new Error(`Route ${route.path} is listed but resolves to 404`)

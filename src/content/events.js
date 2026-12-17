@@ -41,7 +41,7 @@ export const events = [
 			],
 		},
 		rsvpUrl: null, // Do not add until RSVPs are actually open.
-		cover: null, // Add NYE artwork once it exists. Don't reuse photos from other events as if they were from this one.
+		cover: { image: 'nye-artwork' }, // Original NYE artwork (src/content/media/nye-2026.js). Don't reuse photos from other events as if they were from this one.
 		gallery: null,
 		videos: [],
 		sponsors: [],
@@ -78,7 +78,7 @@ export const events = [
 			confirmed: true,
 			items: [
 				'An all-white dress code, from dressed-up to coastal casual',
-				'DJ sets from IZECK and OCTAVIO',
+				'DJ sets from IZECK (@izeckmusicofficial) and DJTYPER (@djtyper)',
 				'Professional photos by Breanne Ponack Photography',
 				'A holiday toy drive for local kids',
 			],
@@ -91,8 +91,8 @@ export const events = [
 		// { name, url, logo: '/media/events/white-social-2026/sponsors/<file>', approved: true }
 		sponsors: [],
 		entertainment: [
-			{ name: 'IZECK', role: 'DJ', url: null },
-			{ name: 'OCTAVIO', role: 'DJ', url: null },
+			{ name: 'IZECK', role: 'DJ', instagram: 'izeckmusicofficial', url: 'https://www.instagram.com/izeckmusicofficial/' },
+			{ name: 'DJTYPER', role: 'DJ', instagram: 'djtyper', url: 'https://www.instagram.com/djtyper/' },
 		],
 		photographer: {
 			name: 'Breanne Ponack Photography',

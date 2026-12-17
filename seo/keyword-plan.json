@@ -1,0 +1,554 @@
+{
+  "about": "Keyword plan for the Elevate Destin blog. One article per item; one primary keyword per article (never two posts on one keyword). scripts/blog-next.mjs picks the next item; the seo-blog skill writes it and sets status. See docs/BLOG_GUIDE.md.",
+  "research": {
+    "date": "2026-12-17",
+    "source": "DataForSEO: Google Ads search volume (12-month average), DataForSEO Labs keyword suggestions and keyword difficulty, live Google SERP checks",
+    "location": "United States, English. Local Destin queries are searched almost entirely by locals and visitors, so national volume is the local demand.",
+    "notes": [
+      "Difficulty (kd, 0-100) is low across almost every Destin query: page one is mostly Tripadvisor, Yelp, Reddit and Facebook threads, and a few hotel and tour sites. A thorough local article can rank.",
+      "Volumes for 'destin date night' variants are shared: Google groups them, so treat 140/mo as the whole cluster, not per variant.",
+      "Business-service queries for the area are tiny but valuable (web design destin: 40/mo at $44 CPC). They belong on dedicated service pages, not blog posts: see landingPages.",
+      "National small-business topics (local SEO, Google Business Profile, card processing fees, missed-call text back) have real volume and high CPC, and pull business owners toward /business/. Localize them with Emerald Coast examples."
+    ],
+    "serpLocation": "Florida,United States"
+  },
+  "scoring": "score = sqrt(volume) x relevance^2 x seasonal / (1 + kd/20). relevance: 3 = sells an Elevate offering directly, 2 = adjacent with a strong call to action, 1 = traffic and brand only. seasonal: x2 while the peak month is underway, x3 from 2 to 10 weeks before the peak, otherwise x1.",
+  "items": [
+    {
+      "id": "destin-new-years-eve",
+      "primaryKeyword": "new years eve in destin",
+      "secondaryKeywords": [
+        "destin new years eve",
+        "new years eve destin fl",
+        "new years eve 30a",
+        "destin new years eve fireworks"
+      ],
+      "volume": 260,
+      "kd": 0,
+      "cpc": 1.65,
+      "intent": "informational",
+      "peakMonth": 12,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 3,
+      "articleType": "seasonal guide",
+      "angle": "Where to ring in the New Year in Destin and on 30A: fireworks, parties, dinners, and family-friendly early options. Mention and link Elevate's own NYE event, which is a private, invitation-only party (no location or time). Update every November.",
+      "status": "published",
+      "slug": "new-years-eve-in-destin",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "events-in-destin",
+      "primaryKeyword": "events in destin",
+      "secondaryKeywords": [
+        "destin events calendar",
+        "destin fl events",
+        "annual events in destin",
+        "destin events this weekend"
+      ],
+      "volume": 880,
+      "kd": 4,
+      "cpc": 1.84,
+      "intent": "informational",
+      "peakMonth": 3,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 3,
+      "articleType": "month-by-month annual events guide",
+      "angle": "The Destin year in events, month by month (festivals, rodeos, seafood festivals, holiday events), with where Elevate's own social events fit. Evergreen; refresh each January.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-for-couples",
+      "primaryKeyword": "things to do in destin for couples",
+      "secondaryKeywords": [
+        "activities in destin fl for couples",
+        "romantic things to do in destin",
+        "unique things to do in destin for couples",
+        "things to do in destin florida for couples"
+      ],
+      "volume": 480,
+      "kd": 3,
+      "cpc": 1.33,
+      "intent": "commercial",
+      "peakMonth": 4,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 3,
+      "articleType": "listicle guide",
+      "angle": "The best things to do in Destin as a couple, from sunset cruises to quiet beaches, ending with a private spa evening (Elevate Date Nights). The live SERP is Tripadvisor, GetYourGuide, Reddit and Facebook: beat them with local specificity.",
+      "status": "queued"
+    },
+    {
+      "id": "destin-nightlife",
+      "primaryKeyword": "destin nightlife",
+      "secondaryKeywords": [
+        "nightlife in destin",
+        "things to do in destin at night",
+        "destin bars",
+        "things to do in destin at night for adults"
+      ],
+      "volume": 1900,
+      "kd": 0,
+      "cpc": 0.94,
+      "intent": "informational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "area guide",
+      "angle": "Destin after dark by area (Harbor, Baytowne, Okaloosa Island, 30A), for every kind of night out, plus Elevate's social nights for meeting people.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-in-january",
+      "primaryKeyword": "things to do in destin in january",
+      "secondaryKeywords": [
+        "destin in january",
+        "things to do in destin in winter",
+        "destin in winter"
+      ],
+      "volume": 90,
+      "kd": 0,
+      "cpc": 1.83,
+      "intent": "informational",
+      "peakMonth": 1,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "seasonal guide",
+      "angle": "Destin's quiet season done right: weather, January events, snowbird favorites, and cozy date nights (hot tub plus firepit).",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-on-30a",
+      "primaryKeyword": "things to do on 30a",
+      "secondaryKeywords": [
+        "30a things to do",
+        "things to do in 30a for adults",
+        "30a beach towns"
+      ],
+      "volume": 1600,
+      "kd": 0,
+      "cpc": 1.09,
+      "intent": "informational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "area guide",
+      "angle": "Town-by-town guide to Scenic Highway 30A (Seaside, Rosemary, Alys, WaterColor, Grayton, Seagrove), from a Destin local's view.",
+      "status": "queued"
+    },
+    {
+      "id": "missed-call-text-back",
+      "primaryKeyword": "missed call text back",
+      "secondaryKeywords": [
+        "missed call text back for small business",
+        "automated text when you miss a call",
+        "missed call auto reply text"
+      ],
+      "volume": 590,
+      "kd": 9,
+      "cpc": 19.08,
+      "intent": "commercial",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "explainer + how-to",
+      "angle": "What missed-call text back is, why local service businesses lose leads without it, how to set it up, and what to watch for (consent, A2P 10DLC registration).",
+      "status": "queued"
+    },
+    {
+      "id": "credit-card-processing-fees-small-business",
+      "primaryKeyword": "credit card processing fees for small business",
+      "secondaryKeywords": [
+        "credit card processing fees small business",
+        "how to lower credit card processing fees",
+        "interchange plus vs flat rate"
+      ],
+      "volume": 720,
+      "kd": 22,
+      "cpc": 20.35,
+      "intent": "commercial",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "explainer",
+      "angle": "How card processing pricing works (interchange, assessments, markup; flat vs interchange-plus vs tiered), how to read a statement, and when a processing review pays off. Cite card-network and CFPB/FTC sources; never quote Elevate rates.",
+      "status": "queued"
+    },
+    {
+      "id": "local-seo-for-small-business",
+      "primaryKeyword": "local seo for small business",
+      "secondaryKeywords": [
+        "local seo tips",
+        "how to rank on google maps",
+        "local search optimization"
+      ],
+      "volume": 1000,
+      "kd": 26,
+      "cpc": 59.35,
+      "intent": "informational",
+      "peakMonth": 3,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "pillar guide",
+      "angle": "Local SEO for Emerald Coast businesses: Google Business Profile, reviews, citations, location pages, and seasonal tourist search. Pillar page for the business cluster; other business posts link here.",
+      "status": "queued"
+    },
+    {
+      "id": "small-business-website-cost",
+      "primaryKeyword": "how much does a website cost for a small business",
+      "secondaryKeywords": [
+        "small business website cost",
+        "website cost for small business",
+        "web design cost"
+      ],
+      "volume": 320,
+      "kd": 15,
+      "cpc": 20.02,
+      "intent": "commercial",
+      "peakMonth": 9,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "cost guide",
+      "angle": "Honest cost ranges by approach (DIY builder, template, custom), the ongoing costs people forget (hosting, domain, maintenance), and what drives the price. Cite published price sources; no Elevate pricing.",
+      "status": "queued"
+    },
+    {
+      "id": "how-to-optimize-google-business-profile",
+      "primaryKeyword": "how to optimize google business profile",
+      "secondaryKeywords": [
+        "google business profile optimization",
+        "google business profile tips",
+        "optimize google my business"
+      ],
+      "volume": 320,
+      "kd": 37,
+      "cpc": 18.1,
+      "intent": "informational",
+      "peakMonth": null,
+      "cluster": "business",
+      "cta": "business",
+      "relevance": 3,
+      "articleType": "checklist how-to",
+      "angle": "A step-by-step Google Business Profile checklist, with Emerald Coast specifics (service areas, seasonal hours, tourist reviews). The head term 'google business profile optimization' (6,600/mo, kd 49) is a stretch target.",
+      "status": "queued"
+    },
+    {
+      "id": "romantic-getaway-destin",
+      "primaryKeyword": "romantic getaway destin florida",
+      "secondaryKeywords": [
+        "destin romantic getaway",
+        "romantic hotels in destin fl",
+        "romantic places to stay in destin florida",
+        "destin couples getaway"
+      ],
+      "volume": 110,
+      "kd": 4,
+      "cpc": 1.82,
+      "intent": "commercial",
+      "peakMonth": 4,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 3,
+      "articleType": "trip planner",
+      "angle": "Plan a romantic Destin weekend: where to stay, a 2-day itinerary, dinners, and a private spa night.",
+      "status": "queued"
+    },
+    {
+      "id": "romantic-restaurants-destin",
+      "primaryKeyword": "romantic restaurants in destin fl",
+      "secondaryKeywords": [
+        "date night restaurants destin",
+        "best date night restaurants destin",
+        "romantic dinner destin fl"
+      ],
+      "volume": 110,
+      "kd": 3,
+      "cpc": 0.97,
+      "intent": "commercial",
+      "peakMonth": 2,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "listicle",
+      "angle": "Waterfront and special-occasion restaurants for date night, verified against each restaurant's own site. Feeds the draft /guides/date-night-ideas-in-destin/ guide.",
+      "status": "queued"
+    },
+    {
+      "id": "valentines-day-destin",
+      "primaryKeyword": "valentines day in destin",
+      "secondaryKeywords": [
+        "valentines day destin fl",
+        "valentines day ideas destin",
+        "valentines dinner destin"
+      ],
+      "volume": 10,
+      "kd": 0,
+      "cpc": null,
+      "intent": "commercial",
+      "peakMonth": 2,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 3,
+      "articleType": "seasonal guide",
+      "angle": "Valentine's Day ideas in Destin for every budget, ending with the Valentine's Signature Evening (only link /date-nights/valentines/ once that campaign is published). Low volume, high intent: publish by mid-January.",
+      "status": "queued"
+    },
+    {
+      "id": "couples-massage-destin",
+      "primaryKeyword": "couples massage destin",
+      "secondaryKeywords": [
+        "couples massage in destin fl",
+        "couples spa destin fl",
+        "destin couples massage"
+      ],
+      "volume": 390,
+      "kd": 2,
+      "cpc": 1.17,
+      "intent": "commercial",
+      "peakMonth": 7,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "comparison guide",
+      "angle": "Where to book a couples massage in Destin and Miramar Beach (resort spas and day spas), what it costs at published prices, and a private-spa alternative. Elevate does not offer massage: never imply it does.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-for-adults",
+      "primaryKeyword": "things to do in destin for adults",
+      "secondaryKeywords": [
+        "things to do in destin florida for adults",
+        "unique things to do in destin fl for adults",
+        "adults only destin"
+      ],
+      "volume": 1000,
+      "kd": 5,
+      "cpc": 1.54,
+      "intent": "informational",
+      "peakMonth": 7,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "listicle guide",
+      "angle": "Grown-up Destin: tastings, sunset sails, live music, wellness, and social events. Different angle from the couples and nightlife posts; link to both.",
+      "status": "queued"
+    },
+    {
+      "id": "30a-events",
+      "primaryKeyword": "30a events",
+      "secondaryKeywords": [
+        "30a events this weekend",
+        "30a annual events",
+        "events on 30a"
+      ],
+      "volume": 720,
+      "kd": 11,
+      "cpc": 2.01,
+      "intent": "informational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 3,
+      "articleType": "annual events guide",
+      "angle": "The recurring 30A events calendar (food, wine, music, art) by season. Refresh each January.",
+      "status": "queued"
+    },
+    {
+      "id": "bachelorette-party-destin",
+      "primaryKeyword": "bachelorette party destin",
+      "secondaryKeywords": [
+        "destin bachelorette",
+        "bachelorette party ideas destin",
+        "bachelorette weekend destin"
+      ],
+      "volume": 320,
+      "kd": 0,
+      "cpc": 1.85,
+      "intent": "commercial",
+      "peakMonth": 1,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "planner",
+      "angle": "Plan a Destin bachelorette weekend: itinerary, boat days, dinners, and private-event ideas. Searches peak in January for spring and summer trips.",
+      "status": "queued"
+    },
+    {
+      "id": "destin-spa",
+      "primaryKeyword": "spas in destin",
+      "secondaryKeywords": [
+        "destin spa",
+        "day spa destin",
+        "spa destin fl",
+        "best spa in destin"
+      ],
+      "volume": 1300,
+      "kd": 17,
+      "cpc": 1.52,
+      "intent": "commercial",
+      "peakMonth": 3,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "listicle",
+      "angle": "Resort spas and day spas around Destin compared (verified services and booking links), plus a private hot tub and cold plunge experience for two.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-when-it-rains",
+      "primaryKeyword": "things to do in destin when it rains",
+      "secondaryKeywords": [
+        "indoor things to do in destin",
+        "rainy day destin",
+        "indoor activities destin fl"
+      ],
+      "volume": 390,
+      "kd": 0,
+      "cpc": 0.75,
+      "intent": "informational",
+      "peakMonth": 7,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 1,
+      "articleType": "listicle",
+      "angle": "Rainy-day plans in Destin for adults, couples and families. The 'indoor things to do in destin' variant reports 1,900/mo.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-in-february",
+      "primaryKeyword": "things to do in destin in february",
+      "secondaryKeywords": [
+        "destin in february",
+        "destin mardi gras",
+        "february events destin"
+      ],
+      "volume": 90,
+      "kd": 23,
+      "cpc": 1.55,
+      "intent": "informational",
+      "peakMonth": 2,
+      "cluster": "social",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "seasonal guide",
+      "angle": "February in Destin: Mardi Gras, Valentine's, weather, and quiet-season perks. CTA to Date Nights.",
+      "status": "queued"
+    },
+    {
+      "id": "things-to-do-in-destin-in-december",
+      "primaryKeyword": "things to do in destin in december",
+      "secondaryKeywords": [
+        "christmas events in destin",
+        "destin christmas events",
+        "destin in december"
+      ],
+      "volume": 260,
+      "kd": 9,
+      "cpc": 1.49,
+      "intent": "informational",
+      "peakMonth": 12,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 2,
+      "articleType": "seasonal guide",
+      "angle": "December and holiday events in Destin. Publish by early November each year.",
+      "status": "queued"
+    },
+    {
+      "id": "free-things-to-do-in-destin",
+      "primaryKeyword": "free things to do in destin",
+      "secondaryKeywords": [
+        "free things to do in destin fl",
+        "cheap things to do in destin"
+      ],
+      "volume": 590,
+      "kd": 2,
+      "cpc": 2.93,
+      "intent": "informational",
+      "peakMonth": 6,
+      "cluster": "social",
+      "cta": "social",
+      "relevance": 1,
+      "articleType": "listicle",
+      "angle": "Free beaches, parks, sunsets, fireworks and community events. Brand and traffic builder.",
+      "status": "queued"
+    },
+    {
+      "id": "unique-date-night-ideas",
+      "primaryKeyword": "unique date night ideas",
+      "secondaryKeywords": [
+        "fun date night ideas",
+        "date night ideas for couples",
+        "romantic date ideas"
+      ],
+      "volume": 590,
+      "kd": 1,
+      "cpc": 0.54,
+      "intent": "informational",
+      "peakMonth": 1,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 1,
+      "articleType": "listicle",
+      "angle": "National audience: unique date ideas, with an Emerald Coast section. Traffic and brand; weak local conversion.",
+      "status": "queued"
+    }
+  ],
+  "landingPages": [
+    {
+      "note": "Transactional local queries: build dedicated service pages (src/content/services.js has a reserved `page` field) rather than blog posts. Blog posts in the business cluster should link to these once they exist.",
+      "keywords": [
+        {
+          "keyword": "web design destin",
+          "volume": 40,
+          "kd": 0,
+          "cpc": 44.04,
+          "target": "/business/websites/"
+        },
+        {
+          "keyword": "website design destin fl",
+          "volume": 40,
+          "kd": null,
+          "cpc": 44.04,
+          "target": "/business/websites/"
+        },
+        {
+          "keyword": "web design panama city beach",
+          "volume": 20,
+          "kd": null,
+          "cpc": null,
+          "target": "/business/websites/"
+        },
+        {
+          "keyword": "seo destin fl",
+          "volume": 20,
+          "kd": null,
+          "cpc": null,
+          "target": "/business/local-seo/"
+        },
+        {
+          "keyword": "marketing agency destin fl",
+          "volume": 10,
+          "kd": null,
+          "cpc": 1.71,
+          "target": "/business/"
+        },
+        {
+          "keyword": "social media management destin",
+          "volume": 10,
+          "kd": null,
+          "cpc": null,
+          "target": "/business/social-media/"
+        }
+      ]
+    }
+  ]
+}

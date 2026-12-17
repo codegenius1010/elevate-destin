@@ -7,7 +7,7 @@ Date Nights has its own checklist: [DATE_NIGHT_LAUNCH_CHECKLIST.md](DATE_NIGHT_L
 - [ ] **Choose the host** (Netlify or Cloudflare Pages recommended; both read `public/_redirects`). Build command: `npm run build`. Output folder: `dist`. Node 20+.
 - [ ] **Form endpoint**: create one (Formspree, Web3Forms, Basin, or a GoHighLevel webhook) and set `VITE_FORM_ENDPOINT`. Optionally set one per form, including `VITE_FORM_ENDPOINT_DATE_NIGHTS`. Send a test submission from each form. Until this is done, forms show a contact card, which is safe but captures fewer leads.
 - [ ] **Instagram community invite**: confirm `https://ig.me/j/ENzCLTbCvCcuTiFY/` (carried over from the old site) still opens the group. It's set in `src/content/site.js`.
-- [ ] **Confirm White Social credits**: Breanne Ponack Photography (@breanneponackphotography) and DJs IZECK and OCTAVIO. Add the DJs' Instagram handles if they want them linked.
+- [x] **Confirm White Social credits**: Breanne Ponack Photography (@breanneponackphotography) and DJs IZECK (@izeckmusicofficial) and DJTYPER (@djtyper), linked to their Instagram profiles.
 - [ ] **Photo approval**: the 45 photos and 2 videos in the "Ready" folder are published. Confirm that everyone pictured is OK with web use (see the checklist in `MEDIA_ASSET_GUIDE.md`).
 - [ ] **NYE 2026 details**: the page currently says "private residence in Destin" and "details to be announced." Update `events.js` only with confirmed details. Never add the address.
 

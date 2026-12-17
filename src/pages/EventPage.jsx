@@ -49,7 +49,11 @@ function Credits({ event }) {
 							<p className="credit__role">Music</p>
 							<h3>{entertainment.map((e) => e.name).join(' & ')}</h3>
 							<p>Thank you for setting the soundtrack for the night.</p>
-							{entertainment.filter((e) => e.url).map((e) => <a key={e.name} className="text-link" href={e.url} target="_blank" rel="noopener noreferrer"><span>{e.name}</span></a>)}
+							{entertainment.filter((e) => e.url).map((e) => (
+								<a key={e.name} className="text-link" href={e.url} target="_blank" rel="noopener noreferrer" data-track="partner_profile_click" data-track-partner={`dj_${e.instagram ?? e.name}`}>
+									<span>{e.name}{e.instagram ? ` · @${e.instagram}` : ''}</span><span className="sr-only"> on Instagram (opens in a new tab)</span>
+								</a>
+							))}
 						</li>
 					)}
 				</ul>

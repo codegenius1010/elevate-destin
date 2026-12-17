@@ -94,3 +94,31 @@ test('all referenced media files exist', () => {
 test('every image has alt text', () => {
 	for (const f of html) for (const [tag] of readFileSync(f, 'utf8').matchAll(/<img\b[^>]*>/g)) assert.match(tag, /\salt="/, `${f}: ${tag.slice(0, 80)}`)
 })
+
+test('blog: index is built, and posts are listed only once published', async () => {
+	const { default: posts } = await import('../src/content/blog/generated/posts.js')
+	assert.ok(existsSync(join(dist, 'blog/index.html')), 'blog index missing')
+	const sm = read('sitemap.xml')
+	const built = posts.filter((p) => existsSync(join(dist, `blog/${p.slug}/index.html`)))
+	for (const p of posts.filter((x) => x.status !== 'published')) assert.ok(!existsSync(join(dist, `blog/${p.slug}/index.html`)), `draft ${p.slug} was built`)
+	for (const p of built) {
+		const s = read(`blog/${p.slug}/index.html`)
+		assert.ok(sm.includes(`/blog/${p.slug}/<`), `${p.slug} missing from sitemap`)
+		assert.match(s, /"@type":"BlogPosting"/)
+		assert.match(s, /<article /)
+		assert.match(s, /id="article-body"/)
+		if (p.faqs.length) assert.match(s, /"@type":"FAQPage"/)
+	}
+	if (!built.length) assert.match(read('blog/index.html'), /noindex/)
+})
+
+test('blog: article text is prerendered but never shipped in the JavaScript bundle', async () => {
+	const { default: bodies } = await import('../src/content/blog/generated/bodies.js')
+	const js = text.filter(([f]) => f.endsWith('.js')).map(([, s]) => s).join('\n')
+	for (const [slug, html] of Object.entries(bodies)) {
+		// A long run of body text (from the middle of the article) must not appear in any script.
+		const plain = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+		const sample = plain.slice(Math.floor(plain.length / 2), Math.floor(plain.length / 2) + 80)
+		if (sample.length > 40) assert.ok(!js.includes(sample), `${slug}: article text found in the JS bundle`)
+	}
+})
