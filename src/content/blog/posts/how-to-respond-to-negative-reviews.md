@@ -106,10 +106,6 @@ While a report is pending, it still makes sense to post a calm reply. Readers wi
 - **Do not put gag clauses in your contracts.** The federal Consumer Review Fairness Act makes it illegal to use form-contract terms that bar customers from reviewing you or penalize them for doing it, according to the FTC.
 - **Do not ask only happy customers for reviews.** Google's policies prohibit discouraging negative reviews or selectively asking for positive ones.
 
-### A note for health businesses
-
-If you run a medical, dental, therapy, chiropractic or similar practice, the stakes are higher. Health providers have federal patient privacy obligations under HIPAA, so keep every reply general: do not confirm that the reviewer is a patient, and do not mention a visit, a treatment or a bill. Something like "We take all feedback seriously. Please call our office manager at [phone] so we can talk privately" is safer. Check your reply policy with your compliance adviser.
-
 ## The Emerald Coast angle: plan for peak season
 
 On the Emerald Coast, many of your customers are visitors. They tend to arrive in waves, during spring break and summer, when your team is stretched thinnest and reviews come in fastest. A visitor who leaves a frustrated review on Sunday is usually home by Monday, and you will not get a second chance in person.

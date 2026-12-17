@@ -99,7 +99,7 @@ Dueling pianos and a dance floor make Baytowne a good fit for a group that wants
 
 These are the rules most worth knowing before a group trip. They come from state law and official county sources.
 
-**Open containers in cars.** Under Florida's open container law (section 316.1936), drivers and passengers may not drink or hold an open alcoholic drink in a vehicle on the road. There is an exemption for passengers in a vehicle driven under contract by a driver with a commercial driver license with a passenger endorsement, and on such a bus. In practice, that means a properly licensed party bus or limo can allow drinks, and your rental SUV cannot. Ask the transportation company about the driver's license before you assume.
+**Open containers in cars.** Under Florida's open container law (section 316.1936), drivers and passengers may not drink or hold an open alcoholic drink in a vehicle on the road. There is an exemption for passengers in a vehicle driven under contract by a driver with a commercial driver license with a passenger endorsement, and on such a bus. Whether a particular party bus or limo qualifies depends on the vehicle and the driver, so ask the transportation company to confirm in writing that drinks are allowed. Never drink in a car someone in your group is driving, rental or not.
 
 **Drinking and boating.** The Florida Fish and Wildlife Conservation Commission (FWC) says it is illegal to operate a boat while impaired, and a boat operator is presumed impaired at a blood- or breath-alcohol level of .08 or higher. For an operator under 21, the limit is .02. A suspected operator must submit to sobriety and chemical tests.
 
@@ -140,7 +140,7 @@ The two main areas are HarborWalk Village on the Destin Harbor, with bars like C
 
 ### Can you drink in a party bus in Florida?
 
-Florida's open container law exempts passengers in a vehicle driven under contract by a driver with a commercial driver license with a passenger endorsement, and passengers on such a bus. Ask the company to confirm its driver's license before you book.
+Florida's open container law has an exemption for passengers in some commercially driven vehicles. Whether it covers a given party bus depends on the vehicle and the driver, so ask the company to confirm before you book. This is general information, not legal advice.
 
 ### How far in advance should we book a Destin bachelorette weekend?
 

@@ -215,7 +215,7 @@ export default [
 			"/business/"
 		],
 		"externalLinks": [],
-		"wordCount": 1915,
+		"wordCount": 1909,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -311,7 +311,7 @@ export default [
 			},
 			{
 				"question": "Can you drink in a party bus in Florida?",
-				"answer": "Florida's open container law exempts passengers in a vehicle driven under contract by a driver with a commercial driver license with a passenger endorsement, and passengers on such a bus. Ask the company to confirm its driver's license before you book."
+				"answer": "Florida's open container law has an exemption for passengers in some commercially driven vehicles. Whether it covers a given party bus depends on the vehicle and the driver, so ask the company to confirm before you book. This is general information, not legal advice."
 			},
 			{
 				"question": "How far in advance should we book a Destin bachelorette weekend?",
@@ -325,7 +325,7 @@ export default [
 			"/events/white-social-2026/"
 		],
 		"externalLinks": [],
-		"wordCount": 1958,
+		"wordCount": 1973,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -651,7 +651,7 @@ export default [
 			},
 			{
 				"question": "Can you drink alcohol at Crab Island?",
-				"answer": "Adults can bring their own, but alcohol is no longer sold there, and glass is not allowed. Florida's boating under the influence law still applies to whoever drives the boat, so plan for a sober driver or hire a captain."
+				"answer": "Alcohol is no longer sold there. Tourism sites say adults may bring their own, but Okaloosa County regulates alcohol at Crab Island by ordinance, so check the county's current rules before you go. Glass is not allowed. Florida's boating under the influence law still applies to whoever drives the boat, so plan for a sober driver or hire a captain."
 			},
 			{
 				"question": "When is the best time to go to Crab Island?",
@@ -670,7 +670,7 @@ export default [
 			"/events/white-social-2026/"
 		],
 		"externalLinks": [],
-		"wordCount": 1980,
+		"wordCount": 1998,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -752,7 +752,7 @@ export default [
 		"faqs": [
 			{
 				"question": "Is it illegal to charge a 3% credit card fee in Florida?",
-				"answer": "Florida's statute still prohibits credit card surcharges, but the Eleventh Circuit struck that ban down as unconstitutional in 2015, and the U.S. Supreme Court declined to review the case in 2017. Card network rules still apply: Visa caps surcharges at 3% and bars them on debit and prepaid cards. Talk to a Florida attorney before you start one."
+				"answer": "It is not a simple yes or no. Florida's statute prohibits credit card surcharges, a federal appeals court held that ban unconstitutional in 2015, and the statute has not been repealed. Card network rules apply either way: Visa caps surcharges at 3% and bars them on debit and prepaid cards. Talk to a Florida attorney before you start one."
 			},
 			{
 				"question": "Who pays the credit card processing fee?",
@@ -778,7 +778,7 @@ export default [
 			"/partners/"
 		],
 		"externalLinks": [],
-		"wordCount": 1998,
+		"wordCount": 1975,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2126,8 +2126,8 @@ export default [
 			"/business/"
 		],
 		"externalLinks": [],
-		"wordCount": 1987,
-		"readingMinutes": 9,
+		"wordCount": 1904,
+		"readingMinutes": 8,
 		"h1Count": 0
 	},
 	{

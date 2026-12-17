@@ -70,7 +70,7 @@ We do not run boat tours and are not recommending any one company. Check an oper
 
 Crab Island rules come from several layers at once: Okaloosa County, the National Park Service, Florida boating law, and federal law on the water. Here is what we could confirm from official and tourism sources.
 
-**Alcohol.** Alcohol is no longer sold at Crab Island. Visit Florida and CrabIsland.com both say adults may bring their own. Okaloosa County lists Ordinance 18-19 as covering alcoholic beverages and the anchoring or mooring of floating structures at Crab Island, and points to the full text on Municode, so read the current ordinance if you need the exact wording.
+**Alcohol.** Alcohol is no longer sold at Crab Island. Tourism sites such as Visit Florida and CrabIsland.com say adults may bring their own, but Okaloosa County regulates alcohol at Crab Island through Ordinance 18-19 (which also covers anchoring and mooring floating structures), and local rules can change. Check the county's current rules before you pack a cooler.
 
 **Boating under the influence.** Florida law still applies on the sandbar. FWC says a boat operator is presumed under the influence at a blood or breath alcohol level of .08 or higher, and an operator under 21 is in violation at .02. Pick a sober driver before you leave the dock, or hire a captain.
 
@@ -151,7 +151,7 @@ We know of no fee to be on the sandbar itself. What costs money is getting there
 
 ### Can you drink alcohol at Crab Island?
 
-Adults can bring their own, but alcohol is no longer sold there, and glass is not allowed. Florida's boating under the influence law still applies to whoever drives the boat, so plan for a sober driver or hire a captain.
+Alcohol is no longer sold there. Tourism sites say adults may bring their own, but Okaloosa County regulates alcohol at Crab Island by ordinance, so check the county's current rules before you go. Glass is not allowed. Florida's boating under the influence law still applies to whoever drives the boat, so plan for a sober driver or hire a captain.
 
 ### When is the best time to go to Crab Island?
 

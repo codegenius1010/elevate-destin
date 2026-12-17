@@ -128,13 +128,13 @@ Can you pass the cost to customers? That depends on card network rules and state
 
 **Card network rules.** Visa's surcharging guidance says surcharges apply only to credit transactions in the U.S., and debit and prepaid cards cannot be surcharged. You must notify your acquirer 30 days before you start, disclose the surcharge at the point of entry and at the point of sale, and show the surcharge as its own line on the receipt. The surcharge cannot exceed your cost of acceptance, and Visa caps it at 3%. According to a law firm summary of the change, Visa lowered its cap from 4% to 3% effective April 15, 2023, while Mastercard's cap remained 4%. Check your processor's current guidance for each card brand you accept.
 
-**Florida's surcharge law.** Section 501.0117 of the Florida Statutes still says a seller may not add a surcharge for paying by credit card, while it allows a discount for paying by cash or other means. Violations are listed as a second-degree misdemeanor. However, on November 4, 2015, a divided panel of the U.S. Court of Appeals for the Eleventh Circuit, in *Dana's Railroad Supply v. Attorney General*, held that the surcharge ban is an unconstitutional abridgment of free speech. Florida asked the U.S. Supreme Court to review that ruling, and the Court denied the petition on April 3, 2017.
+**Florida's surcharge law.** Section 501.0117 of the Florida Statutes says a seller may not add a surcharge for paying by credit card, while it allows a discount for paying by cash or other means. In 2015, the U.S. Court of Appeals for the Eleventh Circuit held in *Dana's Railroad Supply v. Attorney General* that the surcharge ban was unconstitutional, and in 2017 the U.S. Supreme Court declined to review that decision.
 
-So the statute is still in the books, but a federal appeals court has held it unconstitutional, and the Supreme Court left that ruling in place. Because the statute has not been repealed and laws can change, talk to a Florida attorney before you add a surcharge. We are not giving legal advice here.
+The statute has not been repealed, though, and how it applies today is a legal question we can't answer for you. Talk to a Florida attorney and your processor before you add a surcharge. This is general information, not legal advice.
 
 **Cash discounts.** Florida's statute allows discounts for paying by cash or other means: a lower price for cash rather than an extra charge for cards. Disclose it clearly, and ask your processor about its rules for cash discount programs.
 
-**Restaurants: the operations charge law.** Starting July 1, 2026, Florida's section 509.214 treats credit card surcharges at public food service establishments as an "operations charge." Restaurants must show the amount or percentage and its purpose on menus, contracts and ordering platforms, note it on the bill, and list it on its own line on the receipt.
+**Restaurants: the operations charge law.** Starting July 1, 2026, Florida's section 509.214 treats credit card surcharges at public food service establishments as an "operations charge." Our reading is that restaurants must show the amount or percentage and its purpose on menus, contracts and ordering platforms, note it on the bill, and list it on its own line on the receipt. Read the statute itself and ask your attorney how it applies to your restaurant.
 
 ## When a processing review pays off
 
@@ -148,7 +148,7 @@ You can also [learn more about Elevate Destin](/about/), meet the local business
 
 ### Is it illegal to charge a 3% credit card fee in Florida?
 
-Florida's statute still prohibits credit card surcharges, but the Eleventh Circuit struck that ban down as unconstitutional in 2015, and the U.S. Supreme Court declined to review the case in 2017. Card network rules still apply: Visa caps surcharges at 3% and bars them on debit and prepaid cards. Talk to a Florida attorney before you start one.
+It is not a simple yes or no. Florida's statute prohibits credit card surcharges, a federal appeals court held that ban unconstitutional in 2015, and the statute has not been repealed. Card network rules apply either way: Visa caps surcharges at 3% and bars them on debit and prepaid cards. Talk to a Florida attorney before you start one.
 
 ### Who pays the credit card processing fee?
 
