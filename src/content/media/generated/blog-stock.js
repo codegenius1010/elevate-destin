@@ -377,5 +377,203 @@ export default {
 		"thumb": "/media/blog/photos/bs-open-sign-480.webp",
 		"color": "rgb(248 248 248)",
 		"og": "/media/blog/bs-open-sign-og.jpg"
+	},
+	"bs-jetty-fishing-red-jacket": {
+		"width": 5238,
+		"height": 3567,
+		"src": "/media/blog/photos/bs-jetty-fishing-red-jacket-960.webp",
+		"srcset": "/media/blog/photos/bs-jetty-fishing-red-jacket-480.webp 480w, /media/blog/photos/bs-jetty-fishing-red-jacket-960.webp 960w, /media/blog/photos/bs-jetty-fishing-red-jacket-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-jetty-fishing-red-jacket-480.webp",
+		"color": "rgb(248 232 232)",
+		"og": "/media/blog/bs-jetty-fishing-red-jacket-og.jpg"
+	},
+	"bs-gumbo-shrimp-bowl": {
+		"width": 4605,
+		"height": 3115,
+		"src": "/media/blog/photos/bs-gumbo-shrimp-bowl-960.webp",
+		"srcset": "/media/blog/photos/bs-gumbo-shrimp-bowl-480.webp 480w, /media/blog/photos/bs-gumbo-shrimp-bowl-960.webp 960w, /media/blog/photos/bs-gumbo-shrimp-bowl-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-gumbo-shrimp-bowl-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-gumbo-shrimp-bowl-og.jpg"
+	},
+	"bs-kids-digging-white-sand": {
+		"width": 3896,
+		"height": 2268,
+		"src": "/media/blog/photos/bs-kids-digging-white-sand-960.webp",
+		"srcset": "/media/blog/photos/bs-kids-digging-white-sand-480.webp 480w, /media/blog/photos/bs-kids-digging-white-sand-960.webp 960w, /media/blog/photos/bs-kids-digging-white-sand-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-kids-digging-white-sand-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-kids-digging-white-sand-og.jpg"
+	},
+	"bs-seafood-boil-oceanview": {
+		"width": 3429,
+		"height": 2196,
+		"src": "/media/blog/photos/bs-seafood-boil-oceanview-960.webp",
+		"srcset": "/media/blog/photos/bs-seafood-boil-oceanview-480.webp 480w, /media/blog/photos/bs-seafood-boil-oceanview-960.webp 960w, /media/blog/photos/bs-seafood-boil-oceanview-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-seafood-boil-oceanview-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-seafood-boil-oceanview-og.jpg"
+	},
+	"bs-holiday-lit-boat-dock": {
+		"width": 3771,
+		"height": 2121,
+		"src": "/media/blog/photos/bs-holiday-lit-boat-dock-960.webp",
+		"srcset": "/media/blog/photos/bs-holiday-lit-boat-dock-480.webp 480w, /media/blog/photos/bs-holiday-lit-boat-dock-960.webp 960w, /media/blog/photos/bs-holiday-lit-boat-dock-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-holiday-lit-boat-dock-480.webp",
+		"color": "rgb(8 8 8)",
+		"og": "/media/blog/bs-holiday-lit-boat-dock-og.jpg"
+	},
+	"bs-ice-skating-string-lights": {
+		"width": 7944,
+		"height": 5299,
+		"src": "/media/blog/photos/bs-ice-skating-string-lights-960.webp",
+		"srcset": "/media/blog/photos/bs-ice-skating-string-lights-480.webp 480w, /media/blog/photos/bs-ice-skating-string-lights-960.webp 960w, /media/blog/photos/bs-ice-skating-string-lights-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-ice-skating-string-lights-480.webp",
+		"color": "rgb(200 184 168)",
+		"og": "/media/blog/bs-ice-skating-string-lights-og.jpg"
+	},
+	"bs-bowling-couple-lanes": {
+		"width": 3835,
+		"height": 2557,
+		"src": "/media/blog/photos/bs-bowling-couple-lanes-960.webp",
+		"srcset": "/media/blog/photos/bs-bowling-couple-lanes-480.webp 480w, /media/blog/photos/bs-bowling-couple-lanes-960.webp 960w, /media/blog/photos/bs-bowling-couple-lanes-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-bowling-couple-lanes-480.webp",
+		"color": "rgb(8 8 8)",
+		"og": "/media/blog/bs-bowling-couple-lanes-og.jpg"
+	},
+	"bs-lightning-gulf-night": {
+		"width": 5242,
+		"height": 2949,
+		"src": "/media/blog/photos/bs-lightning-gulf-night-960.webp",
+		"srcset": "/media/blog/photos/bs-lightning-gulf-night-480.webp 480w, /media/blog/photos/bs-lightning-gulf-night-960.webp 960w, /media/blog/photos/bs-lightning-gulf-night-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-lightning-gulf-night-480.webp",
+		"color": "rgb(24 24 40)",
+		"og": "/media/blog/bs-lightning-gulf-night-og.jpg"
+	},
+	"bs-gulf-beach-october-quiet": {
+		"width": 3778,
+		"height": 2125,
+		"src": "/media/blog/photos/bs-gulf-beach-october-quiet-960.webp",
+		"srcset": "/media/blog/photos/bs-gulf-beach-october-quiet-480.webp 480w, /media/blog/photos/bs-gulf-beach-october-quiet-960.webp 960w, /media/blog/photos/bs-gulf-beach-october-quiet-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-gulf-beach-october-quiet-480.webp",
+		"color": "rgb(200 200 216)",
+		"og": "/media/blog/bs-gulf-beach-october-quiet-og.jpg"
+	},
+	"bs-sailboat-golden-hour-sea": {
+		"width": 5157,
+		"height": 3438,
+		"src": "/media/blog/photos/bs-sailboat-golden-hour-sea-960.webp",
+		"srcset": "/media/blog/photos/bs-sailboat-golden-hour-sea-480.webp 480w, /media/blog/photos/bs-sailboat-golden-hour-sea-960.webp 960w, /media/blog/photos/bs-sailboat-golden-hour-sea-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-sailboat-golden-hour-sea-480.webp",
+		"color": "rgb(72 56 40)",
+		"og": "/media/blog/bs-sailboat-golden-hour-sea-og.jpg"
+	},
+	"bs-dune-lake-gulf-aerial": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-dune-lake-gulf-aerial-960.webp",
+		"srcset": "/media/blog/photos/bs-dune-lake-gulf-aerial-480.webp 480w, /media/blog/photos/bs-dune-lake-gulf-aerial-960.webp 960w, /media/blog/photos/bs-dune-lake-gulf-aerial-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-dune-lake-gulf-aerial-480.webp",
+		"color": "rgb(8 120 184)",
+		"og": "/media/blog/bs-dune-lake-gulf-aerial-og.jpg"
+	},
+	"bs-dolphins-leaping-teal": {
+		"width": 5700,
+		"height": 3800,
+		"src": "/media/blog/photos/bs-dolphins-leaping-teal-960.webp",
+		"srcset": "/media/blog/photos/bs-dolphins-leaping-teal-480.webp 480w, /media/blog/photos/bs-dolphins-leaping-teal-960.webp 960w, /media/blog/photos/bs-dolphins-leaping-teal-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-dolphins-leaping-teal-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-dolphins-leaping-teal-og.jpg"
+	},
+	"bs-kayaks-gulf-destin-aerial": {
+		"width": 5616,
+		"height": 3744,
+		"src": "/media/blog/photos/bs-kayaks-gulf-destin-aerial-960.webp",
+		"srcset": "/media/blog/photos/bs-kayaks-gulf-destin-aerial-480.webp 480w, /media/blog/photos/bs-kayaks-gulf-destin-aerial-960.webp 960w, /media/blog/photos/bs-kayaks-gulf-destin-aerial-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-kayaks-gulf-destin-aerial-480.webp",
+		"color": "rgb(72 168 136)",
+		"og": "/media/blog/bs-kayaks-gulf-destin-aerial-og.jpg"
+	},
+	"bs-grayton-beach-coastline-aerial": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-grayton-beach-coastline-aerial-960.webp",
+		"srcset": "/media/blog/photos/bs-grayton-beach-coastline-aerial-480.webp 480w, /media/blog/photos/bs-grayton-beach-coastline-aerial-960.webp 960w, /media/blog/photos/bs-grayton-beach-coastline-aerial-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-grayton-beach-coastline-aerial-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-grayton-beach-coastline-aerial-og.jpg"
+	},
+	"bs-western-lake-outfall-grayton": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-western-lake-outfall-grayton-960.webp",
+		"srcset": "/media/blog/photos/bs-western-lake-outfall-grayton-480.webp 480w, /media/blog/photos/bs-western-lake-outfall-grayton-960.webp 960w, /media/blog/photos/bs-western-lake-outfall-grayton-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-western-lake-outfall-grayton-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-western-lake-outfall-grayton-og.jpg"
+	},
+	"bs-wine-glasses-rose-white-row": {
+		"width": 5917,
+		"height": 3945,
+		"src": "/media/blog/photos/bs-wine-glasses-rose-white-row-960.webp",
+		"srcset": "/media/blog/photos/bs-wine-glasses-rose-white-row-480.webp 480w, /media/blog/photos/bs-wine-glasses-rose-white-row-960.webp 960w, /media/blog/photos/bs-wine-glasses-rose-white-row-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-wine-glasses-rose-white-row-480.webp",
+		"color": "rgb(8 24 8)",
+		"og": "/media/blog/bs-wine-glasses-rose-white-row-og.jpg"
+	},
+	"bs-paddleboard-couple-dusk": {
+		"width": 8192,
+		"height": 5464,
+		"src": "/media/blog/photos/bs-paddleboard-couple-dusk-960.webp",
+		"srcset": "/media/blog/photos/bs-paddleboard-couple-dusk-480.webp 480w, /media/blog/photos/bs-paddleboard-couple-dusk-960.webp 960w, /media/blog/photos/bs-paddleboard-couple-dusk-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-paddleboard-couple-dusk-480.webp",
+		"color": "rgb(184 200 200)",
+		"og": "/media/blog/bs-paddleboard-couple-dusk-og.jpg"
+	},
+	"bs-pcb-resort-beach-aerial": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-pcb-resort-beach-aerial-960.webp",
+		"srcset": "/media/blog/photos/bs-pcb-resort-beach-aerial-480.webp 480w, /media/blog/photos/bs-pcb-resort-beach-aerial-960.webp 960w, /media/blog/photos/bs-pcb-resort-beach-aerial-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-pcb-resort-beach-aerial-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-pcb-resort-beach-aerial-og.jpg"
+	},
+	"bs-spa-room-plants-two-tables": {
+		"width": 7068,
+		"height": 4819,
+		"src": "/media/blog/photos/bs-spa-room-plants-two-tables-960.webp",
+		"srcset": "/media/blog/photos/bs-spa-room-plants-two-tables-480.webp 480w, /media/blog/photos/bs-spa-room-plants-two-tables-960.webp 960w, /media/blog/photos/bs-spa-room-plants-two-tables-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-spa-room-plants-two-tables-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-spa-room-plants-two-tables-og.jpg"
+	},
+	"bs-couples-room-towels-gray": {
+		"width": 3600,
+		"height": 2250,
+		"src": "/media/blog/photos/bs-couples-room-towels-gray-960.webp",
+		"srcset": "/media/blog/photos/bs-couples-room-towels-gray-480.webp 480w, /media/blog/photos/bs-couples-room-towels-gray-960.webp 960w, /media/blog/photos/bs-couples-room-towels-gray-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-couples-room-towels-gray-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-couples-room-towels-gray-og.jpg"
+	},
+	"bs-kayak-couple-orange": {
+		"width": 7360,
+		"height": 4912,
+		"src": "/media/blog/photos/bs-kayak-couple-orange-960.webp",
+		"srcset": "/media/blog/photos/bs-kayak-couple-orange-480.webp 480w, /media/blog/photos/bs-kayak-couple-orange-960.webp 960w, /media/blog/photos/bs-kayak-couple-orange-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-kayak-couple-orange-480.webp",
+		"color": "rgb(168 184 200)",
+		"og": "/media/blog/bs-kayak-couple-orange-og.jpg"
+	},
+	"bs-pasta-making-couple-kitchen": {
+		"width": 5600,
+		"height": 3733,
+		"src": "/media/blog/photos/bs-pasta-making-couple-kitchen-960.webp",
+		"srcset": "/media/blog/photos/bs-pasta-making-couple-kitchen-480.webp 480w, /media/blog/photos/bs-pasta-making-couple-kitchen-960.webp 960w, /media/blog/photos/bs-pasta-making-couple-kitchen-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-pasta-making-couple-kitchen-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-pasta-making-couple-kitchen-og.jpg"
 	}
 }

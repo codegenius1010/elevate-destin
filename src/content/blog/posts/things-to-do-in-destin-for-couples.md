@@ -77,6 +77,8 @@ One rule on every Destin beach: the city lists pets, fires, fireworks, glass, li
 
 Seeing the sky change color from the water is one of the most romantic things to do in Destin, and there is an option for every budget and dress code.
 
+![A couple watching the sunset from the deck of a sailboat](media:bs-couple-boat-sunset)
+
 **Sunset and dolphin cruise.** The [SOL y LUNA](https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise), a 54-foot yacht, runs a Sunset & Dolphin Cruise from Baytowne Marina in Sandestin. The resort lists it at 6:30 PM, lasting about an hour and a half on Choctawhatchee Bay with a narrated look for dolphins. Times change with the season, so confirm before you book.
 
 **Dinner cruise.** For a dressed-up evening, the [SOLARIS](https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise) is a custom-built 125-foot dining yacht with three decks of indoor and outdoor space. Sandestin says it runs dinner and dancing cruises weekly, year-round, with live music and a sky deck for stargazing. Prices and schedules are not listed on the resort pages, so check the booking page first.
@@ -103,6 +105,8 @@ If you would rather not drive a boat, Sandestin's SOL y LUNA runs a [4.5-hour Cr
 
 For a quiet morning away from the crowds, drive east to [Topsail Hill Preserve State Park](https://www.floridastateparks.org/parks-and-trails/topsail-hill-preserve-state-park), on Scenic Highway 30A in Santa Rosa Beach. The park brochure describes 1,640 acres of beach, rare coastal dune lakes and old-growth longleaf pine, with the 2.5-mile Morris Lake Nature Trail running along a dune lake. A tram runs from the day-use lot to the beach, or you can walk or bike the trail down. It opens at 8 a.m., closes at sunset, and charges an entrance fee.
 
+![Aerial view of a coastal dune lake flowing through white dunes to the emerald Gulf](media:bs-dune-lake-gulf-aerial)
+
 ## Spend an evening at Baytowne Wharf or HarborWalk Village
 
 Destin's two waterfront villages are made for a walk-around date.
@@ -114,6 +118,8 @@ Destin's two waterfront villages are made for a walk-around date.
 ## Dinner with a view
 
 A long dinner is still the backbone of a good date. For the view, [Beach Walk Café](https://www.hendersonparkinn.com/dine/beachwalk-cafe/) at the Henderson Park Inn calls itself the only fine dining directly on the Gulf, and [The Edge](https://edgeseafood.com) and [Marina Cafe](https://www.marinacafe.com/) look out over the Destin Harbor. For a full resort evening, [Hilton Sandestin Beach](https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat) pairs Seagar's Prime Steaks & Seafood with its Serenity by the Sea Spa, so there is no driving between the two. Book ahead in spring and summer, and see our [romantic restaurants guide](/blog/romantic-restaurants-in-destin/) for more tables and how to get one.
+
+![A couple toasting with white wine over a candlelit dinner](media:bs-candlelit-dinner)
 
 ## When it rains
 

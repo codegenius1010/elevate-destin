@@ -67,6 +67,8 @@ January is the quietest month for events in Destin, and that is part of its appe
 
 February is when the event calendar wakes up, mostly at Baytowne Wharf.
 
+![A Mardi Gras mask and purple, green and gold beads](media:bs-mardi-gras)
+
 - **Sandestin Gumbo Festival.** The 38th annual festival is listed for Friday, February 19 to Saturday, February 20, 2027 at The Village of Baytowne Wharf.
 - **Mardi Gras at Baytowne.** In 2026, Sandestin listed a Mardi Gras Parade on February 15 and a "Baytowne Mardi Gras Pardi" on February 17. Look for this year's dates in late January.
 - **Spring Craft Show.** The [City of Destin](https://www.cityofdestin.com/103/CommunityFamily-Events) holds a craft show at the Destin Community Center in February. In 2026 it ran February 13 and 14.
@@ -96,6 +98,8 @@ April is wine month on this part of the coast.
 ### June
 
 The **[Emerald Coast Blue Marlin Classic](https://www.sandestin.com/things-to-do/events/emerald-coast-blue-marlin-classic)** is a big-game fishing tournament you can enjoy from shore. The 25th annual tournament is set for June 16-20, 2027 at Baytowne Marina in Sandestin. Sandestin describes a shore festival open to the public with live music, a vendor village, fireworks, and nightly weigh-ins at the marina.
+
+![Fireworks bursting over the water at night](media:bs-fireworks)
 
 ### July
 
@@ -133,6 +137,8 @@ October also brings the city's Fall Festival and Fall Community Yard Sale at the
 ## The holiday season: December events in Destin
 
 December has the most going on of any month, and much of it is free.
+
+![Palm trees wrapped in white holiday lights at night](media:bs-palm-lights)
 
 - **Christmas Tree Lighting.** The City of Destin lights its tree at the Destin Community Center in early December.
 - **City of Destin Christmas Parade.** The 42nd annual parade was December 12, 2026, along Highway 98 from Beach Drive to Stahlman Avenue. It is usually on a Saturday in mid-December.

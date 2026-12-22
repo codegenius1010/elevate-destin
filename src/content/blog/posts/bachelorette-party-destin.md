@@ -60,6 +60,8 @@ This plan assumes a Friday-to-Sunday trip with a group of 8 to 15. Swap days aro
 
 Crab Island is the centerpiece of most Destin bachelorette weekends, and it is not quite an island. It is a large submerged sandbar in Choctawhatchee Bay, north of the Destin bridge, and it sits within Gulf Islands National Seashore. [Visit Florida](https://www.visitflorida.com/travel-ideas/articles/crab-island-off-destin-beach/) describes it as about five minutes by boat from Destin Harbor, with water roughly 1 to 4 feet deep over the sandbar. You anchor, hop off, and stand around in the water.
 
+![Aerial view of boats gathered at Crab Island beside the Destin bridge](media:bs-crab-island)
+
 A few things to know before you book:
 
 - **You need a boat.** Visit Florida is clear that you cannot swim to Crab Island: it is too far from shore and the currents are strong.
@@ -84,6 +86,8 @@ Call ahead for any table over six people, and ask whether the restaurant takes r
 ## Destin bachelorette nightlife: the harbor or Baytowne Wharf
 
 There are two main nightlife areas: the Destin Harbor and Baytowne Wharf in Sandestin. Pick one per night rather than trying to hop between them.
+
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
 
 **HarborWalk Village and the Destin Harbor.** The official Destin tourism listing places HarborWalk Village at 10 Harbor Boulevard, with restaurants, clubs and nightlife, and weekly fireworks. Its directory includes Coyote Ugly Saloon, Margaritaville, On the Rocks cocktail bar, the walk-up Crafty Siren, and Fish Heads Bar, a tiki bar with live music on select summer evenings. AJ's is a short walk down Harbor Boulevard. This is the better choice if you want to wander from bar to bar on foot.
 

@@ -65,6 +65,8 @@ Every place here was checked against its own website or an official park or tour
 
 **A blanket on the beach.** Henderson Beach State Park has more than a mile of beach backed by dunes instead of towers. Its brochure lists hours of 8 a.m. until sunset with an entrance fee, and the park website describes a day-use reservation system, so check the [park page](https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park) before you go. Walk the three-quarter-mile dune trail first, then settle in on the sand. Destin's beaches don't allow glass, so pack drinks in cans or a thermos.
 
+![A couple walking barefoot on the sand at sunset, holding hands](media:bs-couple-hands-sunset)
+
 **A sunset cruise.** Sandestin's [SOL y LUNA](https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise) runs a Sunset & Dolphin Cruise from Baytowne Marina, about an hour and a half on Choctawhatchee Bay. It is an easy first date: no planning, no driving, and something to talk about. For private charters and other boats, see our [Destin sunset cruise guide](/blog/destin-sunset-cruise/).
 
 **A rooftop drink.** SkyBar, the adults-only rooftop at [The Edge](https://edgeseafood.com) on the Destin Harbor Boardwalk, invites you to "catch the sunset from the couches," with a fire pit after dark. Seating is first come, first served.
@@ -84,6 +86,8 @@ Book ahead from spring through summer and on holiday weekends. Our [romantic res
 
 **Paddle the harbor.** [Kitty Hawk Kites](https://www.kittyhawk.com/locations/destin-kitty-hawk-kites) at HarborWalk Village rents kayaks and stand-up paddleboards. Go in the morning for calmer water, then have lunch on the boardwalk.
 
+![Two people paddling kayaks over clear turquoise Gulf water off Destin, seen from above](media:bs-kayaks-gulf-destin-aerial)
+
 **Kayak after dark.** [Get Up and Go Kayaking](https://getupandgokayaking.com/locations/destin/), which launches in Mary Esther west of Destin, runs a guided Sunset Clear Kayak Tour and a night Glow Tour, each about 90 minutes, with lights that show the water below. It is one of the more memorable things to do in Destin at night.
 
 **Mini golf.** [The Track](https://funatthetrack.com/pages/destin-location) on Highway 98 has two 18-hole courses, Island and Mountain, plus go-karts. It is a good, low-pressure first date. Its tracks close when wet.
@@ -95,6 +99,8 @@ Summer storms usually pass within the hour. When the rain settles in for the eve
 - **[Escapology](https://www.escapology.com/destin-fl/)** in Miramar Beach runs private 60-minute escape rooms. It suggests allowing 90 minutes for the whole visit. Book ahead, because everyone has the same idea on a wet night.
 - **A movie at [Destin Commons](https://destincommons.com/enjoy-entertainment/experiences/)**, whose official site points to its IMAX theater.
 - **A show at the [Mattie Kelly Arts Center](https://www.mattiekellyartscenter.org/)** in Niceville, about a half-hour drive, which hosts touring shows and the Northwest Florida Symphony Orchestra.
+
+![Raindrops on a window looking out at the coast](media:bs-rain-window)
 
 More indoor options are in our [rainy day guide](/blog/things-to-do-in-destin-when-it-rains/).
 

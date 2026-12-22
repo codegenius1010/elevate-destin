@@ -52,6 +52,8 @@ Every price and rule here comes from the operator’s own site as of December 20
 
 This is the most common sunset cruise in Destin: big boats, short trips, and departure times that move with the sunset.
 
+![Two bottlenose dolphins leaping out of clear green water](media:bs-dolphins-leaping-teal)
+
 **Southern Star.** The [Southern Star](https://southernstardolphincruise.com/cruises/sunset/) sails from HarborWalk Village (100 Harbor Boulevard, Suite A, marina level) on a 1.5-hour narrated Sunset Dolphin Cruise. As of December 2026 its site lists $39 for adults 15 and over, $29 for children 3 to 14 and $5 for infants 2 and under, and notes that peak prices may apply to popular summer cruise times. All ages are welcome, there is a full snack bar, and the boat carries up to 140 passengers. Departure times "vary based on sunset times." Check in at least 30 minutes early; the site lists HarborWalk parking at $10 per vehicle, $20 in peak season.
 
 **SunVenture Cruises.** [SunVenture](https://sunventurecruises.com/dolphin-cruises) runs a 1.5-hour sunset dolphin cruise from two docks: Heron Harbor in Destin (314 Harbor Boulevard) and Baytowne Marina in Sandestin (8330 Mike Hayes Drive, Miramar Beach). The two trips differ. The Sandestin cruise stays in Choctawhatchee Bay; the Destin cruise heads into the Gulf as well as the bay, depending on conditions. As of December 2026 its site lists the Sandestin cruise at $35 for adults 15 and over and $25 for children 3 to 14, and the Destin cruise at $30 and $22. Infants ride free but still need a ticket. You may bring your own snacks and drinks in a cooler, with no glass. The page does not spell out an alcohol policy, so ask before you pack one.
@@ -83,11 +85,15 @@ The same company also lists a [1.5-hour Sunset Dolphin Cruise](https://buccaneer
 
 **Sailing and small catamarans.** Several small operators run sunset sails out of the Destin Harbor, usually for a single small group with a captain. They are quieter than the big boats and suit a couple who wants the sunset to themselves. We could not confirm individual sailboats’ details on their own sites, so we do not name them; if you book one, ask the questions below.
 
+![A sailboat silhouetted against an orange sunset sky on open water](media:bs-sailboat-golden-hour-sea)
+
 **Private charters.** SunVenture’s two-deck SOL y LUNA and SOL y LUNA II each take up to 104 guests, and its sister yacht SOLARIS takes up to 149. As of December 2026 its site lists private charters from $1,900 between October and April and from $2,500 between May and September, at a fixed rate up to the boat’s capacity. Catering and bar service come through its sister companies. Charters leave from Baytowne Marina or Heron Harbor, and canceling a private charter forfeits the retainer. This is a group option, for rehearsal dinners, birthdays and company outings, rather than a date.
 
 ## Sunset times in Destin by season
 
 Sunset cruises are timed around the sunset, so the season changes your whole evening. These are 2026 sunset times for Destin from [timeanddate.com](https://www.timeanddate.com/sun/usa/destin), in local time; they shift by only a minute or two from year to year.
+
+![Sunset behind a long bridge, with jet skis tied up at a dock](media:bs-bridge-sunset)
 
 | Season | Sunset in Destin |
 | --- | --- |

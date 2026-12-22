@@ -49,6 +49,8 @@ Everything here was checked against each spa’s own site or an official listing
 
 **Resort spas** are where you go for the whole experience. A treatment often comes with time in a steam room, sauna, relaxation lounge or pool, so plan to arrive early and stay late. Some resort spas welcome the public, while others do not say clearly on their websites. If you are not staying at the resort, call and ask.
 
+![A bright spa treatment room with two massage tables, white linens and potted plants](media:bs-spa-room-plants-two-tables)
+
 **Day spas** are usually smaller and focused on the treatment itself. They tend to be easier to fit into a busy vacation day, and many are in plazas with easy parking.
 
 **Med spas** are a different category. They offer treatments that are medical, not just relaxing, so the questions you ask should be medical too. Florida law requires each licensed health care clinic to appoint a medical director or clinic director who agrees in writing to accept legal responsibility for the clinic’s activities, including verifying that its practitioners are licensed ([section 400.9935, Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2025/400.9935)). Before you book a med spa treatment, ask who the medical director is and who will perform your treatment.
@@ -109,6 +111,8 @@ Cancellation rules are strict too. The Henderson Spa, Emerald Grande, Spa Lillia
 ## Couples treatments and a private spa night for two
 
 Most spas on this list offer some form of couples or side-by-side treatment, such as Spa Pearl’s dual room or Emerald Sanctuary’s couples treatments. We cover the options in detail in our [couples massage guide for Destin](/blog/couples-massage-destin/).
+
+![A couple relaxing side by side during a couples massage](media:bs-couples-massage)
 
 If what you want is time together rather than a treatment, that is what we are building with Elevate Date Nights: [a private, by-the-hour spa experience for couples](/date-nights/) at a private property in Destin. It includes a private hot tub under the open sky, a cold plunge, a spa shower, a massage chair, a firepit with s’mores, and plush robes and towels, with no one else around. We do not offer massage or other spa treatments. Date Nights is not booking yet, but you can join the priority list.
 

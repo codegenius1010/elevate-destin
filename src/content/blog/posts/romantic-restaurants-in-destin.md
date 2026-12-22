@@ -64,6 +64,8 @@ Below are our picks, grouped by the kind of night you want. Every restaurant her
 
 If the view is the point of the night, start here.
 
+![Sunset behind a long bridge, with jet skis tied up at a dock](media:bs-bridge-sunset)
+
 **Beach Walk Café, Destin.** Inside the adults-only Henderson Park Inn on Scenic Highway 98, Beach Walk Café calls itself "the only fine-dining directly on the Gulf of Mexico." The inn sits along the shoreline of Henderson Beach State Park, and the restaurant points to Gulf sunsets and "star-speckled skies" after dark. The menu is Gulf-to-table, with daily fresh-catch features alongside steaks and vegetarian options. Dinner is served daily from 5 to 9 PM, reservations are available through OpenTable, attire is resort casual, and diners must be 13 or older.
 
 **The Edge Seafood Restaurant & SkyBar, Destin Harbor.** The Edge is built directly over the water on the Destin Harbor Boardwalk, with covered outdoor seating and views from both levels. Upstairs, SkyBar is an adults-only rooftop bar where, in the restaurant's words, you can "catch the sunset from the couches," with a fire pit and underwater lights after dark. The menu is upscale-casual coastal food built around Florida seafood, plus steaks, chicken and duck. The main level takes reservations for brunch, lunch and dinner; SkyBar seating is first come, first served.
@@ -79,6 +81,8 @@ If the view is the point of the night, start here.
 ## Fine dining for a slower evening
 
 These are the places for a longer dinner, a good bottle of wine and a reason to dress up.
+
+![A couple at dinner in a warmly lit restaurant at night](media:bs-dinner-night)
 
 **Seagar's Prime Steaks & Seafood, Miramar Beach.** Inside the Hilton Sandestin Beach Golf Resort & Spa, Seagar's is a classic New York-style steakhouse serving USDA Prime steaks and Gulf seafood, with what it calls an "award-winning 600-label wine list." There is piano entertainment on dining nights. It serves dinner only, Tuesday through Saturday, and is closed Sunday and Monday. Seagar's is the one restaurant on this list with a clearly posted dress code (see the tips below).
 

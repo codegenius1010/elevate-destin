@@ -82,6 +82,8 @@ May is Art Month in Walton County, a month-long run of visual, performing and li
 
 Summer on 30A is less about big festivals and more about regular evening events, which suits a beach vacation. The towns post their summer calendars in spring.
 
+![A crowd watching a lit stage at an outdoor concert at night](media:bs-outdoor-concert)
+
 **Rosemary Beach summer concerts.** The Rosemary Beach Merchants Association runs a summer concert series. In 2026 it was called [Here Comes the Sun](https://rosemarybeach.com/?p=16995), with shows from 7 to 8:30 PM on St. Augustine Green from June 3 through August 5. The day of the week and the lineup have changed from year to year, so check the town's calendar when the 2027 series is announced.
 
 **[Fourth of July in Seaside](https://seasidefl.com/news/your-guide-to-seasides-2026-fourth-of-july-activities/).** Seaside turns the Fourth into a full day. The 2026 schedule included a morning block party in Central Square, family music in the Amphitheater, a children's bike parade led by a brass band at 11 AM, the annual hot dog eating contest, a Sinfonia Gulf Coast patriotic pops concert in the evening, and fireworks over the Gulf at 8:30 PM. Seaside also ran a free shuttle from early morning to midnight, and it recommended biking or walking in if you are staying nearby.
@@ -89,6 +91,8 @@ Summer on 30A is less about big festivals and more about regular evening events,
 ## Fall events on 30A: the food and wine season
 
 Fall is when the 30A events calendar gets full. Almost every town has a signature weekend.
+
+![Rows of rosé, white and red wine poured into glasses at an outdoor tasting](media:bs-wine-glasses-rose-white-row)
 
 **[Harvest Wine & Food Festival](https://www.dcwaf.org/harvest-festival/) (October).** Hosted in WaterColor each October, Harvest is a four-day festival run by the Northwest Florida Children's Foundation (formerly the Destin Charity Wine Auction Foundation) to benefit children in need in Northwest Florida. The 2026 festival ran October 15-18. Watch for the 2027 dates.
 
@@ -105,6 +109,8 @@ Fall is when the 30A events calendar gets full. Almost every town has a signatur
 ## Holiday events on 30A
 
 The holiday season on 30A starts the weekend after Thanksgiving and runs through New Year's Eve.
+
+![Palm trees wrapped in white holiday lights at night](media:bs-palm-lights)
 
 - **[Turn on the Town](https://seasidefl.com/news/celebrate-the-magic-of-the-holidays/), Seaside.** Seaside kicks off its season with the Seaside Holiday Parade and Turn on the Town. In 2026 it was Saturday, November 28, from 3 to 8 PM at the Seaside Amphitheater in Central Square.
 - **[Rosemary Beach tree lighting](https://rosemarybeach.com/events/tree-lighting-ceremony-2/).** Rosemary Beach lights its live Christmas tree on Thanksgiving weekend in Barrett Square, with carolers, Santa's arrival and carriage rides. Check the town's calendar for this year's square and time.

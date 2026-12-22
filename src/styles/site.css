@@ -687,3 +687,6 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .post__sources summary { cursor: pointer; font-weight: 600; color: var(--ink); }
 .post__sources ul { margin: 12px 0; padding-left: 1.2em; display: grid; gap: 4px; word-break: break-word; }
 .post__sources a { color: var(--coral-text); }
+.post__figure { margin: 2em 0; }
+.post__figure img { width: 100%; height: auto; display: block; border-radius: var(--radius); }
+.post__figure figcaption { margin-top: 8px; font-size: .875rem; color: var(--muted); }

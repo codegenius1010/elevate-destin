@@ -67,6 +67,8 @@ Each place here was checked against its own website or an official tourism or co
 
 **The piers.** Visit Panama City Beach, the official tourism site, calls the Russell-Fields City Pier "a prime spot for enjoying peaceful sunsets." It runs more than 1,500 feet into the Gulf, with benches along the way, and sits right across the street from Pier Park. Walkers pay a small entry fee. Farther west, Bay County's [M.B. Miller County Pier](https://www.baycountyfl.gov/300/MB-Miller-County-Pier) is also 1,500 feet long and open around the clock. Its spectator fee is card-only, and non-residents pay for parking through the Passport app.
 
+![A couple walking barefoot on the sand at sunset, holding hands](media:bs-couple-hands-sunset)
+
 **Schooners.** Schooners calls itself the Last Local Beach Club. It sits right on the sand, and "every night, Schooners fires off the ol' cannon at sunset," rain or shine. It doesn't take reservations, so arrive early for a beach-side table.
 
 **Oaks by the Bay Park.** For a quieter sunset, [Destination Panama City](https://destinationpanamacity.com/neighborhoods/st-andrews-panama-city/) points to Buena Vista Point at Oaks by the Bay Park in Historic St. Andrews. There, a waterfront boardwalk looks across St. Andrews Bay, near the Old Sentry, a live oak estimated at more than 250 years old.
@@ -82,6 +84,8 @@ Each place here was checked against its own website or an official tourism or co
 ## Active and on-the-water dates
 
 **A sunset sail.** [Island Time Sailing](https://www.islandtimesailing.com/) runs a two-hour Sunset Dolphin Sail on a 50-foot catamaran from the Grand Lagoon. Book online.
+
+![A couple paddleboarding side by side on calm open water at dusk](media:bs-paddleboard-couple-dusk)
 
 **Paddleboarding.** Visit Panama City Beach recommends the calm water of the Grand Lagoon for paddleboarding. It lists seasonal rentals at St. Andrews State Park and several local outfitters, and suggests booking ahead.
 
@@ -104,6 +108,8 @@ Each place here was checked against its own website or an official tourism or co
 ## Low-budget dates
 
 All Bay County beaches are public, with 96 access points, so a sunset costs nothing but parking. Frank Brown Park has a 1.25-mile lighted track and free trails. The [Panama City Center for the Arts](https://www.pccenterforthearts.com/) downtown is free and stays open until 7 PM on Fridays. On New Year's Eve, Pier Park's Beach Ball Drop is free, with fireworks off the end of the Russell-Fields Pier.
+
+![Aerial view of the white-sand beach and high-rise hotels along Panama City Beach](media:bs-pcb-resort-beach-aerial)
 
 ## Beach rules to know before you go
 

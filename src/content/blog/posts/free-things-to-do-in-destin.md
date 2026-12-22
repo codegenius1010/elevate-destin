@@ -77,6 +77,8 @@ Destin's beaches are public, and the City of Destin lists its public beach parks
 
 Norriego Point is the sandy peninsula between Destin Harbor and the East Pass, the channel out to the Gulf. [Visit Destin-Fort Walton Beach](https://www.destinfwb.com/blog/why-you-need-to-visit-norriego-point/) describes it as protected from the Gulf's strong tides and currents by the jetties on one side and the harbor on the other, which makes the water calm enough for swimming and snorkeling. Its guide suggests high tide for the clearest water and notes tide pools on the jetty side and a steady parade of boats through the pass.
 
+![Aerial view over Destin toward the harbor, Norriego Point and the Gulf of Mexico](media:bs-destin-harbor-pass)
+
 The beach and the view are free. Parking is not, unless you are a Destin resident with a decal. In September 2026 the Destin City Council approved $5-per-hour parking at the site, replacing the earlier $20-for-four-hours rate, and voted to put the parking revenue toward the Norriego Point park project. The city lists 27 parking spaces, plus restrooms and showers. You can reach it by car at the end of Gulf Shore Drive, or by water if you already have a kayak or paddleboard.
 
 ## Destin Harbor: watch the fleet come in
@@ -90,6 +92,8 @@ Some of the best free entertainment in Destin happens every afternoon on the har
 ## Bayou parks and sunset spots
 
 The Gulf gets the attention, but the bay side of Destin is quieter and easier to park.
+
+![Sunset behind a long bridge, with jet skis tied up at a dock](media:bs-bridge-sunset)
 
 - **Mattie Kelly Park and Nature Walk**, 825 Beach Drive. Visit Destin-Fort Walton Beach describes more than 10 acres of protected bayou wetland with a boardwalk through the nature area, a fishing pier and a natural arboretum, and calls it a popular spot for watching the sunset. No admission fee is listed.
 - **Captain Leonard Destin Park and Clement Taylor Park.** The City of Destin says kayaks and paddleboards can be launched from both. If you already own a board, this is a free way onto the water. For a long paddle, the city suggests parking in the Zerbe/Calhoun city lot, which is a paid Harbor District lot.
@@ -118,6 +122,8 @@ Florida residents can also get a no-cost shoreline license, valid for fishing fr
 ## Nearby: Seaside and the Timpoochee Trail
 
 If you are willing to drive east toward 30A, two more low-cost options are worth the trip. For a full town-by-town plan, see our [guide to things to do on 30A](/blog/things-to-do-on-30a/).
+
+![Aerial view of Seaside on 30A, with blue beach umbrellas and the emerald Gulf](media:bs-seaside-30a)
 
 - **Seaside's amphitheater.** Seaside's Central Square includes the [Seaside Amphitheater](https://seasidefl.com/stay/seasides-green-spaces), which the town describes as a place for concerts, movies under the stars and performances by its theater company. This December, its calendar lists [Sounds of Seaside](https://seasidefl.com/event/sounds-of-seaside-8/2026-12-02/), live music from local musicians on Wednesdays from 4 to 6 PM, and the [Seaside Farmers Market](https://seasidefl.com/event/seaside-farmers-market/2026-12-12/) on Saturdays from 9 AM to 1 PM. The listings ask you to bring blankets and chairs and do not mention tickets, but they do not say "free" either, so check the event page first.
 - **The Timpoochee Trail.** [Visit South Walton](https://www.visitsouthwalton.com/listing/timpoochee-trail) lists this paved, flat path at 19 miles, running through 12 beach neighborhoods along Scenic Highway 30A. It is wheelchair accessible, and leashed pets are allowed. Walking or biking your own bike there costs nothing; rentals and parking vary by town.

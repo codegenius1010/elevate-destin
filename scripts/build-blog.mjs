@@ -15,10 +15,24 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { Marked } from 'marked'
+import blogStock from '../src/content/media/generated/blog-stock.js'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const postsDir = join(root, 'src/content/blog/posts')
 const outDir = join(root, 'src/content/blog/generated')
+
+// In-body photos: a paragraph that is only `![alt](media:<id>)` (optionally `"caption"`) becomes a
+// responsive <figure>, using the processed sizes from the blog-stock collection. Unknown ids fail the build.
+export const BODY_IMAGE_SIZES = '(max-width: 900px) 100vw, 760px'
+function bodyFigure({ href, title, text }, file) {
+	const id = href.slice('media:'.length)
+	const m = blogStock[id]
+	if (!m) throw new Error(`${file}: unknown in-body image "${id}" (process it into the blog-stock collection first)`)
+	if (!text.trim()) throw new Error(`${file}: in-body image "${id}" needs alt text: ![alt](media:${id})`)
+	const cap = title ? `<figcaption>${attr(title)}</figcaption>` : ''
+	return `<figure class="post__figure"><img src="${m.src}" srcset="${m.srcset}" sizes="${BODY_IMAGE_SIZES}" width="${m.width}" height="${m.height}" alt="${attr(text)}" loading="lazy" decoding="async" style="background:${m.color}" />${cap}</figure>
+`
+}
 
 export const slugify = (s) => String(s).toLowerCase().replace(/<[^>]+>/g, '').replace(/&[a-z]+;/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 const attr = (s) => String(s).replace(/&(?!(?:[a-z]+|#\d+);)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
@@ -85,7 +99,13 @@ export function compilePost(raw, file) {
 				if (href.startsWith('/')) internalLinks.add(href.split('#')[0].replace(/([^/])$/, '$1/'))
 				return `<a href="${attr(href)}"${t}>${text}</a>`
 			},
+			paragraph({ tokens }) {
+				const only = tokens.filter((t) => !(t.type === 'text' && !t.text.trim()))
+				if (only.length === 1 && only[0].type === 'image' && only[0].href.startsWith('media:')) return bodyFigure(only[0], file)
+				return `<p>${this.parser.parseInline(tokens)}</p>\n`
+			},
 			image({ href, title, text }) {
+				if (href.startsWith('media:')) throw new Error(`${file}: put in-body image "${href}" on its own line, as its own paragraph`)
 				return `<img src="${attr(href)}" alt="${attr(text)}"${title ? ` title="${attr(title)}"` : ''} loading="lazy" decoding="async" />`
 			},
 		},

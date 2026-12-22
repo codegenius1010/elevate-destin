@@ -75,6 +75,8 @@ In 2026, Hotel Effie Sandestin hosted a five-course Valentine’s Day dinner at 
 
 A picnic on the sand at sunset is the most Destin way to spend Valentine’s Day, and it costs almost nothing. February evenings are cool, so bring a blanket and a layer, and arrive about an hour before sunset.
 
+![A couple sharing a sunset picnic on a blanket by the water](media:bs-beach-picnic)
+
 [The City of Destin](https://www.cityofdestin.com/281/Beach-Information) runs several beach parks with restrooms and showers. The Shore at Crystal Beach Park has a covered picnic area, and Tarpon Beach has covered pavilions. June White Decker Beach Park has the most parking of the city’s parks, with more than 70 spaces.
 
 Know the rules before you pack the basket:
@@ -121,6 +123,8 @@ For more year-round ideas, see our guide to [things to do in Destin for couples]
 ## February weather in Destin
 
 February is cool and quiet on the Emerald Coast. NOAA’s 1991-2020 normals for Pensacola Regional Airport, about an hour west of Destin, show an average February high of about 66°F and an average low of about 47°F, with about 4.8 inches of rain for the month.
+
+![A couple in sweaters walking hand in hand on a quiet beach](media:bs-winter-beach-walk)
 
 What that means for your plans:
 

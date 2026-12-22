@@ -49,6 +49,8 @@ February is a little warmer than January, and you can feel spring coming by the 
 | Daily average | 56.9°F |
 | Average rainfall for the month | 4.96 inches |
 
+![A couple in sweaters walks hand in hand on a quiet beach](media:bs-winter-beach-walk)
+
 Those are long-term averages. A February week can bring a 70-degree afternoon followed by a gray, windy day after a cold front. Pack layers: short sleeves for the sun, a jacket for the evening, and something windproof for the beach or a boat.
 
 The Gulf is still cold. NOAA's [Coastal Water Temperature Guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html) has no station in Destin itself, but it lists February averages of 59.1°F at Pensacola to the west and 60.2°F at Panama City Beach to the east. Destin sits between them, so expect water around 60 degrees. That is fine for wading and shelling, but most people save swimming for spring.
@@ -87,6 +89,8 @@ The Sandestin Gumbo Festival is February's big food weekend, and 2027 is its 38t
 - **Friday, February 19:** a kick-off party from 5 to 8 PM with a shrimp boil and live music at 5 O'Clock Somewhere Bar & Grill.
 - **Saturday, February 20, 12 to 4 PM:** the main event, with a gumbo cook-off you can taste your way through, a Best Bloody Mary at the Beach contest where you sip and vote, live zydeco from Dikki Du and the Zydeco Krewe, and family activities.
 
+![A bowl of shrimp gumbo with white rice and fresh herbs on a wooden table](media:bs-gumbo-shrimp-bowl)
+
 Ticket presale is open through the festival's ticketing partner, linked from the Sandestin event page. Prices are not listed on the event page, so check before you go. If you are coming for the weekend, pair it with [Bubbly Baytowne](https://www.sandestin.com/things-to-do/events/feb-bubbly-baytowne) the night before: on Thursday, February 18, from 5 to 8 PM, guests 21 and up check in by the fountain, get a complimentary glass, and sip free sparkling wine while they shop.
 
 ## Valentine's weekend in Destin
@@ -111,6 +115,8 @@ For shorter visits, the quiet season has its own perks:
 ## Fishing in Destin in February
 
 Destin is a fishing town all year, and February is a good month for anglers who do not mind a jacket on the boat.
+
+![A trolling rod on the back of a fishing boat heading offshore](media:bs-fishing-charter)
 
 - **Sheepshead are the February favorite.** In Florida's Gulf state waters, the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/fishing/saltwater/recreational/sheepshead/) (FWC) lists sheepshead as open year-round with a 12-inch minimum size and a daily bag limit of eight per person. A 50-fish vessel limit applies in March and April.
 - **Check every species before you keep it.** Seasons and limits change, and some species have seasonal closures. Look up the current FWC rules for anything you plan to take home.

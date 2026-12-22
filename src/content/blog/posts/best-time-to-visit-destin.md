@@ -77,6 +77,8 @@ April and May are the sweet spot of spring. The spring break rush has passed, th
 
 Summer is Destin's high season. School is out, the beaches and the harbor are at their busiest, and lodging is at its most expensive. The water is at its warmest, in the 80s. The trade-off is heat, humidity and the most rain of the year, mostly in short afternoon storms.
 
+![Beach umbrellas and chairs on a quiet Destin beach](media:bs-destin-umbrellas)
+
 If summer is your only window, plan around it: beach early in the morning or late in the afternoon, book dinners and charters ahead, and keep an indoor backup for stormy afternoons. Our guide to [things to do in Destin when it rains](/blog/things-to-do-in-destin-when-it-rains/) has ideas for those hours.
 
 Summer also has its own events. The [Emerald Coast Blue Marlin Classic](https://www.sandestin.com/things-to-do/events/emerald-coast-blue-marlin-classic), a big-game fishing tournament at Baytowne Marina in Sandestin, is listed for June 16-20, 2027.
@@ -96,6 +98,8 @@ The National Weather Service advises preparing before the season starts on June 
 
 Ask locals when to go to Destin and many will say October. Once school is back in session, the crowds thin out, while the water stays warm well into the fall. September water averages are in the low 80s, and October is still in the upper 70s. October has the lowest rainfall of the year, with highs around 81°F.
 
+![An empty white-sand beach and calm turquoise Gulf water under an autumn sky](media:bs-gulf-beach-october-quiet)
+
 Fall is also when Destin celebrates its fishing roots:
 
 - **The [Destin Seafood Festival](https://www.destinseafoodfest.com/)** runs on the Destin Harbor Boardwalk. The 2026 festival was September 25-27.
@@ -106,6 +110,8 @@ November cools off, with highs around 72°F and water in the high 60s to around 
 ## Winter and the snowbird season (December to February)
 
 Winter is Destin's off season. Highs run from about 63 to 66°F and lows dip into the mid-40s, so pack a jacket for evenings. The Gulf is in the upper 50s to low 60s, which is wetsuit weather. Beaches are close to empty, restaurants have open tables, and lodging is generally at its lowest of the year.
+
+![A couple in sweaters walking hand in hand on a quiet beach](media:bs-winter-beach-walk)
 
 Winter is also when snowbirds arrive. Visitors from colder states come for weeks or months at a time, so you will see a mix of locals and long-stay visitors rather than vacation crowds. Busy holiday weeks around Christmas and New Year's are the exception.
 

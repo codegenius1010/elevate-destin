@@ -50,6 +50,8 @@ The [National Park Service](https://www.nps.gov/guis/learn/news/crab-island-cua.
 
 There are three common ways to get to Crab Island, and one way that you should never try.
 
+![Aerial view over Destin toward the harbor, Norriego Point and the Gulf of Mexico](media:bs-destin-harbor-pass)
+
 | Option | How it works | Best for |
 | --- | --- | --- |
 | Rent a pontoon or boat | You drive, anchor and leave on your own schedule | Groups with a confident, sober driver |
@@ -109,6 +111,8 @@ Visit Florida also notes that the outer edge of the anchored boats tends to be q
 
 The Fourth of July is the day many people picture when they think of Crab Island, and it is also the day to plan most carefully. Destin's City Council voted in June 2026 to extend its fireworks contract, and in past years the Destin Harbor fireworks have been visible from Crab Island.
 
+![Fireworks bursting over the water at night](media:bs-fireworks)
+
 If you go on a holiday:
 
 - Arrive early, anchor once, and stay put.
@@ -137,6 +141,8 @@ If the crowd is not your style, the Destin-FWB tourism office suggests quieter a
 ## Make it a full day in Destin
 
 Crab Island is a daytime plan. For a group trip, our [bachelorette party guide](/blog/bachelorette-party-destin/) covers how groups do Destin, and our list of [things to do in Destin for adults](/blog/things-to-do-in-destin-for-adults/) has ideas for the rest of the weekend.
+
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
 
 Locals and newcomers who want to meet people beyond the sandbar can see what is coming up on our [events page](/events/). Our gatherings, like [The White Social](/events/white-social-2026/), are about good people and better connections, with no boat required.
 

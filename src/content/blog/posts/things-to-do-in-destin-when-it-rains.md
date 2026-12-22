@@ -82,6 +82,8 @@ One note before you go: hours change by season, and rainy days are exactly when 
 
 [Destin Commons](https://www.destincommons.com/), at 4100 Legendary Drive, describes itself as an outdoor destination with more than 80 stores, restaurants, family attractions and year-round events. That "outdoor" part matters on a wet day: you will walk between stores, so bring an umbrella. The tourism office calls it a good spot for a rainy-day matinee, and Bass Pro Shops is there too.
 
+![A laughing couple holds a bowling ball in a brightly lit bowling alley](media:bs-bowling-couple-lanes)
+
 On the same street, **Uncle Buck's FishBowl & Grill** at 4251 Legendary Drive has 12 lanes of ocean-themed bowling and a family restaurant under one roof. Its locations page notes that it may open earlier on rain days, which tells you how busy it gets when the weather turns. Go early or expect a wait.
 
 ## Rainy day plans for adults
@@ -114,6 +116,8 @@ Couples looking for more ideas can browse [things to do in Destin for couples](/
 ## Summer thunderstorms and lightning safety
 
 Summer rain on the Emerald Coast usually means thunderstorms, not a gentle drizzle. The [Florida Climate Center](https://climatecenter.fsu.edu/topics/thunderstorms) at Florida State University says virtually all summer rainstorms in Florida come with thunder and lightning, and calls Florida the lightning capital of the country. The [National Weather Service office in Melbourne](https://www.weather.gov/mlb/fl_lightning_climo) identifies July as the peak month for lightning in the state, and NWS Mobile, which covers Destin, regularly forecasts storms building in the afternoon along the sea breeze.
+
+![Two lightning bolts strike the Gulf off the Florida coast at night](media:bs-lightning-gulf-night)
 
 The [National Weather Service](https://www.weather.gov/safety/lightning-safety)'s rule is simple: **when thunder roars, go indoors.** A few points from its guidance:
 

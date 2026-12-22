@@ -153,3 +153,12 @@ test('related posts: picked in front matter, and must be published posts', () =>
 	assert.ok(errors.some((e) => e.includes('related post "missing" is not a published post')))
 	assert.ok(!errors.some((e) => e.includes('related post "b"')))
 })
+
+test('an in-body media: image becomes a responsive figure; unknown ids and missing alt fail', () => {
+	const { html } = compilePost(postSource({ body: 'Intro.\n\n![Boats at a sandbar](media:bs-crab-island)\n\nMore.' }), 'a.md')
+	assert.match(html, /<figure class="post__figure"><img src="\/media\/blog\/photos\/bs-crab-island-960\.webp" srcset="[^"]+480w[^"]+" sizes="[^"]+" width="\d+" height="\d+" alt="Boats at a sandbar" loading="lazy"/)
+	assert.doesNotMatch(html, /<p><figure/)
+	assert.throws(() => compilePost(postSource({ body: 'Intro.\n\n![x](media:bs-nope)\n\nMore.' }), 'a.md'), /unknown in-body image/)
+	assert.throws(() => compilePost(postSource({ body: 'Intro.\n\n![](media:bs-crab-island)\n\nMore.' }), 'a.md'), /needs alt text/)
+	assert.throws(() => compilePost(postSource({ body: 'Text ![x](media:bs-crab-island) inline.' }), 'a.md'), /its own line/)
+})

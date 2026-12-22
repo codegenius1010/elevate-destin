@@ -57,6 +57,8 @@ The village sits on the Destin Harbor, the protected water between Destin and No
 
 **Walk the boardwalk.** The harbor-side walk is the main attraction for many people: boats, pelicans, street food and a view across to Norriego Point. Late afternoon into sunset is the nicest time to go, especially outside summer, when it is quieter.
 
+![The East Pass and the Destin skyline seen from across the water](media:bs-destin-inlet)
+
 **Catch a show on the Main Stage.** HarborWalk’s Main Stage sits in Pirates Alley, the lane where shops such as Bleu Tropics and Destin Nation Beach Gear are. HarborWalk lists live entertainment and live music among its regular draws.
 
 **Keep the kids busy.** The village has a Kid Zone, with a food truck area beside it, and HarborWalk lists ziplining and mini golf among its attractions. Several shops lean family-friendly too: Kitty Hawk Kites sells kites, toys and games, and Airbrush & Henna by Heir does airbrushed apparel and henna tattoos.
@@ -92,6 +94,8 @@ Reserve ahead in summer and on holiday weekends.
 
 HarborWalk calls [its marina](https://www.emeraldgrande.com/harborwalk-village/water-activities) the home base for water sports, charter fishing, boat rentals and family cruises. These are the operators it lists. Prices and departure times are set by each company, so book with them directly.
 
+![A trolling rod on the back of a fishing boat heading offshore](media:bs-fishing-charter)
+
 | Operator | What HarborWalk lists |
 | --- | --- |
 | Southern Star Dolphin Cruises | Daytime and sunset dolphin cruises with narration. Visit Florida describes the boat as an 80-foot glass-bottom vessel with two viewing levels. |
@@ -108,6 +112,8 @@ Book sunset and fireworks cruises early, and bring a layer on winter evenings on
 ## HarborWalk Destin fireworks
 
 Fireworks are a big part of the HarborWalk story, and they are also where the information online gets messy. The official tourism listing describes "weekly fireworks," and HarborWalk has long run fireworks nights over the harbor in summer. Third-party calendars disagree on which nights and which weeks, so we are not printing a summer schedule. The 2027 dates have not been posted by HarborWalk yet. When they are, trust HarborWalk’s own channels over a reposted calendar.
+
+![Fireworks bursting over the water at night](media:bs-fireworks)
 
 What is confirmed for this season:
 

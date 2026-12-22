@@ -66,6 +66,8 @@ If you are new to the area, the short version is this: go to the harbor for a bi
 
 When people search for Destin bars, most of what they find sits along Harbor Boulevard, the road that runs along the Destin Harbor. It is the closest thing the area has to a nightlife district, and you can walk between several spots in a few minutes.
 
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
+
 **HarborWalk Village** (10 Harbor Boulevard) is the anchor. The official Destin tourism listing describes weekly fireworks, seasonal festivals, live entertainment, a range of restaurants, and clubs and nightlife. The fireworks schedule changes by season, so check HarborWalk's events calendar for the current nights before you plan around a show.
 
 A few harbor spots worth knowing:
@@ -81,6 +83,8 @@ If you want the harbor without the bar crowd, take it in from the water. [The So
 ## Baytowne Wharf in Sandestin: dancing, concerts and a lagoon
 
 The Village of Baytowne Wharf is a walkable village of shops, restaurants, galleries and nightlife on Choctawhatchee Bay in Sandestin, Miramar Beach, east of Destin. It is a good choice for groups with different plans: some can dance, some can sit by the water with a drink, and everyone can find each other later.
+
+![A crowd watching a lit stage at an outdoor concert at night](media:bs-outdoor-concert)
 
 - **[The Village Door](https://thevillagedoor.com/)** (136 Fisherman's Cove) is a restaurant by day and a club at night. Its site lists the restaurant from 11 AM to 10 PM daily with live music listed every night of the week, and **The Village Door Club** on Friday and Saturday from 8:30 PM to 2 AM, with a DJ and a live band. That makes it one of the clearest late-night dancing options east of Destin.
 - **[Hotel Effie Sandestin](https://www.hoteleffie.com/dining/)** (1 Grand Sandestin Boulevard) has **The Lobby Bar**, open 3 PM to 11 PM daily for drinks and shareable small plates, and the **Ara Rooftop Pool & Lounge**, with poolside DJs. The rooftop runs limited hours on select dates, so check before you go.
@@ -108,6 +112,8 @@ In winter, Seaside's **[Sounds of Seaside](https://seasidefl.com/events)** bring
 ## Things to do in Destin at night (beyond the bars)
 
 Not every night out needs a bar. If you want to stay up late without a drink in your hand, or you are planning a night out with someone who doesn't drink, Destin has plenty to do after dark.
+
+![Fireworks bursting over the water at night](media:bs-fireworks)
 
 **On the water**
 

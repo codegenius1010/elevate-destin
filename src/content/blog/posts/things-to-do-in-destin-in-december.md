@@ -62,6 +62,8 @@ The Gulf is cool. NOAA's [coastal water temperature guide](https://www.ncei.noaa
 
 Destin's own holiday calendar is short, local and mostly free.
 
+![Two people in yellow Adirondack chairs watch a boat covered in holiday lights at night](media:bs-holiday-lit-boat-dock)
+
 **Holiday on the Harbor Lighted Boat Parade.** This is the signature Destin Christmas event: decorated, lit-up boats cruising the Destin Harbor after dark. It is hosted by the [Destin History and Fishing Museum](https://www.destinhistoryandfishingmuseum.org/). The 40th annual parade was postponed and now has a new date of **December 20, 2026 at 6 PM**, according to the museum. In 2025 the parade was visible along the harbor from Harbor Docks down to the Emerald Grande, it was free for everyone, and HarborWalk sponsored the fireworks. It is usually held on a Sunday evening in mid-December, so watch the museum's site for the 2027 date.
 
 **[City of Destin](https://www.cityofdestin.com/103/CommunityFamily-Events) holiday events.** The city lists these on its community events page:
@@ -80,6 +82,8 @@ For the rest of the year's festivals, see our month-by-month guide to [events in
 ## Baytowne Wharf: ice skating and holiday nights in Sandestin
 
 The Village of Baytowne Wharf in Miramar Beach is the closest thing the area has to a winter village.
+
+![A couple ice skates hand in hand on an outdoor rink under string lights at night](media:bs-ice-skating-string-lights)
 
 - **[Baytowne On Ice](https://www.sandestin.com/things-to-do/events/baytowne-on-ice-ice-skating).** An outdoor ice rink runs from November 1, 2026 to February 7, 2027. Sandestin lists it at $15 for a 90-minute skate plus $3 for skate rental. Hours vary daily, so check the rink calendar on the page. Skaters must be at least 3, and children under 6 need an adult with them.
 - **[Grinchmas](https://www.sandestin.com/things-to-do/events/grinchmas).** On two Fridays, December 11 and 18 in 2026, the Grinch visits the Village with a free photo from 5 to 7 PM, followed by a screening of *The Grinch* on a big screen.
@@ -128,6 +132,8 @@ Dining is the one place to plan ahead. In winter you can often walk into a harbo
 ## New Year's Eve in Destin
 
 December ends with fireworks on the harbor, at Baytowne Wharf and on 30A. Rosemary Beach, for example, lists a 9 PM fireworks celebration on the Western Green on December 31, 2026. Most venues have an early family show and a midnight show. We cover every option, with times, in our guide to [New Year's Eve in Destin](/blog/new-years-eve-in-destin/).
+
+![Fireworks burst over the water at night](media:bs-fireworks)
 
 We are closing out our first year with a private [New Year's Eve house party](/events/new-years-eve-2026/) for the Elevate Destin community. It is invitation-only, not a ticketed public event. If you are new to the area and want to meet people at smaller gatherings, our [upcoming events](/events/) page is where we post what is next.
 

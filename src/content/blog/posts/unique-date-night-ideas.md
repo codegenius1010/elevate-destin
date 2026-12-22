@@ -57,6 +57,8 @@ Fresh air changes the conversation. These work in most parts of the country for 
 
 These are the closest match to the “novel and exciting” activities in the research above. A little adrenaline, a little teamwork.
 
+![A smiling couple in life vests paddling an orange tandem kayak on calm water](media:bs-kayak-couple-orange)
+
 1. **A beginner class neither of you has tried.** Rock climbing, archery, ax throwing, or a dance style you have never done. Being beginners together is the point.
 2. **Escape room.** You will learn more about how you solve problems as a team in 60 minutes than in a month of dinners.
 3. **Kayak or paddleboard rental.** Easy to learn, calm on flat water, and you are side by side the whole time.
@@ -76,6 +78,8 @@ Making something together gives you a shared story and something to keep.
 ## Food and drink date ideas
 
 Food is the most common date for a reason. These versions add something new to it.
+
+![A couple making fresh pasta together at a kitchen counter](media:bs-pasta-making-couple-kitchen)
 
 1. **Cooking class for a cuisine you never cook.** Fresh pasta, dumplings, sushi, or a cuisine you know only from takeout.
 2. **Progressive dinner.** Appetizers at one spot, mains at another, dessert at a third. Walk between them if you can.
@@ -118,6 +122,8 @@ A simple way to use this list: each of you circles five ideas, then you schedule
 ## Date night ideas for couples on the Emerald Coast
 
 If you live in or are visiting Destin, 30A or the rest of the Emerald Coast, many of the ideas above are easy here: sunrise on the beach, a paddle on calm water, seafood for a progressive dinner, and sunsets over the Gulf most of the year. For a local plan, start with our [Destin date night guide](/blog/date-night-ideas-destin/), which sorts real places by mood, or our guide to [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/), then pick a table from our list of [romantic restaurants in Destin](/blog/romantic-restaurants-in-destin/). If a spa day is your splurge, our guide to [couples massage in Destin](/blog/couples-massage-destin/) covers where to go and what to expect.
+
+![Aerial view over Destin toward the harbor, Norriego Point and the Gulf of Mexico](media:bs-destin-harbor-pass)
 
 That “private spa experience for two” on the splurge list is what we are building with [Elevate Date Nights](/date-nights/): a private retreat for two adults (21 and over) at a private property in Destin, reserved by the hour so the space is entirely yours. Think a private hot tub, a firepit with s’mores, robes and your own music. Our [Fire & Ice Ritual](/date-nights/fire-and-ice/) is a 90-minute package from $299 per couple. We are not taking bookings yet, but you can join the priority list to hear first when we open. For other ways to meet people and get out together, see our [upcoming events](/events/).
 

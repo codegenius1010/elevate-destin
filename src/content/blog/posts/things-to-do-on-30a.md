@@ -69,6 +69,8 @@ What to do in Seaside:
 
 **Grayton Beach** is the opposite of polished, and that is the appeal. Visit South Walton describes it as a place where there is no room for pretense. During World War II a beach observation tower in Grayton watched the Gulf for submarines, and today's community center is designed to echo it. Spend an afternoon in the galleries (Moon Creek Gallery, The Studio Gallery and The Zoo Gallery are listed), then eat at The Red Bar, Chiringo Grayton, Grayton Seafood Company or Hurricane Oyster Bar & Grill.
 
+![Aerial view of Grayton Beach on 30A, with beach houses, dune lakes and turquoise Gulf water](media:bs-grayton-beach-coastline-aerial)
+
 Next door, **Grayton Beach State Park** covers more than 2,000 acres of coastline, pine flatwoods, coastal forest and dune lake habitat. Its Western Lake is one of the rare coastal dune lakes, and you can paddle it or just take in the view.
 
 **WaterColor** sits on the other shore of Western Lake, and the lake is the center of its outdoor life: kayaking, paddleboarding, canoeing and wildlife watching. The Boathouse Paddle Club is on the lakeshore, and outfitters such as Old Florida Outfitters and Yellowfin Ocean Sports are listed in the area. Boardwalks and trails link the neighborhood to the beach, the lake and Point Washington State Forest. For food, the listings include Fish Out of Water, Scratch Biscuit Kitchen, The Wine Bar at WaterColor and Pizza by the Sea.
@@ -76,6 +78,8 @@ Next door, **Grayton Beach State Park** covers more than 2,000 acres of coastlin
 ## Seagrove, Alys Beach and Rosemary Beach
 
 **Seagrove** takes its name from the oak groves along its shoreline, and the shade still sets it apart. Deer Lake State Park borders the neighborhood and protects a coastal dune lake and an undeveloped stretch of Gulf shoreline, with boardwalks over protected dunes. In town, Seagrove Village Market, Cafe 30A, Old Florida Fish House and Surfing Deer are listed, and bike rentals are available from shops such as 30A Bike Rentals and YOLO Board + Bike. Santa Clara Regional Beach Access is here, too.
+
+![Aerial view of Rosemary Beach on Scenic Highway 30A, with beach walkovers down to the Gulf](media:bs-rosemary-beach)
 
 **Alys Beach** looks like nowhere else on the coast. Its white stucco, courtyards and arches draw on Bermuda, Moorish design and Antigua, Guatemala. Things to do there are mostly on foot:
 
@@ -97,6 +101,8 @@ For food and drink, the Santa Rosa Beach listing includes Idyll Hounds Brewing C
 ## State parks, dune lakes and the 30A bike path
 
 **The coastal dune lakes.** Walton County has 15 named coastal dune lakes, according to Visit South Walton, and the same kind of lake is found in only a handful of places worldwide, such as Madagascar, Australia, New Zealand and Oregon. Each lake has an "outfall," an intermittent channel to the Gulf that lets fresh and salt water mix. You can see them up close at Grayton Beach and Topsail Hill Preserve state parks, which give direct access to the lakes, and from Western Lake in WaterColor.
+
+![Western Lake meeting the Gulf at Grayton Beach, with paddleboards on the shore and a red flag flying](media:bs-western-lake-outfall-grayton)
 
 **The three state parks.** [Florida's coastal access guide](https://floridadep.gov/rcp/coastal-access-guide/content/walton-county) lists three parks that protect these lakes: Grayton Beach State Park (2,228 acres), Deer Lake State Park (1,995 acres) and Topsail Hill Preserve State Park (1,640 acres). Expect beaches, big dunes, nature trails and fishing. State parks charge an entry fee, so check current fees and hours at floridastateparks.org before you go.
 

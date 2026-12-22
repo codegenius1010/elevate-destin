@@ -93,6 +93,8 @@ If something seems wrong, the Board's FAQ explains how to file a complaint with 
 
 **Arrive early.** Spas ask for anywhere from 10 to 30 minutes. Surfside Spa asks for 10 minutes for paperwork, Spa Pearl asks for 15, and [Spa Lilliana](https://www.hoteleffie.com/spa-lilliana) at Hotel Effie suggests 30. At most spas, arriving late shortens your treatment instead of moving it, because the room is booked after you. Bring a photo ID; some resort spas require one.
 
+![Two massage tables side by side in a quiet spa room, with folded towels on each](media:bs-couples-room-towels-gray)
+
 **Intake forms.** You will each fill out a short health form. Mention injuries, pregnancy, allergies to oils, and sunburn. Spa Pearl, for example, notes that sunburn, cuts or blisters may prevent a treatment, which matters on a beach vacation.
 
 **Undressing and draping.** You undress to your comfort level. The therapists leave the room while you get on the table under a sheet, and only the area being worked on is uncovered. Underwear is fine if you prefer it.
@@ -117,6 +119,8 @@ Some spas, like Om Relaxation Spa, sell add-ons only with a massage or facial, n
 ## After the massage: extend the evening
 
 A massage is often over by late afternoon. Many of the spas above close by 5 or 6 PM, which leaves the evening open. If you are planning a whole trip around it, our [romantic getaway guide for Destin](/blog/romantic-getaway-destin-florida/) covers when to come and where to stay, and our [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/) has ideas for the rest of your time.
+
+![A couple walking barefoot on the sand at sunset, holding hands](media:bs-couple-hands-sunset)
 
 We should be clear about what we do and do not offer. Elevate Destin does not offer massage. What we are building is Elevate Date Nights, [a private hot tub and firepit evening for two](/date-nights/), for adults 21 and older, at a private property in Destin. Only one couple uses the space at a time. Think of it as the place to go after the massage: a private hot tub under the open sky, a spa shower, a firepit with everything for s'mores, warm ambient lighting, your own music, and soft robes and towels waiting when you arrive.
 

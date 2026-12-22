@@ -72,6 +72,8 @@ Every venue here was checked against its own website or an official park, county
 
 **The Gulf Pier.** The Santa Rosa Island Authority, which runs Pensacola Beach, calls the [Pensacola Beach Gulf Pier](https://www.visitpensacolabeach.com/things-to-do-gulf-pier/) "a great spot to snap a photo and watch the sunset." A walk to the end gives you the beach on one side and open water on the other. Observers pay a small fee, separate from fishing.
 
+![Pensacola Beach Gulf Pier reaching into green water](media:bs-pensacola-pier)
+
 **The Boardwalk and Quietwater Beach.** On the sound side, the [Pensacola Beach Boardwalk](https://pensacolabeachboardwalk.com/boardwalk/about.html) sits on Santa Rosa Sound around The Shell, the amphitheater landmark the Boardwalk calls a must for a sunset photo. Just past it, Quietwater Beach has the calm, shallow water of the sound. It's an easy place to wander before or after dinner.
 
 **Fort Pickens.** For a quieter beach, drive west into the [Fort Pickens Area of Gulf Islands National Seashore](https://www.nps.gov/guis/planyourvisit/fort-pickens-area.htm), which [Visit Pensacola](https://www.visitpensacola.com/beaches/national-seashore/) calls part of the longest stretch of federally protected seashore in the United States. You can explore the Civil War-era fort with a ranger or the park's app. The gate is open from 8 a.m. until sunset, an entrance fee applies, and overnight parking isn't allowed. So arrive well before the sun goes down, and leave right after.
@@ -102,6 +104,8 @@ The **Saenger Theatre** on Palafox was built in 1925 for vaudeville and silent f
 
 **Glow Paddle.** On Pensacola Beach, [Glow Paddle rents](https://glowpaddle.com/rentals/) LED-lit clear kayaks on Little Sabine. Visit Pensacola lists 45-minute bookings nightly starting at 7 PM. Check its site for the season before you plan around it.
 
+![Aerial view of Pensacola Beach, a long white barrier island beside turquoise water](media:bs-pensacola-beach)
+
 **A lighthouse climb.** The [Pensacola Lighthouse](https://www.pensacolalighthouse.org/), built in 1859, has 177 steps and sits on Naval Air Station Pensacola. Daytime visits need base access with a REAL ID or passport. The lighthouse also lists after-hours Sunset & Full Moon Climbs, with guests brought in by its own shuttle.
 
 **A ballgame.** In spring and summer, the Pensacola Blue Wahoos play minor league baseball at a waterfront stadium downtown. Check the schedule for home dates.
@@ -117,6 +121,8 @@ The **Saenger Theatre** on Palafox was built in 1925 for vaudeville and silent f
 ## Make it a trip: add Destin
 
 If you are planning a longer getaway, Destin is east along the coast and an easy add-on. You'll find more sunset cruises, harbor restaurants and quiet beaches in our [Destin date night guide](/blog/date-night-ideas-destin/) and our [couples guide to Destin](/blog/things-to-do-in-destin-for-couples/). It's also where we built [Elevate Date Nights](/date-nights/), our private spa experience for two, with a hot tub, cold plunge and firepit for one couple at a time. It opens soon.
+
+![Aerial view over Destin toward the harbor, Norriego Point and the Gulf of Mexico](media:bs-destin-harbor-pass)
 
 ## Frequently asked questions
 

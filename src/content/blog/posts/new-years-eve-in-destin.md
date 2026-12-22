@@ -52,6 +52,8 @@ The pattern is useful. If you have young kids, the 8 PM and 9 PM shows are made 
 
 For New Year’s Eve in Destin proper, HarborWalk Village is the main event. The [official tourism listing](https://www.destinfwb.com/event/new-years-eve/50936/) for December 31, 2026 runs from 10 AM to midnight, with a fireworks show at 8 PM and a midnight fireworks display with HarborWalk’s ball drop over the Destin Harbor. HarborWalk is at 10 Harbor Boulevard, on the Destin Harbor.
 
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
+
 In past years the evening celebration has been free and open to all guests, with live bands between the fireworks. The 2026 listing does not state a price, so treat restaurant and bar cover charges as a separate question for each spot on the boardwalk.
 
 HarborWalk has also hosted a daytime "Noon Year’s Eve" for kids in past years. In 2024 it ran from 11 AM to 2 PM with free kids’ activities like face painting, stilt walkers and crafts, and a noon fireworks show over the harbor. If you have little ones who will not make it to 8 PM, look for this year’s version on HarborWalk’s channels before you plan around it.
@@ -76,6 +78,8 @@ If New Year’s Eve on 30A is the plan, Seaside’s celebration is the anchor, a
 - Family-friendly activities start at 4 PM, with arts and crafts, face painting, and balloons by the Seaside Post Office.
 - Monsters of Yacht plays yacht rock at the Seaside Amphitheater from 5:30 PM.
 - Fireworks over the Gulf start at 9 PM, and the event wraps up then.
+
+![Aerial view of Seaside on 30A, with blue beach umbrellas and the emerald Gulf](media:bs-seaside-30a)
 
 A 9 PM finish is the point. Kids see a real fireworks show, and everyone is home well before midnight. Adults who want to keep going have options along 30A and in Sandestin: local event roundups list New Year’s Eve dinners and parties at places such as Havana Beach Bar & Grill at The Pearl in Rosemary Beach and Hotel Effie Sandestin. Menus, seatings and prices change every year, so call the restaurant before you plan around one.
 

@@ -65,6 +65,8 @@ Everything below was checked with the business or an official source in December
 
 Getting on the water is the first thing most adults want to do in Destin, and you can choose between a private sail and a shared cruise.
 
+![A sailboat silhouetted against an orange sunset sky on open water](media:bs-sailboat-golden-hour-sea)
+
 **Sailing.** East Pass Sailing Company runs daytime, sunset and evening charters in Destin Harbor, East Pass and the Gulf of Mexico from 314 Harbor Boulevard. Its boat, the *Space Dancer*, is a 45-foot Beneteau sailboat with three cabins and a galley, and it takes up to six passengers. Ask about drinks and what to bring when you book.
 
 **Dolphin cruises.** [The Southern Star](https://www.southernstardolphincruise.com/) is an 80-foot, double-deck, glass-bottom boat that leaves from HarborWalk Village. It runs daytime and sunset dolphin cruises of about an hour and a half. It is a family cruise, so expect kids on board, but beer and wine are sold to guests 21 and over, and outside coolers and alcohol are not allowed. The sunset trip is the more grown-up choice.
@@ -94,6 +96,8 @@ Back on land, the [Okaloosa County Sheriff's Office](https://www.sheriff-okaloos
 
 Destin is known as the world's luckiest fishing village, and for a reason. Visit Florida explains that the edge of the Continental Shelf, where blackfin tuna, grouper, amberjack and king mackerel gather, sits about 20 miles offshore, and that Destin has one of Florida's largest fishing fleets. Charters range from short inshore trips to long offshore days. Compare what each captain includes (licenses, bait, cleaning your catch) before you book.
 
+![A trolling rod on the back of a fishing boat heading offshore](media:bs-fishing-charter)
+
 Not ready to commit a whole day? Two lighter options:
 
 - **The Okaloosa Island Pier.** Destin-Fort Walton Beach's tourism office lists the pier at 1,262 feet long, with passes under $10 and rod rentals available. It is an easy solo morning.
@@ -110,6 +114,8 @@ For the backstory, the [Destin History and Fishing Museum](https://www.destinhis
 ## Breweries, live music and the bar scene
 
 Destin's grown-up evenings are more about a good patio than a big club.
+
+![A crowd watching a lit stage at an outdoor concert at night](media:bs-outdoor-concert)
 
 - **[Destin Brewery](https://www.destinbrewery.com/)** brews year-round and seasonal beers and hard seltzers at its brewery on Mountain Drive, and runs The Deck at Destin Brewery on Melvin Street. Its posted hours vary, so check before you go.
 - **[Props Brewery](https://www.propsbrewery.com/)** has taprooms in Fort Walton Beach, Santa Rosa Beach and Hammock Bay, and its site is 21 and up.

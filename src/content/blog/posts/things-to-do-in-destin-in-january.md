@@ -68,6 +68,8 @@ Plenty of smaller events usually happen in January too: wine dinners, trivia nig
 
 January is the heart of snowbird season, when winter residents spend the coldest months on the coast. They have built a social life of their own.
 
+![Aerial view of Destin, its harbor and Norriego Point beside the Gulf of Mexico](media:bs-destin-harbor-pass)
+
 The [Walton County Snowbirds](https://www.waltoncountysnowbirds.com/) is one of the biggest clubs, with about 700 members a year. Its season runs from December through February, it offers online membership, and locals are welcome to join. Activities range from art classes to ukulele groups, golf, social events and trips. If you are staying a month or more, joining a club like this is the fastest way to fill your calendar and meet people.
 
 For the rest of us, snowbird season shapes the town in good ways. Restaurants stay open for a loyal winter crowd, golf courses stay busy, and the pace is slower and friendlier. Some local rental companies list monthly winter rentals for snowbirds, so ask about longer stays if you have the flexibility.
@@ -75,6 +77,8 @@ For the rest of us, snowbird season shapes the town in good ways. Restaurants st
 ## Fishing in Destin in January
 
 Destin is a fishing town, and January is still a fishing month, just a quieter one.
+
+![A man in a red jacket fishes from a concrete jetty as the sun sets over the sea](media:bs-jetty-fishing-red-jacket)
 
 - **Expect fewer boats.** Many charter captains pull their boats in January for maintenance, so book ahead and confirm your trip. The boats that do run often offer winter rates.
 - **Sheepshead are the January favorite.** Trips to the bays and nearshore reefs can produce sheepshead, and inshore anglers also find flounder, black drum and snapper. In Florida's Gulf waters, sheepshead are open year-round with a 12-inch minimum size and a daily bag limit of eight per person.

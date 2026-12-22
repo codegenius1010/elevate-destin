@@ -77,6 +77,8 @@ In 2027, October 1 falls on a Friday, so the rodeo opens on a weekend.
 
 October in Destin has a festival for almost every weekend, though not every organizer posts the next year's date early. Here is what we can confirm.
 
+![Friends share a seafood boil of shrimp, crab legs, corn and potatoes on a deck above the beach](media:bs-seafood-boil-oceanview)
+
 **[Destin Seafood Festival](https://www.destinseafoodfest.com/).** The Seafood Festival runs on the Destin Harbor Boardwalk and is always free to attend, according to the festival. The 2026 festival was September 25-27, with more than 75 vendors, music and seafood all weekend, plus a ticketed VIP tasting from local chefs. The 2027 date has not been posted yet. It usually lands on the last weekend of September or in early October, so if your trip is early in the month, check the festival's site before you book.
 
 **Festival of the Arts.** The [Mattie Kelly Arts Foundation](https://www.mkaf.org/) describes its Festival of the Arts as an annual fall arts festival with visual artists exhibiting original work, art demonstrations, live music, food trucks, drinks, street performers and creative activities for kids. Recent editions have been in late October: the 2024 festival ran October 25-27 and was free and open to the public. Watch the foundation's site for the 2027 dates.
@@ -97,6 +99,8 @@ Both are family-friendly and both draw a crowd. Arrive early, park once, and pla
 ## Beach days and Crab Island in October
 
 October is one of our favorite months for the beach. With the water in the 70s, cooler air than summer and fewer people, a weekday afternoon on the sand can feel like you have the place to yourself.
+
+![Aerial view of boats gathered at Crab Island beside the Destin bridge](media:bs-crab-island)
 
 A few things to keep in mind:
 

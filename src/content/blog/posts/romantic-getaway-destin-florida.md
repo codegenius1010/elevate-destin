@@ -68,6 +68,8 @@ What that means for a couples trip:
 
 The area you pick shapes the whole trip. Destin, Miramar Beach, Sandestin and 30A are close on a map, but each has its own pace. The hotels below are named because they appear on the [official Destin-Fort Walton Beach tourism site](https://www.destinfwb.com/plan-your-trip/where-to-stay/) or describe themselves this way on their own websites. Rates change daily, so check each property directly.
 
+![Aerial view of Rosemary Beach on Scenic Highway 30A, with beach walkovers down to the Gulf](media:bs-rosemary-beach)
+
 ### Destin beachfront
 
 Stay here if you want to walk out of your room onto the sand.
@@ -100,6 +102,8 @@ A quick way to choose: Destin beachfront for sand and sunsets, the harbor for ni
 
 This plan assumes you arrive on a Thursday or Friday afternoon. Swap the days around to fit your reservations.
 
+![A couple watching the sunset from the deck of a sailboat](media:bs-couple-boat-sunset)
+
 ### Night 1: arrive and catch the first sunset
 
 - Check in, change, and head straight to the beach for the last hour of daylight. You do not need a plan for the first evening.
@@ -128,6 +132,8 @@ For a 2-night trip, keep Night 1 and Day 2 and fold the big dinner into Day 2.
 ## Planning dinners and sunsets on a Destin couples getaway
 
 Sunsets and dinners are the heart of a Destin romantic getaway, so plan them first and fit everything else around them.
+
+![A couple toasting with white wine over a candlelit dinner](media:bs-candlelit-dinner)
 
 - **Book dinner before you book activities.** Waterfront restaurants fill up in spring and summer, and on holiday weekends year-round.
 - **Check sunset time for your dates**, then book your cruise or table about an hour before it. Sunset is earlier in winter than in summer, so the same 6:30 PM table can be golden hour in one season and after dark in another.

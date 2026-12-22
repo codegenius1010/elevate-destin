@@ -84,6 +84,8 @@ If you are celebrating with a group, the night after St. Patrick's Day is [Bubbl
 
 Spring break spreads across March as different schools and colleges take their week off, so some weeks are calm and others are packed. On the busy weeks, expect fuller restaurants, longer waits at popular spots, more traffic on Highway 98 and harder parking at beach accesses. Go early in the day for the beach, book dinner ahead, and save Harbor and Baytowne evenings for weeknights when you can.
 
+![Beach umbrellas on white sand beside emerald water in Destin, seen from above](media:bs-destin-umbrellas-aerial)
+
 The rules that matter most in spring are the year-round ones. We did not find a separate Destin spring break ordinance. The [Okaloosa County Sheriff's Office](https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/) lists these "don'ts" for county beaches:
 
 - **No glass** on the beach, and alcoholic beverages are prohibited in all county and City of Destin beach parks.
@@ -103,6 +105,8 @@ March is a good month for families who want the beach without the summer heat. O
 2. **[Emerald Coast Science Center](https://ecscience.org/admission-info).** This hands-on science museum in Fort Walton Beach has interactive exhibits and programs for ages 2 and up. Its posted hours vary by season, so call before you go.
 3. **[Destin History and Fishing Museum](https://www.destinhistoryandfishingmuseum.org/).** A good stop on a cool or windy day, open Tuesday through Saturday, 10 AM to 4 PM. As the name says, it is about Destin's history and its fishing life, a good primer before you head to the docks.
 4. **The [Wednesday concerts at Baytowne](https://www.sandestin.com/things-to-do/events/wednesday-concert-series-at-baytowne).** Free, outdoors, and early enough for younger kids.
+
+![Two kids dig in white sand with toy shovels on a cloudy beach day](media:bs-kids-digging-white-sand)
 
 For a gray day, our [things to do in Destin when it rains](/blog/things-to-do-in-destin-when-it-rains/) list has more indoor ideas.
 
@@ -126,6 +130,8 @@ March is when spring fishing starts to pick up, and a couple of Gulf rules chang
 - **[Sheepshead](https://myfwc.com/fishing/saltwater/recreational/sheepshead/) are open year-round,** with a 12-inch minimum and a bag limit of eight per person. In March and April, a 50-fish vessel limit per trip applies.
 - **[Cobia](https://myfwc.com/fishing/saltwater/recreational/cobia/)** have a 36-inch fork length minimum and a limit of one per person or two per vessel, whichever is less.
 - **You need a license** unless you are exempt. FWC requires a [Florida saltwater fishing license](https://myfwc.com/license/recreational/saltwater-fishing/) to take saltwater fish. Nonresidents can buy a 3-day license for $17, a 7-day license for $30 or an annual license for $47. If you book a charter, ask whether your trip covers licensing.
+
+![A trolling rod on the back of a fishing boat heading offshore](media:bs-fishing-charter)
 
 Seasons and limits change, so check FWC's current rules for every species before you keep it. And dress for the boat: a 70-degree day feels a lot colder on open water.
 
