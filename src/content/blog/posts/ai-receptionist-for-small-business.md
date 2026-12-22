@@ -1,6 +1,7 @@
 ---
 title: "AI Receptionist for Small Business: A Buyer's Guide"
 description: "An AI receptionist for small business, explained: what it handles, where it falls short, how to set one up, and a buyer checklist for picking a vendor."
+image: bs-receptionist
 date: 2026-12-17
 updated: 2026-12-17
 status: published

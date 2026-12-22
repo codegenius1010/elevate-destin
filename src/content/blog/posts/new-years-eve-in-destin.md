@@ -1,6 +1,7 @@
 ---
 title: "New Year’s Eve in Destin: Fireworks, Parties and a Plan"
 description: "New Year’s Eve in Destin, made simple: fireworks times at HarborWalk, Baytowne Wharf and Seaside, free family options, and how to plan your night."
+image: bs-fireworks
 date: 2026-12-17
 updated: 2026-12-17
 status: published

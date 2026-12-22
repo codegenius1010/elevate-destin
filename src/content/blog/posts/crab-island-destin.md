@@ -1,6 +1,7 @@
 ---
 title: "Crab Island Destin: How to Get There, Rules and Tips"
 description: "Crab Island Destin explained: what the sandbar is, how to get there by boat, the rules for alcohol, glass and renters, tides, crowds and safety."
+image: bs-crab-island
 date: 2026-12-17
 updated: 2026-12-17
 status: published

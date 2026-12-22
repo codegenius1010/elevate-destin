@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin for Adults: A Grown-Up Guide"
 description: "Things to do in Destin for adults: sailing and sunset cruises, fishing charters, Crab Island rules, golf, spas, breweries, live music and the arts."
+image: bs-destin-inlet
 date: 2026-12-17
 updated: 2026-12-17
 status: published

@@ -1,6 +1,7 @@
 ---
 title: "Destin HarborWalk Village: A Visitor’s Guide to the Harbor"
 description: "Destin HarborWalk Village, explained: where to eat and shop, which boats leave from the marina, how fireworks and parking work, and what is nearby."
+image: bs-harborwalk
 date: 2026-12-17
 updated: 2026-12-17
 status: published

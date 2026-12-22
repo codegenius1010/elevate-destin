@@ -15,12 +15,15 @@ import nyeManifest from './media/nye-2026.js'
 import nyeGenerated from './media/generated/nye-2026.js'
 import dateNightsManifest from './media/date-nights.js'
 import dateNightsGenerated from './media/generated/date-nights.js'
+import blogStockManifest from './media/blog-stock.js'
+import blogStockGenerated from './media/generated/blog-stock.js'
 
 // Register each media collection: [editorial manifest, generated dimensions].
 const mediaCollections = {
 	'white-social-2026': [whiteSocialManifest, whiteSocialGenerated],
 	'nye-2026': [nyeManifest, nyeGenerated],
 	'date-nights': [dateNightsManifest, dateNightsGenerated],
+	'blog-stock': [blogStockManifest, blogStockGenerated],
 }
 
 export function buildMedia(collections) {

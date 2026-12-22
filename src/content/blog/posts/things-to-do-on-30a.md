@@ -1,6 +1,7 @@
 ---
 title: "Things to Do on 30A: A Town-by-Town Guide From Destin"
 description: "Things to do on 30A, town by town: Seaside, Rosemary and Alys Beach, Grayton, WaterColor, Seagrove, plus dune lakes, state parks, the bike path and parking."
+image: bs-seaside-30a
 date: 2026-12-17
 updated: 2026-12-17
 status: published
