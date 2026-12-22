@@ -155,11 +155,11 @@ A few rules that matter:
 
 ## Add a private evening for two
 
-Most romantic getaways share one gap: real privacy. Hotel pools are busy, and even a great restaurant is still a room full of people. That is why we are building [Elevate Date Nights](/date-nights/), a private spa and romantic retreat for two adults (21+) at a private residence in Destin, reserved by the hour.
+Most romantic getaways share one gap: real privacy. Hotel pools are busy, and even a great restaurant is still a room full of people. That is why we are building [Elevate Date Nights](/date-nights/), a private spa and romantic retreat for two adults (21+) at a private property in Destin, reserved by the hour.
 
-The first experience, the [Fire & Ice Ritual](/date-nights/fire-and-ice/), is a 90-minute evening with a private hot tub, a firepit with s'mores, a spa shower, robes and towels, and your own music. It fits naturally into a getaway itinerary as the last stop on your big night out.
+The first experience, the [Fire & Ice Ritual](/date-nights/fire-and-ice/), is a 90-minute evening with a private hot tub, a cold plunge, a firepit with s'mores, a spa shower, robes and towels, and your own music. It fits naturally into a getaway itinerary as the last stop on your big night out.
 
-Date Nights is coming soon and is not booking yet. If you want first word when dates open, join the priority list on the [Date Nights page](/date-nights/). And if you are local, our [upcoming events](/events/) are another easy way to get out together.
+Date Nights is coming soon and is not booking yet. If you want first word when dates open, [add your names to the priority list](/date-nights/book/). For more evening plans, see our [Destin date night ideas by mood](/blog/date-night-ideas-destin/). And if you are local, our [upcoming events](/events/) are another easy way to get out together.
 
 ## Frequently asked questions
 

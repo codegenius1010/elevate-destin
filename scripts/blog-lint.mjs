@@ -27,7 +27,6 @@ const known = new Set([
 	...published(c.businesses).map((b) => `/local-spotlight/${b.slug}/`),
 	...c.dateNights.packages.filter((p) => p.status !== 'draft').map((p) => `/date-nights/${p.slug}/`),
 	...c.dateNights.campaigns.filter((x) => x.slug && x.status !== 'draft').map((x) => `/date-nights/${x.slug}/`),
-	...c.dateNights.guides.filter((g) => g.status === 'published').map((g) => `/guides/${g.slug}/`),
 	...getPosts(c, now).map((p) => `/blog/${p.slug}/`),
 ])
 

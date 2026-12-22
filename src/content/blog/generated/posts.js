@@ -549,12 +549,13 @@ export default [
 			"/blog/romantic-getaway-destin-florida/",
 			"/blog/things-to-do-in-destin-for-couples/",
 			"/date-nights/",
+			"/date-nights/book/",
 			"/date-nights/fire-and-ice/"
 		],
 		"externalLinks": [
 			"https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders"
 		],
-		"wordCount": 1919,
+		"wordCount": 1924,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -783,13 +784,371 @@ export default [
 		"h1Count": 0
 	},
 	{
+		"slug": "date-night-ideas-destin",
+		"title": "Best Date Night Ideas in Destin (2027 Local Guide)",
+		"seoTitle": null,
+		"description": "Date night ideas in Destin, sorted by mood: sunset spots, dinner with a view, active nights, rainy-night plans, low-budget dates and special occasions.",
+		"status": "published",
+		"date": "2026-12-22",
+		"updated": "2026-12-22",
+		"cluster": "date-nights",
+		"cta": "date-nights",
+		"primaryKeyword": "date night ideas destin",
+		"secondaryKeywords": [
+			"date night destin",
+			"destin date night ideas",
+			"romantic date night destin fl"
+		],
+		"image": null,
+		"imageAlt": null,
+		"author": "Elevate Destin",
+		"sources": [
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park",
+			"https://www.floridastateparks.org/sites/default/files/media/file/heb-brochure.pdf",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.cityofdestin.com/563/Parking",
+			"https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise",
+			"https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise",
+			"https://www.hendersonparkinn.com/dine/beachwalk-cafe/",
+			"https://edgeseafood.com",
+			"https://www.marinacafe.com/",
+			"https://www.seagars.com/",
+			"https://www.sandestin.com/dine/cote-de-vinci",
+			"https://baysouthwalton.com",
+			"https://www.kittyhawk.com/locations/destin-kitty-hawk-kites",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://www.escapology.com/destin-fl/",
+			"https://www.mattiekellyartscenter.org/",
+			"https://sandestin.com/things-to-do/events/bubbly-baytowne-0",
+			"https://www.sandestin.com/events/detail/wednesday-night-concerts-summer",
+			"https://www.emeraldgrande.com/harborwalk-village/",
+			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat"
+		],
+		"related": [
+			"things-to-do-in-destin-for-couples",
+			"romantic-restaurants-in-destin",
+			"destin-sunset-cruise"
+		],
+		"factCheckedAt": "2026-12-22",
+		"excerpt": "The best date night ideas in Destin start with the sunset: a blanket at Henderson Beach State Park, a sunset cruise on Choctawhatchee Bay, or a drink on a rooftop over the harbor. From there, pick the rest of the evening by mood. That could be a long dinner with a water view, a glow-in-the-dark kaya",
+		"toc": [
+			{
+				"id": "quick-picks-destin-date-night-ideas-by-mood",
+				"text": "Quick picks: Destin date night ideas by mood"
+			},
+			{
+				"id": "sunset-date-ideas",
+				"text": "Sunset date ideas"
+			},
+			{
+				"id": "dinner-date-ideas",
+				"text": "Dinner date ideas"
+			},
+			{
+				"id": "active-date-ideas",
+				"text": "Active date ideas"
+			},
+			{
+				"id": "rainy-night-date-ideas",
+				"text": "Rainy night date ideas"
+			},
+			{
+				"id": "low-budget-date-ideas",
+				"text": "Low-budget date ideas"
+			},
+			{
+				"id": "private-and-special-occasion-date-ideas",
+				"text": "Private and special-occasion date ideas"
+			},
+			{
+				"id": "two-sample-destin-date-nights",
+				"text": "Two sample Destin date nights"
+			},
+			{
+				"id": "frequently-asked-questions",
+				"text": "Frequently asked questions"
+			}
+		],
+		"faqs": [
+			{
+				"question": "What is there to do in Destin for date night?",
+				"answer": "Watch the sunset at Henderson Beach State Park or from a cruise on Choctawhatchee Bay, then have dinner with a water view on the Destin Harbor or at Sandestin. For something different, try a night kayak tour, mini golf at The Track, or an escape room in Miramar Beach."
+			},
+			{
+				"question": "What is a cheap date night in Destin?",
+				"answer": "A sunset on a city beach costs nothing but parking. From January to April, Baytowne Wharf lists free Bubbly Baytowne evenings for guests 21 and over on selected Thursdays. Pack a picnic (no glass on the beach) and you have a full evening for very little."
+			},
+			{
+				"question": "Do I need reservations for date night in Destin?",
+				"answer": "For popular restaurants, cruises and tours, yes, especially from spring through summer and on holiday weekends. Walk-up options include SkyBar at The Edge and most beach sunsets."
+			}
+		],
+		"internalLinks": [
+			"/blog/destin-sunset-cruise/",
+			"/blog/romantic-restaurants-in-destin/",
+			"/blog/things-to-do-in-destin-when-it-rains/",
+			"/date-nights/"
+		],
+		"externalLinks": [
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park"
+		],
+		"wordCount": 1307,
+		"readingMinutes": 6,
+		"h1Count": 0
+	},
+	{
+		"slug": "date-night-panama-city-beach",
+		"title": "Date Night in Panama City Beach: Where to Go and What to Do",
+		"seoTitle": "Date Night in Panama City Beach: Where to Go",
+		"description": "Date night in Panama City Beach: sunset on the piers, Schooners' sunset cannon, dinner on the Grand Lagoon, Pier Park, St. Andrews and rainy-night plans.",
+		"status": "published",
+		"date": "2026-12-22",
+		"updated": "2026-12-22",
+		"cluster": "date-nights",
+		"cta": "date-nights",
+		"primaryKeyword": "date night panama city beach",
+		"secondaryKeywords": [
+			"date night ideas panama city beach",
+			"romantic things to do in panama city beach",
+			"pcb date night"
+		],
+		"image": null,
+		"imageAlt": null,
+		"author": "Elevate Destin",
+		"sources": [
+			"https://www.visitpanamacitybeach.com/beaches/piers/",
+			"https://www.baycountyfl.gov/300/MB-Miller-County-Pier",
+			"https://www.baycountyfl.gov/CivicAlerts.aspx?AID=232",
+			"https://www.visitpanamacitybeach.com/things-to-do/parks/st-andrews-state-park/",
+			"https://visitpanamacitybeach.com/things-to-do/beaches/shell-island",
+			"https://www.shellislandshuttle.com/",
+			"https://www.visitpanamacitybeach.com/things-to-do/parks/conservation-park/",
+			"https://www.visitpanamacitybeach.com/things-to-do/parks/frank-brown-park/",
+			"https://destinationpanamacity.com/neighborhoods/st-andrews-panama-city/",
+			"https://historicstandrews.com/",
+			"https://www.captanderson.com/",
+			"https://www.visitpanamacitybeach.com/blog/post/a-guide-to-romantic-restaurants-in-pcb/",
+			"https://pcb.thegrandmarlin.com/",
+			"https://saltwater-grill-pcb.squarespace.com",
+			"https://schooners.com",
+			"https://www.uncleerniesbayfrontgrill.com/",
+			"https://www.visitpanamacitybeach.com/things-to-do/pier-park/",
+			"https://www.visitpanamacitybeach.com/blog/post/things-to-do-pier-park-panama-city-beach/",
+			"https://www.imax.com/es/theatres/grand-pier-park-16-imax",
+			"https://www.islandtimesailing.com/",
+			"https://www.visitpanamacitybeach.com/things-to-do/water-activities/paddleboarding/",
+			"https://www.wonderworksonline.com/panama-city-beach/",
+			"https://www.panamacityescape.com/escape-rooms/",
+			"https://www.pccenterforthearts.com/",
+			"https://www.visitpanamacitybeach.com/faqs/"
+		],
+		"related": [
+			"date-night-ideas-destin",
+			"date-night-pensacola",
+			"unique-date-night-ideas"
+		],
+		"factCheckedAt": "2026-12-22",
+		"excerpt": "The best date night in Panama City Beach starts at sunset. Walk out on the Russell-Fields City Pier, or grab a table at Schooners, which fires a cannon every night when the sun goes down. Then have dinner on the Grand Lagoon or in Historic St. Andrews. After that, the PCB Wheel at Pier Park, a sunse",
+		"toc": [
+			{
+				"id": "panama-city-beach-date-night-ideas-at-a-glance",
+				"text": "Panama City Beach date night ideas at a glance"
+			},
+			{
+				"id": "sunset-dates",
+				"text": "Sunset dates"
+			},
+			{
+				"id": "dinner-dates",
+				"text": "Dinner dates"
+			},
+			{
+				"id": "active-and-on-the-water-dates",
+				"text": "Active and on-the-water dates"
+			},
+			{
+				"id": "a-night-out-pier-park-and-st-andrews",
+				"text": "A night out: Pier Park and St. Andrews"
+			},
+			{
+				"id": "rainy-night-dates",
+				"text": "Rainy night dates"
+			},
+			{
+				"id": "low-budget-dates",
+				"text": "Low-budget dates"
+			},
+			{
+				"id": "beach-rules-to-know-before-you-go",
+				"text": "Beach rules to know before you go"
+			},
+			{
+				"id": "make-it-a-trip-destin-is-close-by",
+				"text": "Make it a trip: Destin is close by"
+			},
+			{
+				"id": "frequently-asked-questions",
+				"text": "Frequently asked questions"
+			}
+		],
+		"faqs": [
+			{
+				"question": "What is there to do in Panama City Beach for date night?",
+				"answer": "Watch the sunset from the Russell-Fields City Pier or at Schooners, have dinner on the Grand Lagoon, then ride the PCB Wheel or walk Pier Park. For something quieter, spend the evening in Historic St. Andrews."
+			},
+			{
+				"question": "What is the most romantic restaurant in Panama City Beach?",
+				"answer": "Visit Panama City Beach singles out Firefly, with its dim lighting and twinkling-light courtyard tree. For a waterfront view, The Grand Marlin and Capt. Anderson's sit on the Grand Lagoon. Capt. Anderson's closes for part of the winter."
+			},
+			{
+				"question": "Can you drink on the beach in Panama City Beach?",
+				"answer": "Adults 21 and over may drink on the beach 11 months of the year. Alcohol is not allowed on the beach in March, and glass is banned year-round."
+			}
+		],
+		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
+			"/blog/date-night-pensacola/",
+			"/blog/unique-date-night-ideas/",
+			"/date-nights/"
+		],
+		"externalLinks": [],
+		"wordCount": 1193,
+		"readingMinutes": 5,
+		"h1Count": 0
+	},
+	{
+		"slug": "date-night-pensacola",
+		"title": "Date Night in Pensacola: Ideas for Every Kind of Couple",
+		"seoTitle": "Date Night in Pensacola: Ideas for Every Couple",
+		"description": "Date night in Pensacola, from sunset on Pensacola Beach to dinner on Palafox, Gallery Night, the Saenger Theatre, glow kayaks and rainy-night plans.",
+		"status": "published",
+		"date": "2026-12-22",
+		"updated": "2026-12-22",
+		"cluster": "date-nights",
+		"cta": "date-nights",
+		"primaryKeyword": "date night pensacola",
+		"secondaryKeywords": [
+			"date night ideas pensacola",
+			"romantic things to do in pensacola",
+			"pensacola date ideas"
+		],
+		"image": null,
+		"imageAlt": null,
+		"author": "Elevate Destin",
+		"sources": [
+			"https://visitpensacolabeach.com/",
+			"https://www.visitpensacolabeach.com/things-to-do-gulf-pier/",
+			"https://pensacolabeachboardwalk.com/boardwalk/about.html",
+			"https://www.visitpensacola.com/directory/quietwater-beach/",
+			"https://myescambia.com/pensacolabeachpass",
+			"https://www.nps.gov/guis/planyourvisit/fees.htm",
+			"https://www.nps.gov/guis/planyourvisit/fort-pickens-area.htm",
+			"https://www.visitpensacola.com/beaches/national-seashore/",
+			"https://visitpensacolabeach.com/whats-happening-bands-on-beach/",
+			"https://www.jacksonsrestaurant.com/",
+			"https://www.restaurantiron.com/",
+			"https://www.visitpensacola.com/directory/angelenas-ristorante-italiano/",
+			"https://downtownpensacola.com/businesses/global-grill",
+			"https://pensacola.thegrandmarlin.com/",
+			"https://www.visitpensacola.com/directory/bonsai/",
+			"https://www.gallerynightpensacola.org/",
+			"https://www.visitpensacola.com/blog/whats-gallery-night-in-pensacola-a-locals-perspective/",
+			"https://www.visitpensacola.com/directory/plaza-ferdinand/",
+			"https://www.sevillequarter.com/",
+			"https://www.pensacolasaenger.com/page/history",
+			"https://pensacolasymphony.com/",
+			"https://pensacolaopera.com/about/",
+			"https://www.pensacolalittletheatre.com/",
+			"https://glowpaddle.com/rentals/",
+			"https://www.visitpensacola.com/directory/glow-paddle/",
+			"https://www.pensacolalighthouse.org/",
+			"https://www.visitpensacola.com/directory/pensacola-blue-wahoos/",
+			"https://escapeonpalafox.com/",
+			"https://www.visitpensacola.com/directory/vince-whibbs-sr-community-maritime-park/",
+			"https://www.navalaviationmuseum.org/museum-faqs/",
+			"https://fdot.gov/info/PensacolaBay"
+		],
+		"related": [
+			"date-night-ideas-destin",
+			"date-night-panama-city-beach",
+			"unique-date-night-ideas"
+		],
+		"factCheckedAt": "2026-12-22",
+		"excerpt": "The best date night in Pensacola pairs a sunset on Pensacola Beach with dinner downtown on Palafox Street. After that, add a show at the 1925 Saenger Theatre, a glow-in-the-dark kayak on the sound, or the monthly Gallery Night. Pensacola has two very different date settings, linked by the bridges ov",
+		"toc": [
+			{
+				"id": "pensacola-date-night-ideas-at-a-glance",
+				"text": "Pensacola date night ideas at a glance"
+			},
+			{
+				"id": "for-sunset-lovers-pensacola-beach",
+				"text": "For sunset lovers: Pensacola Beach"
+			},
+			{
+				"id": "for-food-lovers-dinner-on-palafox-and-the-beach",
+				"text": "For food lovers: dinner on Palafox and the beach"
+			},
+			{
+				"id": "for-a-night-on-the-town-downtown-pensacola",
+				"text": "For a night on the town: downtown Pensacola"
+			},
+			{
+				"id": "for-theater-and-music-lovers",
+				"text": "For theater and music lovers"
+			},
+			{
+				"id": "for-active-couples",
+				"text": "For active couples"
+			},
+			{
+				"id": "for-rainy-nights-and-smaller-budgets",
+				"text": "For rainy nights and smaller budgets"
+			},
+			{
+				"id": "make-it-a-trip-add-destin",
+				"text": "Make it a trip: add Destin"
+			},
+			{
+				"id": "frequently-asked-questions",
+				"text": "Frequently asked questions"
+			}
+		],
+		"faqs": [
+			{
+				"question": "What is there to do in Pensacola for date night?",
+				"answer": "Watch the sunset from the Pensacola Beach Gulf Pier or the Boardwalk, then have dinner downtown on Palafox Street. Add a show at the Saenger Theatre, Gallery Night on the third Friday, or a glow kayak on the sound."
+			},
+			{
+				"question": "Is Pensacola Beach or downtown better for a date?",
+				"answer": "Use both. Pensacola Beach is best for sunset and a casual waterfront dinner. Downtown is better after dark, with restaurants, theaters and music within walking distance."
+			},
+			{
+				"question": "Is there a toll to get to Pensacola Beach?",
+				"answer": "Yes. The Bob Sikes Bridge has an electronic toll, and Escambia County says cash is no longer collected. Use SunPass, a toll app or toll-by-plate billing."
+			}
+		],
+		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
+			"/blog/things-to-do-in-destin-for-couples/",
+			"/date-nights/"
+		],
+		"externalLinks": [
+			"https://www.gallerynightpensacola.org/"
+		],
+		"wordCount": 1254,
+		"readingMinutes": 5,
+		"h1Count": 0
+	},
+	{
 		"slug": "destin-nightlife",
 		"title": "Destin Nightlife: A Local Guide to Destin After Dark",
 		"seoTitle": null,
 		"description": "Destin nightlife by area: harbor bars, Baytowne Wharf dancing, Okaloosa Island beach nights and 30A live music, plus quieter ideas and a plan for the ride home.",
 		"status": "published",
 		"date": "2026-12-17",
-		"updated": "2026-12-17",
+		"updated": "2026-12-22",
 		"cluster": "social",
 		"cta": "social",
 		"primaryKeyword": "destin nightlife",
@@ -822,14 +1181,20 @@ export default [
 			"https://getthecoast.com/als-beach-club-burger-bar-opens-for-the-season-with-free-weekly-events-on-okaloosa-island/",
 			"https://www.visitsouthwalton.com/listing/the-red-bar/",
 			"https://www.budandalleys.com/",
-			"https://seasidefl.com/events"
+			"https://seasidefl.com/events",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://www.escapology.com/destin-fl/",
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://www.mattiekellyartscenter.org/",
+			"https://sandestin.com/things-to-do/events/bubbly-baytowne-0"
 		],
 		"related": [
 			"things-to-do-in-destin-for-adults",
 			"harborwalk-village-destin",
 			"bachelorette-party-destin"
 		],
-		"factCheckedAt": "2026-12-17",
+		"factCheckedAt": "2026-12-22",
 		"excerpt": "Destin nightlife is not one strip. It is four different nights out, and which one you get depends on where you park. The Destin Harbor and HarborWalk Village are the loudest and latest, with bars that stay open into the small hours. The Village of Baytowne Wharf in Sandestin is the dressed-up option",
 		"toc": [
 			{
@@ -853,8 +1218,8 @@ export default [
 				"text": "30A: live music and an early night"
 			},
 			{
-				"id": "quieter-things-to-do-in-destin-at-night",
-				"text": "Quieter things to do in Destin at night"
+				"id": "things-to-do-in-destin-at-night-beyond-the-bars",
+				"text": "Things to do in Destin at night (beyond the bars)"
 			},
 			{
 				"id": "how-to-plan-a-night-out-in-destin",
@@ -888,6 +1253,8 @@ export default [
 			}
 		],
 		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
+			"/blog/destin-sunset-cruise/",
 			"/blog/new-years-eve-in-destin/",
 			"/date-nights/",
 			"/events/",
@@ -895,8 +1262,8 @@ export default [
 			"/events/white-social-2026/"
 		],
 		"externalLinks": [],
-		"wordCount": 1908,
-		"readingMinutes": 8,
+		"wordCount": 2111,
+		"readingMinutes": 9,
 		"h1Count": 0
 	},
 	{
@@ -2640,13 +3007,15 @@ export default [
 			}
 		],
 		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
 			"/blog/things-to-do-in-destin-for-couples/",
 			"/date-nights/",
+			"/date-nights/book/",
 			"/date-nights/fire-and-ice/",
 			"/events/"
 		],
 		"externalLinks": [],
-		"wordCount": 1964,
+		"wordCount": 1978,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2753,15 +3122,17 @@ export default [
 			}
 		],
 		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
 			"/blog/new-years-eve-in-destin/",
 			"/blog/romantic-getaway-destin-florida/",
 			"/blog/things-to-do-in-destin-for-couples/",
 			"/date-nights/",
+			"/date-nights/book/",
 			"/date-nights/fire-and-ice/",
 			"/date-nights/signature-evening/"
 		],
 		"externalLinks": [],
-		"wordCount": 1981,
+		"wordCount": 1984,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -3118,10 +3489,10 @@ export default [
 		"slug": "things-to-do-in-destin-for-couples",
 		"title": "Things to Do in Destin for Couples: A Local Guide",
 		"seoTitle": null,
-		"description": "Things to do in Destin for couples: Henderson Beach sunsets, Crab Island, dinner cruises, Baytowne Wharf nights and a private spa evening for two.",
+		"description": "Things to do in Destin for couples, with a one-day plan and a weekend plan: quiet beaches, sunset cruises, Crab Island, kayaking and waterfront dinners.",
 		"status": "published",
 		"date": "2026-12-17",
-		"updated": "2026-12-17",
+		"updated": "2026-12-22",
 		"cluster": "date-nights",
 		"cta": "date-nights",
 		"primaryKeyword": "things to do in destin for couples",
@@ -3145,15 +3516,27 @@ export default [
 			"https://www.visitflorida.com/en-us/cities/destin/crab-island-off-destin-beach.html",
 			"https://destinflorida.com/things-to-do/crab-island",
 			"https://www.emeraldgrande.com/emerald-grande/blog/theres-no-better-place-to-celebrate-americas-250th-birthday-than-the-destin-harbor",
-			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat"
+			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat",
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park",
+			"https://www.floridastateparks.org/sites/default/files/media/file/heb-brochure.pdf",
+			"https://www.floridastateparks.org/parks-and-trails/topsail-hill-preserve-state-park",
+			"https://www.floridastateparks.org/sites/default/files/media/file/thp-brochure.pdf",
+			"https://www.kittyhawk.com/locations/destin-kitty-hawk-kites",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://sandestin.com/things-to-do/events/bubbly-baytowne-0",
+			"https://www.hendersonparkinn.com/dine/beachwalk-cafe/",
+			"https://edgeseafood.com",
+			"https://www.marinacafe.com/"
 		],
 		"related": [
+			"date-night-ideas-destin",
 			"romantic-restaurants-in-destin",
-			"destin-sunset-cruise",
-			"unique-date-night-ideas"
+			"destin-sunset-cruise"
 		],
-		"factCheckedAt": "2026-12-17",
-		"excerpt": "The best things to do in Destin for couples are simple: watch the sun go down from a quiet beach, get out on the water at golden hour, spend a lazy day at Crab Island, walk Baytowne Wharf after dark, and end the night somewhere that feels like it belongs to the two of you. Below is how we would plan",
+		"factCheckedAt": "2026-12-22",
+		"excerpt": "The best things to do in Destin for couples are a sunset from a quiet beach, an evening on the water, a lazy morning at Crab Island, a paddle on the harbor, and a long dinner with a view. Below is how we would plan each one as locals, with the details that matter (which beach, which dock, what time ",
 		"toc": [
 			{
 				"id": "things-to-do-in-destin-for-couples-at-a-glance",
@@ -3164,20 +3547,40 @@ export default [
 				"text": "Watch the sunset from a quiet beach"
 			},
 			{
-				"id": "take-a-sunset-cruise-on-the-bay",
-				"text": "Take a sunset cruise on the bay"
+				"id": "get-out-on-the-water-at-golden-hour",
+				"text": "Get out on the water at golden hour"
 			},
 			{
-				"id": "spend-a-day-at-crab-island-together",
-				"text": "Spend a day at Crab Island together"
+				"id": "paddle-the-harbor-or-kayak-after-dark",
+				"text": "Paddle the harbor, or kayak after dark"
+			},
+			{
+				"id": "spend-a-morning-at-crab-island",
+				"text": "Spend a morning at Crab Island"
+			},
+			{
+				"id": "walk-the-dunes-at-topsail-hill",
+				"text": "Walk the dunes at Topsail Hill"
 			},
 			{
 				"id": "spend-an-evening-at-baytowne-wharf-or-harborwalk-village",
 				"text": "Spend an evening at Baytowne Wharf or HarborWalk Village"
 			},
 			{
-				"id": "romantic-things-to-do-in-destin-after-dark-dinner-and-a-spa",
-				"text": "Romantic things to do in Destin after dark: dinner and a spa"
+				"id": "dinner-with-a-view",
+				"text": "Dinner with a view"
+			},
+			{
+				"id": "when-it-rains",
+				"text": "When it rains"
+			},
+			{
+				"id": "a-one-day-plan-for-couples-in-destin",
+				"text": "A one-day plan for couples in Destin"
+			},
+			{
+				"id": "a-weekend-plan-for-couples",
+				"text": "A weekend plan for couples"
 			},
 			{
 				"id": "a-private-spa-evening-for-two",
@@ -3199,7 +3602,7 @@ export default [
 			},
 			{
 				"question": "What is the most romantic thing to do in Destin?",
-				"answer": "For most couples, it is watching the sunset together, either from a quiet beach or from the deck of a sunset or dinner cruise on Choctawhatchee Bay. Add dinner afterward and you have a full date night."
+				"answer": "For most couples, it is watching the sunset together, from a quiet beach or from the deck of a sunset or dinner cruise on Choctawhatchee Bay. Add dinner afterward and you have a full date night."
 			},
 			{
 				"question": "Can you swim to Crab Island?",
@@ -3207,18 +3610,26 @@ export default [
 			},
 			{
 				"question": "What can couples do in Destin at night?",
-				"answer": "Take a sunset or dinner cruise, have a long dinner with a water view, walk Baytowne Wharf or HarborWalk Village, or take a quiet walk on the beach. For something more private, Elevate Date Nights is a private spa evening for two that is opening soon."
+				"answer": "Take a sunset or dinner cruise, book a clear-kayak glow tour, have a long dinner with a water view, or walk Baytowne Wharf or HarborWalk Village. For something more private, Elevate Date Nights is a private spa evening for two that is opening soon."
 			}
 		],
 		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
+			"/blog/destin-sunset-cruise/",
+			"/blog/romantic-getaway-destin-florida/",
+			"/blog/romantic-restaurants-in-destin/",
+			"/blog/things-to-do-in-destin-when-it-rains/",
 			"/date-nights/",
+			"/date-nights/book/",
 			"/date-nights/fire-and-ice/",
 			"/date-nights/signature-evening/",
 			"/events/"
 		],
-		"externalLinks": [],
-		"wordCount": 1672,
-		"readingMinutes": 7,
+		"externalLinks": [
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park"
+		],
+		"wordCount": 2020,
+		"readingMinutes": 9,
 		"h1Count": 0
 	},
 	{
@@ -4122,6 +4533,7 @@ export default [
 		],
 		"internalLinks": [
 			"/blog/couples-massage-destin/",
+			"/blog/date-night-ideas-destin/",
 			"/blog/romantic-restaurants-in-destin/",
 			"/blog/things-to-do-in-destin-for-couples/",
 			"/date-nights/",
@@ -4129,7 +4541,7 @@ export default [
 			"/events/"
 		],
 		"externalLinks": [],
-		"wordCount": 1708,
+		"wordCount": 1721,
 		"readingMinutes": 7,
 		"h1Count": 0
 	},
@@ -4140,7 +4552,7 @@ export default [
 		"description": "Valentine’s Day in Destin for 2027: the SOLARIS dinner cruise, beach picnic rules, spa ideas, February weather and how to book dinner before it fills.",
 		"status": "published",
 		"date": "2026-12-17",
-		"updated": "2026-12-17",
+		"updated": "2026-12-22",
 		"cluster": "date-nights",
 		"cta": "date-nights",
 		"primaryKeyword": "valentines day in destin",
@@ -4206,6 +4618,10 @@ export default [
 				"text": "February weather in Destin"
 			},
 			{
+				"id": "valentine-s-planning-timeline",
+				"text": "Valentine’s planning timeline"
+			},
+			{
 				"id": "a-private-evening-for-two-elevate-date-nights",
 				"text": "A private evening for two: Elevate Date Nights"
 			},
@@ -4237,16 +4653,19 @@ export default [
 			}
 		],
 		"internalLinks": [
+			"/blog/date-night-ideas-destin/",
 			"/blog/romantic-getaway-destin-florida/",
 			"/blog/romantic-restaurants-in-destin/",
 			"/blog/things-to-do-in-destin-for-couples/",
 			"/date-nights/",
+			"/date-nights/book/",
 			"/date-nights/fire-and-ice/",
+			"/date-nights/signature-evening/",
 			"/events/"
 		],
 		"externalLinks": [],
-		"wordCount": 1722,
-		"readingMinutes": 7,
+		"wordCount": 1942,
+		"readingMinutes": 8,
 		"h1Count": 0
 	}
 ]

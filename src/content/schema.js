@@ -170,12 +170,6 @@ function validateDateNights(dn, err, warn) {
 		if (!DN_STATUSES.includes(c.status)) err(`dateNights/campaigns/${c.id}`, 'invalid status')
 		if (c.salesEnabled && dn.settings.bookingMode !== 'live') err(`dateNights/campaigns/${c.id}`, 'paid sales cannot be enabled before launch')
 	}
-	for (const g of dn.guides) {
-		if (g.status !== 'published') continue
-		const entries = g.sections.flatMap((s) => s.entries)
-		if (entries.filter((e) => !e.own).length < 6) err(`guides/${g.slug}`, 'needs at least 6 verified third-party entries to be genuinely useful')
-		for (const e of entries) if (!e.verifiedAt || !e.source) err(`guides/${g.slug}/${e.name}`, 'each entry needs verifiedAt and source')
-	}
 	if (!dn.settings.photographyPartner.url) warn('dateNights', 'Second Skin Boudoir URL is not set; partner links are hidden')
 }
 

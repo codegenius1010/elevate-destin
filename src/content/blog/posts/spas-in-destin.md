@@ -109,7 +109,7 @@ Cancellation rules are strict too. The Henderson Spa, Emerald Grande, Spa Lillia
 
 Most spas on this list offer some form of couples or side-by-side treatment, such as Spa Pearl’s dual room or Emerald Sanctuary’s couples treatments. We cover the options in detail in our [couples massage guide for Destin](/blog/couples-massage-destin/).
 
-If what you want is time together rather than a treatment, that is what we are building with [Elevate Date Nights](/date-nights/): a private spa and romantic retreat for two adults in Destin, booked by the hour. It includes a private hot tub under the open sky, a spa shower, a massage chair, a firepit with s’mores, and plush robes and towels, with no one else around. We do not offer massage or other spa treatments. Date Nights is not booking yet, but you can join the priority list.
+If what you want is time together rather than a treatment, that is what we are building with Elevate Date Nights: [a private, by-the-hour spa experience for couples](/date-nights/) at a private property in Destin. It includes a private hot tub under the open sky, a cold plunge, a spa shower, a massage chair, a firepit with s’mores, and plush robes and towels, with no one else around. We do not offer massage or other spa treatments. Date Nights is not booking yet, but you can join the priority list.
 
 Planning a longer trip? Our [romantic getaway guide](/blog/romantic-getaway-destin-florida/) covers where to stay and how to plan a few days for two. And if you live here, our [upcoming events](/events/) are a good way to meet people around Destin.
 

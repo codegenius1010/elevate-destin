@@ -162,6 +162,35 @@ export function blogPostingLd(site, post, image) {
 	}
 }
 
+/**
+ * Date Nights package: a Service with its per-couple Offer(s). No address or location beyond the city.
+ * `availability` is stated only once the package can actually be booked, so search engines never show
+ * an experience as "in stock" while reservations are closed.
+ */
+export function packageServiceLd(site, pkg, bookable) {
+	const url = `${site.url}/date-nights/${pkg.slug}/`
+	const offer = (extra) => ({
+		'@type': 'Offer', priceCurrency: 'USD', url, eligibleQuantity: { '@type': 'QuantitativeValue', value: 1, unitText: 'couple' },
+		...(bookable ? { availability: 'https://schema.org/InStock' } : {}), ...extra,
+	})
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Service',
+		'@id': `${url}#service`,
+		name: pkg.name,
+		serviceType: 'Private spa and date night experience for couples',
+		description: pkg.summary,
+		url,
+		areaServed: { '@type': 'City', name: 'Destin, FL' },
+		audience: { '@type': 'PeopleAudience', suggestedMinAge: 21 },
+		provider: { '@id': `${site.url}/#organization` },
+		brand: { '@type': 'Brand', name: 'Elevate Date Nights' },
+		offers: pkg.collections
+			? pkg.collections.map((c) => offer({ name: `${pkg.name}: ${c.name}`, price: c.price }))
+			: offer({ name: pkg.name, price: pkg.price }),
+	}
+}
+
 /** FAQPage data. Google shows FAQ rich results only for some sites, but the markup still describes the page. */
 export const faqLd = (faqs) => !faqs?.length ? null : ({
 	'@context': 'https://schema.org',

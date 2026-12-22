@@ -1,6 +1,6 @@
 # Date Nights: Media Guide
 
-The Date Nights pages currently use typography and color instead of photography, because no approved property photos exist yet. This guide covers what to shoot and the rules for publishing it.
+The Date Nights pages currently use typography and color instead of photography, because no approved property photos exist yet. The share image is a branded graphic (`design/date-nights-og/make-og.mjs` → `public/images/date-nights-og.jpg`) until the hot tub photo is processed. This guide covers what to shoot and the rules for publishing it.
 
 ## Hard rules
 
@@ -12,9 +12,26 @@ The Date Nights pages currently use typography and color instead of photography,
 3. **No boudoir imagery on elevatedestin.com.** All boudoir portfolio work stays on Second Skin Boudoir's site and channels. We link to them; we don't host it.
 4. **Guests appear only with written, specific consent** (a model release for marketing). A booking-time photo consent covers delivering photos to the couple, not marketing.
 5. **Strip metadata.** Run every file through `npm run media`, which removes EXIF, GPS, and XMP. Phone photos carry GPS by default. **Never upload originals directly.**
-6. Show amenities only once they are installed and approved. Today that excludes the cold plunge and the LED candle fireplace.
+6. Show amenities only once they are installed and approved (`approved: true` in `src/content/date-nights.js`).
 
-## Shot list (models or staged)
+## Gallery shot list (the /date-nights/ photo slots)
+
+Each slot is already listed in `src/content/media/date-nights.js`. Name the file exactly as below, shoot **horizontal (3:2), at least 2400 × 1600 px**, JPG, and keep the subject centered so a 3:2 card crop and the 1200 × 630 share crop both work. Empty slots never show on the live site; in `npm run dev` they appear as labeled placeholders.
+
+| File | Shot | Notes |
+| --- | --- | --- |
+| `dn-hot-tub.jpg` | Hot tub at dusk, steam, warm low light, tight crop | Also becomes the share image (`role: og`) and can be the landing hero |
+| `dn-firepit.jpg` | Firepit close-up with two glasses and s'mores | Glasses, not bottles with labels |
+| `dn-string-lights.jpg` | String lights over the outdoor lounge at blue hour | No rooflines, neighbors, or skyline |
+| `dn-cold-plunge.jpg` | Cold plunge detail: clear water, a scatter of ice | |
+| `dn-spa-shower.jpg` | Spa shower with folded towels, soft light | No toiletries with brand labels |
+| `dn-massage-chair.jpg` | Massage chair with a robe draped over the arm | |
+| `dn-interior.jpg` | Interior lounge set for the evening, LED candle fireplace glowing | No windows that show the street, no personal items |
+| `dn-charcuterie.jpg` | Charcuterie board and strawberries from above | |
+
+To publish: put the files in one folder, set `approved: true` on each delivered entry, then run `npm run media -- --collection date-nights --src "<folder>"` and `npm run check`.
+
+## Other shots (models or staged)
 
 | Shot | Use |
 | --- | --- |

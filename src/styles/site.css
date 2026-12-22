@@ -500,7 +500,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 /* ═══════════════════ Elevate Date Nights ═══════════════════ */
 .dn { background: var(--char); color: var(--cream); }
 .dn h1, .dn h2, .dn-feature h2 { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; line-height: 1.05; }
-.dn h1 { font-size: clamp(2.8rem, 7vw, 5.8rem); max-width: 14ch; }
+.dn h1 { font-size: clamp(2.8rem, 7vw, 5.8rem); max-width: 16ch; }
 .dn h2 { font-size: clamp(2.2rem, 4.4vw, 3.6rem); }
 .dn h1 em, .dn h2 em, .dn-feature h2 em { font-style: italic; color: var(--champagne-light); }
 .dn h3 { font-family: var(--font-body); font-weight: 700; font-size: 1.125rem; letter-spacing: 0; }
@@ -549,6 +549,10 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .dn-amenity:first-child { background: radial-gradient(ellipse at 80% 20%, rgba(201,171,123,.14), transparent 60%), var(--char); }
 .dn-amenity h3 { font-family: var(--font-serif); font-weight: 500; font-size: 1.6rem; }
 .dn-amenity p { color: var(--cream-muted); font-size: 1rem; }
+/* Fill the last row: a lone final tile spans the empty cell instead of leaving a gap. */
+.dn-amenity:last-child:nth-child(3n+2) { grid-column: span 2; }
+@media (max-width: 900px) { .dn-amenity:last-child:nth-child(3n+2) { grid-column: auto; } .dn-amenity:last-child:nth-child(odd) { grid-column: span 2; } }
+@media (max-width: 520px) { .dn-amenity:last-child { grid-column: auto !important; } }
 @media (max-width: 900px) { .dn-amenities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .dn-amenities { grid-template-columns: 1fr; } }
 
@@ -579,6 +583,37 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .dn-addons li { padding: 22px; border: 1px solid rgba(201,171,123,.2); display: grid; gap: 6px; align-content: start; }
 .dn-addons__price { color: var(--champagne-light); font-weight: 600; }
 .dn-addons p:not(.dn-addons__price):not(.dn-fine) { color: var(--cream-muted); font-size: .9375rem; }
+/* Signature Evening is the recommended package: lift it and lead with it on small screens. */
+.dn-package--featured { box-shadow: 0 0 0 1px var(--champagne), 0 28px 60px -28px rgba(201,171,123,.45); }
+@media (min-width: 1001px) { .dn-packages:not(.dn-packages--two) .dn-package--featured { transform: translateY(-14px); padding-block: 44px; } }
+@media (max-width: 1000px) { .dn-package--featured { order: -1; } }
+.dn-package__why { color: var(--champagne-light); font: italic 500 1.2rem/1.35 var(--font-serif); }
+.dn-cards { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.dn-cards li { padding: 26px 22px; border: 1px solid rgba(201,171,123,.25); display: grid; gap: 10px; align-content: start; }
+.dn-cards h3 { font: italic 500 1.6rem/1.1 var(--font-serif) !important; color: var(--cream); }
+.dn-cards p { color: var(--cream-muted); font-size: 1rem; }
+@media (max-width: 1000px) { .dn-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .dn-cards { grid-template-columns: 1fr; } }
+.dn-steps--flow li { align-items: flex-start; }
+.dn-steps--flow h3 { margin-bottom: 4px; }
+.dn-steps--flow p { color: var(--cream-muted); font-size: 1rem; }
+.dn-list--roomy { gap: 16px; }
+.dn-list--roomy li { font-size: 1.0625rem; }
+.dn-guides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 36px; }
+.dn a.dn-guide-link { display: grid; gap: 10px; padding: 28px; border: 1px solid rgba(201,171,123,.25); color: var(--cream); text-decoration: none; transition: border-color .25s, background .25s; }
+.dn a.dn-guide-link:hover { border-color: var(--champagne); background: rgba(201,171,123,.06); }
+.dn-guide-link h3 { font: 500 1.7rem/1.1 var(--font-serif) !important; }
+.dn-guide-link p { color: var(--cream-muted); }
+.dn-guide-link .dn-link { color: var(--champagne-light); text-decoration: underline; }
+@media (max-width: 760px) { .dn-guides { grid-template-columns: 1fr; } }
+.dn-gallery { list-style: none; padding: 0; margin: 36px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.dn-gallery li { aspect-ratio: 3 / 2; overflow: hidden; background: var(--char-2); }
+.dn-gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.dn-gallery__slot { border: 1px dashed rgba(201,171,123,.5); display: grid; place-items: center; text-align: center; padding: 12px; }
+.dn-gallery__slot p { margin: 6px 0 0; color: var(--cream); }
+.dn-gallery__slot code { font-size: .8125rem; color: var(--champagne-light); }
+@media (max-width: 900px) { .dn-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .dn-gallery { grid-template-columns: 1fr; } }
 .dn-note { margin-top: 40px; padding: 24px 28px; border-left: 2px solid var(--champagne); background: rgba(201,171,123,.06); display: grid; gap: 12px; color: var(--cream-muted); max-width: 80ch; }
 .dn-note strong { color: var(--cream); }
 .dn-faq details { border-color: rgba(201,171,123,.2); }
@@ -586,12 +621,10 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .dn-faq details p { color: var(--cream-muted); }
 .dn .form-aside p, .dn .form-aside li { color: var(--cream-muted); }
 .form-card--dn { background: var(--cream); color: var(--ink); border-color: transparent; border-radius: 4px; }
-.form-card--dn a { color: var(--ink) !important; }
+.form-card--dn a:not(.btn) { color: var(--ink) !important; }
+.form-card--dn a.btn--primary { color: var(--cream) !important; }
 .form-card--dn .btn--primary { background: var(--char); color: var(--cream); border-radius: 2px; letter-spacing: .06em; text-transform: uppercase; font-size: .9375rem; }
 .form-card--dn .btn--primary:hover { background: var(--char-3); }
-.dn-guide section + section { margin-top: 48px; }
-.dn-guide article { padding: 20px 0; border-bottom: 1px solid rgba(201,171,123,.18); }
-.dn-guide__own { border-left: 2px solid var(--champagne); padding-left: 18px !important; }
 
 /* Homepage Date Nights feature */
 .dn-feature { position: relative; overflow: hidden; background: var(--char); color: var(--cream); padding-block: clamp(88px, 12vw, 160px); }

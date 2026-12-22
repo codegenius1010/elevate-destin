@@ -31,13 +31,13 @@ test('every page has a unique title, a description, and a canonical URL', () => 
 test('pages are prerendered with real content (not an empty root)', () => {
 	assert.match(read('index.html'), /Good People\. <em>Better Connections\.<\/em>/)
 	assert.match(read('events/white-social-2026/index.html'), /Breanne Ponack Photography/)
-	assert.match(read('date-nights/index.html'), /An Evening That’s Entirely Yours\./)
+	assert.match(read('date-nights/index.html'), /A Private Destin Date Night, Entirely Yours\./)
 })
 
 test('sitemap lists only published, indexable pages', () => {
 	const sm = read('sitemap.xml')
 	for (const p of ['/', '/events/', '/events/white-social-2026/', '/events/new-years-eve-2026/', '/podcast/', '/date-nights/', '/date-nights/fire-and-ice/']) assert.ok(sm.includes(`elevatedestin.com${p}<`), `missing ${p}`)
-	for (const p of ['/white-social/', '/privacy/', '/date-nights/book/', '/date-nights/valentines/', '/date-nights/gift-cards/', '/guides/', '/local-spotlight/']) assert.ok(!sm.includes(`.com${p}<`), `should not list ${p}`)
+	for (const p of ['/white-social/', '/date-nights/book/', '/date-nights/valentines/', '/date-nights/gift-cards/', '/guides/', '/local-spotlight/']) assert.ok(!sm.includes(`.com${p}<`), `should not list ${p}`)
 	for (const f of html) {
 		const s = readFileSync(f, 'utf8')
 		const canonical = s.match(/rel="canonical" href="([^"]+)"/)[1]
@@ -45,14 +45,14 @@ test('sitemap lists only published, indexable pages', () => {
 	}
 })
 
-test('draft campaigns and the unverified guide are not built', () => {
+test('draft campaigns and the retired guide are not built', () => {
 	for (const p of ['date-nights/valentines/index.html', 'date-nights/gift-cards/index.html', 'guides/date-night-ideas-in-destin/index.html']) assert.ok(!existsSync(join(dist, p)), `${p} should not exist`)
 })
 
 test('the old /white-social/ URL redirects to the recap', () => {
 	const s = read('white-social/index.html')
 	assert.match(s, /http-equiv="refresh" content="0; url=\/events\/white-social-2026\/"/)
-	assert.match(s, /rel="canonical" href="https:\/\/elevatedestin\.com\/events\/white-social-2026\/"/)
+	assert.match(s, /rel="canonical" href="https:\/\/www\.elevatedestin\.com\/events\/white-social-2026\/"/)
 	assert.match(read('_redirects'), /\/white-social\/\s+\/events\/white-social-2026\/\s+301/)
 })
 
@@ -121,4 +121,75 @@ test('blog: article text is prerendered but never shipped in the JavaScript bund
 		const sample = plain.slice(Math.floor(plain.length / 2), Math.floor(plain.length / 2) + 80)
 		if (sample.length > 40) assert.ok(!js.includes(sample), `${slug}: article text found in the JS bundle`)
 	}
+})
+
+// ── Canonical domain, sitemap coverage, and structured data ──
+const SITE = 'https://www.elevatedestin.com'
+const pagePath = (f) => '/' + f.slice(dist.length + 1).replace(/\\/g, '/').replace(/index\.html$/, '')
+const jsonLd = (s) => [...s.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)].map((m) => JSON.parse(m[1]))
+
+test('every absolute URL to our own site uses www (canonicals, og:url, sitemap, robots, JSON-LD)', () => {
+	for (const [f, s] of text) assert.ok(!/https?:\/\/elevatedestin\.com/.test(s), `${f} links to the bare domain`)
+	for (const f of html) {
+		const s = readFileSync(f, 'utf8')
+		assert.match(s, new RegExp(`rel="canonical" href="${SITE}/`), `${f} canonical`)
+		assert.match(s, new RegExp(`property="og:url" content="${SITE}/`), `${f} og:url`)
+	}
+	assert.match(read('robots.txt'), new RegExp(`Sitemap: ${SITE}/sitemap.xml`))
+})
+
+test('every indexable page is in the sitemap and linked from another page', () => {
+	const sm = read('sitemap.xml')
+	const linked = new Set()
+	for (const f of html) for (const [, href] of readFileSync(f, 'utf8').matchAll(/href="(\/[^"#?]*)/g)) if (pagePath(f) !== href) linked.add(href)
+	for (const f of html) {
+		const s = readFileSync(f, 'utf8')
+		if (s.includes('content="noindex') || f.endsWith('404.html')) continue
+		const p = pagePath(f)
+		assert.ok(sm.includes(`<loc>${SITE}${p}</loc>`), `${p} is indexable but missing from the sitemap`)
+		if (p !== '/') assert.ok(linked.has(p), `${p} is not linked from any other page`)
+	}
+})
+
+test('Organization JSON-LD on every page, and breadcrumbs on inner pages', () => {
+	for (const f of html) {
+		if (f.endsWith('404.html') || f.includes('white-social' + (process.platform === 'win32' ? '\\' : '/') + 'index')) continue
+		const types = jsonLd(readFileSync(f, 'utf8')).map((d) => d['@type'])
+		assert.ok(types.includes('Organization'), `${f} has no Organization`)
+		if (pagePath(f) !== '/') assert.ok(types.includes('BreadcrumbList'), `${f} has no BreadcrumbList`)
+	}
+})
+
+test('Date Nights packages describe a Service with offers, never "in stock" while booking is closed, and no reviews', () => {
+	for (const slug of ['fire-and-ice', 'signature-evening', 'boudoir']) {
+		const s = read(`date-nights/${slug}/index.html`)
+		const service = jsonLd(s).find((d) => d['@type'] === 'Service')
+		assert.ok(service, `${slug} has no Service`)
+		const offers = [service.offers].flat()
+		assert.ok(offers.length && offers.every((o) => o.price > 0 && o.priceCurrency === 'USD'), `${slug} offers`)
+		assert.ok(!/InStock|PreOrder/.test(JSON.stringify(service)), `${slug} must not claim availability`)
+		assert.ok(!/streetAddress|"geo"/.test(s), `${slug} must not publish a location`)
+	}
+	for (const [f, s] of text) if (f.endsWith('.html')) assert.ok(!/"(AggregateRating|Review)"/.test(s), `${f} has review or rating markup`)
+	for (const f of html.filter((x) => x.includes(`blog${process.platform === 'win32' ? '\\' : '/'}`) && !x.endsWith(`blog${process.platform === 'win32' ? '\\' : '/'}index.html`))) {
+		assert.ok(jsonLd(readFileSync(f, 'utf8')).some((d) => d['@type'] === 'BlogPosting'), `${f} has no BlogPosting`)
+	}
+})
+
+test('/date-nights/ metadata targets "Destin date night"', () => {
+	const s = read('date-nights/index.html')
+	const title = s.match(/<title>([^<]+)<\/title>/)[1]
+	const description = s.match(/<meta name="description" content="([^"]+)"/)[1]
+	assert.ok(title.length < 60 && /Destin Date Night/.test(title), title)
+	assert.ok(description.length < 155 && /from \$299/i.test(description), description)
+	assert.match(s, /<h1[^>]*>A Private Destin Date Night, Entirely Yours\.<\/h1>/)
+	assert.match(s, /property="og:image" content="https:\/\/www\.elevatedestin\.com\/images\/date-nights-og\.jpg"/)
+	assert.ok(!s.includes('dn-gallery__slot'), 'empty photo slots must not ship')
+	assert.ok(existsSync(join(dist, 'images/date-nights-og.jpg')))
+})
+
+test('vercel.json keeps the bare domain and /white-social/ redirecting permanently', () => {
+	const v = JSON.parse(readFileSync('vercel.json', 'utf8'))
+	assert.ok(v.redirects.some((r) => r.has?.[0]?.value === 'elevatedestin.com' && r.destination.startsWith(SITE) && r.permanent))
+	assert.ok(v.redirects.some((r) => r.source === '/white-social/' && r.destination === '/events/white-social-2026/' && r.permanent))
 })

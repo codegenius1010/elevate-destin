@@ -300,7 +300,7 @@
       "cta": "date-nights",
       "relevance": 2,
       "articleType": "listicle",
-      "angle": "Waterfront and special-occasion restaurants for date night, verified against each restaurant's own site. Feeds the draft /guides/date-night-ideas-in-destin/ guide.",
+      "angle": "Waterfront and special-occasion restaurants for date night, verified against each restaurant's own site. Links to the Destin date-night guide at /blog/date-night-ideas-destin/.",
       "status": "published",
       "slug": "romantic-restaurants-in-destin",
       "publishedAt": "2026-12-17"
@@ -857,6 +857,72 @@
       "status": "published",
       "slug": "how-much-does-seo-cost",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "date-night-ideas-destin",
+      "primaryKeyword": "date night ideas destin",
+      "secondaryKeywords": [
+        "date night destin",
+        "destin date night ideas",
+        "romantic date night destin fl"
+      ],
+      "volume": null,
+      "kd": null,
+      "cpc": null,
+      "intent": "commercial",
+      "peakMonth": 2,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 3,
+      "articleType": "ideas guide",
+      "angle": "Destin date night ideas grouped by mood (sunset, dinner, active, rainy night, low budget, private and special occasion), a quick-pick table and two sample evenings. The site's Destin date-night guide; /date-nights/ links to it. Volume not yet measured: Google groups 'destin date night' variants (see notes).",
+      "status": "published",
+      "slug": "date-night-ideas-destin",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "date-night-pensacola",
+      "primaryKeyword": "date night pensacola",
+      "secondaryKeywords": [
+        "date night ideas pensacola",
+        "romantic things to do in pensacola",
+        "pensacola date ideas"
+      ],
+      "volume": null,
+      "kd": null,
+      "cpc": null,
+      "intent": "commercial",
+      "peakMonth": 2,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "ideas guide",
+      "angle": "Real Pensacola date ideas first (Pensacola Beach, Palafox, Gallery Night, the Saenger, glow kayaks); Destin only as an optional trip. Volume not yet measured.",
+      "status": "published",
+      "slug": "date-night-pensacola",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "date-night-panama-city-beach",
+      "primaryKeyword": "date night panama city beach",
+      "secondaryKeywords": [
+        "date night ideas panama city beach",
+        "romantic things to do in panama city beach",
+        "pcb date night"
+      ],
+      "volume": null,
+      "kd": null,
+      "cpc": null,
+      "intent": "commercial",
+      "peakMonth": 3,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "ideas guide",
+      "angle": "Real Panama City Beach date ideas first (piers, Schooners, Grand Lagoon dinners, Pier Park, St. Andrews), beach rules; Destin only as an optional trip. Volume not yet measured.",
+      "status": "published",
+      "slug": "date-night-panama-city-beach",
+      "publishedAt": "2026-12-22"
     }
   ],
   "landingPages": [

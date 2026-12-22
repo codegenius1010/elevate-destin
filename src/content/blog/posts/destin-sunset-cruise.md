@@ -128,7 +128,7 @@ If you get motion sickness, the CDC’s guidance for travelers on boats is pract
 
 For couples, the sunset is the start of the night. For a romantic sunset cruise in Destin, we like spring and fall, when evenings on the water are mild. Pick the dinner cruise if you want the whole evening on the water, or a short dolphin cruise if you want to be back on land for a late dinner. HarborWalk is an easy place to walk afterward; our [guide to HarborWalk Village](/blog/harborwalk-village-destin/) covers parking and restaurants. For more ideas, see our list of [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/) and our plan for a [romantic getaway to Destin, Florida](/blog/romantic-getaway-destin-florida/). Planning a cruise for February 14? Our [Valentine’s Day in Destin](/blog/valentines-day-in-destin/) guide has the rest of the night.
 
-Elevate Destin does not run boats. We built [Elevate Date Nights](/date-nights/) for the part of the evening after the sun goes down: a private spa and retreat for two adults at a private residence in Destin, booked by the hour. The [Fire & Ice Ritual](/date-nights/fire-and-ice/) is 90 minutes of hot tub, cold plunge and firepit, from $299 per couple. It is not booking yet, but you can join the priority list to hear first.
+Elevate Destin does not run boats. We built [Elevate Date Nights](/date-nights/) for the part of the evening after the sun goes down: a private spa and retreat for two adults at a private property in Destin, booked by the hour. The [Fire & Ice Ritual](/date-nights/fire-and-ice/) is 90 minutes of hot tub, cold plunge and firepit, from $299 per couple. It is not booking yet, but you can join the priority list to hear first.
 
 ## Frequently asked questions
 
