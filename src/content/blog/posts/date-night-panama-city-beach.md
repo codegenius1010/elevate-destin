@@ -1,15 +1,17 @@
 ---
-title: "Date Night in Panama City Beach: Where to Go and What to Do"
-seoTitle: "Date Night in Panama City Beach: Where to Go"
-description: "Date night in Panama City Beach: sunset on the piers, Schooners' sunset cannon, dinner on the Grand Lagoon, Pier Park, St. Andrews and rainy-night plans."
+title: "Things to Do in Panama City Beach for Couples: Date Night Guide"
+seoTitle: "Things to Do in Panama City Beach for Couples + Date Nights"
+description: "Things to do in Panama City Beach for couples: pier sunsets, Schooners' sunset cannon, romantic restaurants on the Grand Lagoon, Pier Park and rainy nights."
 image: bs-pcb-pier-sunset
 date: 2026-12-22
 updated: 2026-12-22
 status: published
 cluster: date-nights
 cta: date-nights
-primaryKeyword: date night panama city beach
+primaryKeyword: things to do in panama city beach for couples
 secondaryKeywords:
+  - date night panama city beach
+  - romantic restaurants panama city beach
   - date night ideas panama city beach
   - romantic things to do in panama city beach
   - pcb date night
@@ -46,11 +48,11 @@ related:
   - unique-date-night-ideas
 ---
 
-The best date night in Panama City Beach starts at sunset. Walk out on the Russell-Fields City Pier, or grab a table at [Schooners](https://schooners.com), which fires a cannon every night when the sun goes down. Then have dinner on the Grand Lagoon or in [Historic St. Andrews](https://historicstandrews.com/). After that, the PCB Wheel at Pier Park, a sunset sail or a glow-in-the-dark ropes course fill out the night. Below are our picks by mood, with the beach rules and practical details that save an evening.
+The best things to do in Panama City Beach for couples start at sunset, and so does the best date night. Walk out on the Russell-Fields City Pier, or grab a table at [Schooners](https://schooners.com), which fires a cannon every night when the sun goes down. Then have dinner on the Grand Lagoon or in [Historic St. Andrews](https://historicstandrews.com/). After that, the PCB Wheel at Pier Park, a sunset sail or a glow-in-the-dark ropes course fill out the night. Below are our picks by mood, with the beach rules and practical details that save an evening.
 
 Each place here was checked against its own website or an official tourism or county page in December 2026. Many PCB businesses are seasonal, so confirm hours before you go.
 
-## Panama City Beach date night ideas at a glance
+## Things to do in Panama City Beach for couples at a glance
 
 | Mood | Try | Where |
 | --- | --- | --- |
@@ -73,13 +75,15 @@ Each place here was checked against its own website or an official tourism or co
 
 **Oaks by the Bay Park.** For a quieter sunset, [Destination Panama City](https://destinationpanamacity.com/neighborhoods/st-andrews-panama-city/) points to Buena Vista Point at Oaks by the Bay Park in Historic St. Andrews. There, a waterfront boardwalk looks across St. Andrews Bay, near the Old Sentry, a live oak estimated at more than 250 years old.
 
-## Dinner dates
+## Romantic restaurants in Panama City Beach
 
 - **Firefly.** Visit Panama City Beach calls Firefly "the definition of romantic," with dim lighting and an indoor courtyard built around a tree full of twinkling lights. Call ahead about reservations.
 - **[The Grand Marlin](https://pcb.thegrandmarlin.com/)** overlooks the Grand Lagoon and prints its menu daily around the local catch. Book on OpenTable.
 - **[Capt. Anderson's](https://www.captanderson.com/)** is a waterfront landmark on the Grand Lagoon, serving local seafood and steaks. It closes for the winter, and its site says it reopens February 9, 2027.
 - **[Saltwater Grill](https://saltwater-grill-pcb.squarespace.com)** greets you with a 25,000-gallon saltwater aquarium and serves steaks and Gulf seafood. Book on OpenTable.
 - **[Uncle Ernie's Bayfront Grill](https://www.uncleerniesbayfrontgrill.com/)** in Historic St. Andrews sits on the water and promotes its sunsets, with live music on many nights. Call to reserve.
+
+![A waterfront dinner table set with candle lanterns and wine glasses at sunset](media:bs-waterfront-dinner-table-sunset-r3)
 
 ## Active and on-the-water dates
 

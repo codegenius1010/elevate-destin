@@ -139,7 +139,7 @@ Summer storms usually pass within the hour, but a full rainy evening needs a pla
 
 **Saturday.** Crab Island or a paddle in the morning, a long lunch, and a nap. In the evening, take a sunset dolphin cruise from Baytowne Marina, then dinner and a stroll in the village.
 
-**Sunday.** Drive east to Topsail Hill Preserve for the dune-lake trail, stop for brunch on 30A on the way back, and finish with one last swim before you leave. For more ideas, see our [Destin date night guide](/blog/date-night-ideas-destin/) and our [romantic getaway trip planner](/blog/romantic-getaway-destin-florida/).
+**Sunday.** Drive east to Topsail Hill Preserve for the dune-lake trail, stop for brunch on 30A on the way back, and finish with one last swim before you leave. For more ideas, see our [Destin date night guide](/blog/date-night-ideas-destin/) and our [romantic getaway trip planner](/blog/romantic-getaway-destin-florida/). Making a longer trip of it? Our [Pensacola date night guide](/blog/date-night-pensacola/) covers the coast to the west, and our list of [things to do in Panama City Beach for couples](/blog/date-night-panama-city-beach/) covers the coast to the east.
 
 ## A private spa evening for two
 

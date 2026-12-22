@@ -97,7 +97,7 @@ A spa afternoon pairs well with a dinner reservation, and Valentine’s weekend 
 - **[Spa Lilliana](https://www.marriott.com/en-us/hotels/vpsak-hotel-effie-sandestin-autograph-collection/spa)** at Hotel Effie Sandestin lists couples massages among its services. Appointments are required and can be made online.
 - **[The Spa at Emerald Grande](https://www.emeraldgrande.com/emerald-grande/spa)** is the full-service spa at Emerald Grande on the Destin Harbor. Call to ask what couples options it offers for Valentine’s weekend.
 
-Ask each spa about Valentine’s specials and whether you can book a side-by-side room, then book as early as you can.
+Ask each spa about Valentine’s specials and whether you can book a side-by-side room, then book as early as you can. Our [couples massage guide for Destin](/blog/couples-massage-destin/) has more spas and the questions to ask.
 
 ## Galentine’s Day in Destin
 
@@ -144,7 +144,7 @@ Valentine’s weekend is one of the busiest of the quiet season, and the best ta
 | The week of | Check the forecast and pick your rain plan. Pack a jacket for the sunset. If you are doing a beach picnic, remember: no glass on Destin beaches. |
 | The day | Be on the sand or the boat by about 5:15 PM for the 5:33 PM sunset, with dinner booked for after. |
 
-For more ideas to fill the weekend, see our [Destin date night guide](/blog/date-night-ideas-destin/).
+For more ideas to fill the weekend, see our [Destin date night guide](/blog/date-night-ideas-destin/) and our list of [unique date night ideas](/blog/unique-date-night-ideas/).
 
 ## A private evening for two: Elevate Date Nights
 

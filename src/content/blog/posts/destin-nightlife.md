@@ -133,7 +133,7 @@ Not every night out needs a bar. If you want to stay up late without a drink in 
 - **Sip and shop.** From January to April 2027, Sandestin lists Bubbly Baytowne on selected Thursdays: a free sip-and-shop evening at Baytowne Wharf for guests 21 and over.
 - **Stay in, on purpose.** Couples who want a private evening rather than a crowd can look at [Elevate Date Nights](/date-nights/), our private hot tub, cold plunge and firepit evening for two in Destin. It is not booking yet, but you can join the priority list.
 
-For an evening planned around two people rather than a group, our [Destin date night guide](/blog/date-night-ideas-destin/) sorts ideas by mood.
+For an evening planned around two people rather than a group, our [Destin date night guide](/blog/date-night-ideas-destin/) sorts ideas by mood, and our [unique date night ideas](/blog/unique-date-night-ideas/) go beyond dinner and drinks.
 
 ## How to plan a night out in Destin
 

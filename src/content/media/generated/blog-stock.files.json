@@ -382,5 +382,47 @@
 		"public/media/blog/photos/bs-pasta-making-couple-kitchen-960.webp",
 		"public/media/blog/photos/bs-pasta-making-couple-kitchen-1440.webp",
 		"public/media/blog/bs-pasta-making-couple-kitchen-og.jpg"
+	],
+	"bs-cruise-deck-tables-sunset-r3": [
+		"public/media/blog/photos/bs-cruise-deck-tables-sunset-r3-480.webp",
+		"public/media/blog/photos/bs-cruise-deck-tables-sunset-r3-960.webp",
+		"public/media/blog/photos/bs-cruise-deck-tables-sunset-r3-1440.webp",
+		"public/media/blog/bs-cruise-deck-tables-sunset-r3-og.jpg"
+	],
+	"bs-waterfront-dinner-table-sunset-r3": [
+		"public/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-480.webp",
+		"public/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-960.webp",
+		"public/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-1440.webp",
+		"public/media/blog/bs-waterfront-dinner-table-sunset-r3-og.jpg"
+	],
+	"bs-pensacola-downtown-aerial-r3": [
+		"public/media/blog/photos/bs-pensacola-downtown-aerial-r3-480.webp",
+		"public/media/blog/photos/bs-pensacola-downtown-aerial-r3-960.webp",
+		"public/media/blog/photos/bs-pensacola-downtown-aerial-r3-1440.webp",
+		"public/media/blog/bs-pensacola-downtown-aerial-r3-og.jpg"
+	],
+	"bs-emerald-coast-sunset-beach-walk-r3": [
+		"public/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-480.webp",
+		"public/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-960.webp",
+		"public/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-1440.webp",
+		"public/media/blog/bs-emerald-coast-sunset-beach-walk-r3-og.jpg"
+	],
+	"bs-destin-harbor-pink-sunset-boats-r3": [
+		"public/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-480.webp",
+		"public/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-960.webp",
+		"public/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-1440.webp",
+		"public/media/blog/bs-destin-harbor-pink-sunset-boats-r3-og.jpg"
+	],
+	"bs-okaloosa-island-pier-aerial-r3": [
+		"public/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-480.webp",
+		"public/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-960.webp",
+		"public/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-1440.webp",
+		"public/media/blog/bs-okaloosa-island-pier-aerial-r3-og.jpg"
+	],
+	"bs-couple-toast-sunset-table-r3": [
+		"public/media/blog/photos/bs-couple-toast-sunset-table-r3-480.webp",
+		"public/media/blog/photos/bs-couple-toast-sunset-table-r3-960.webp",
+		"public/media/blog/photos/bs-couple-toast-sunset-table-r3-1440.webp",
+		"public/media/blog/bs-couple-toast-sunset-table-r3-og.jpg"
 	]
 }

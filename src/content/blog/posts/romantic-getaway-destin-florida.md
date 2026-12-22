@@ -4,7 +4,7 @@ seoTitle: "Romantic Getaway Destin Florida: Where to Stay + Plan"
 description: "Plan a romantic getaway to Destin, Florida: the best months by NOAA weather, where to stay by area, a 3-night itinerary for two, and beach safety tips."
 image: bs-couple-silhouette
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 status: published
 cluster: date-nights
 cta: date-nights
@@ -166,7 +166,7 @@ Most romantic getaways share one gap: real privacy. Hotel pools are busy, and ev
 
 The first experience, the [Fire & Ice Ritual](/date-nights/fire-and-ice/), is a 90-minute evening with a private hot tub, a cold plunge, a firepit with s'mores, a spa shower, robes and towels, and your own music. It fits naturally into a getaway itinerary as the last stop on your big night out.
 
-Date Nights is coming soon and is not booking yet. If you want first word when dates open, [add your names to the priority list](/date-nights/book/). For more evening plans, see our [Destin date night ideas by mood](/blog/date-night-ideas-destin/). And if you are local, our [upcoming events](/events/) are another easy way to get out together.
+Date Nights is coming soon and is not booking yet. If you want first word when dates open, [add your names to the priority list](/date-nights/book/). For more evening plans, see our [Destin date night ideas by mood](/blog/date-night-ideas-destin/). If you want a day out along the coast, our [Pensacola date night guide](/blog/date-night-pensacola/) and our [Panama City Beach couples guide](/blog/date-night-panama-city-beach/) each make an easy side trip. And if you are local, our [upcoming events](/events/) are another easy way to get out together.
 
 ## Frequently asked questions
 

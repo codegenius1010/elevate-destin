@@ -3,7 +3,7 @@ title: "Things to Do in Destin for Adults: A Grown-Up Guide"
 description: "Things to do in Destin for adults: sailing and sunset cruises, fishing charters, Crab Island rules, golf, spas, breweries, live music and the arts."
 image: bs-destin-inlet
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 status: published
 cluster: social
 cta: social
@@ -109,7 +109,7 @@ For the backstory, the [Destin History and Fishing Museum](https://www.destinhis
 
 **Golf.** [Sandestin Golf and Beach Resort](https://www.sandestin.com/golf) in Miramar Beach has four championship courses: Raven, Baytowne, The Links, and Burnt Pine, which is a private, members-only club. The other three offer online tee times. In Destin itself, [Kelly Plantation Golf Club](https://www.kellyplantationgolf.com/) is open to the public. Its course was designed by Fred Couples and Gene Bates and plays over 7,000 yards, and the clubhouse restaurant hosts a Friday Pub Night.
 
-**Spas.** [Serenity by the Sea](https://www.hiltonsandestinbeach.com/spa-fitness/serenity-by-the-sea) at Hilton Sandestin Beach is a 14,500-square-foot spa with 16 treatment rooms, offering massages, facials, body treatments, a salon, and whirlpools, saunas and steam rooms, plus couples' massages. Ask whether it books guests who are not staying at the hotel before you plan around it.
+**Spas.** [Serenity by the Sea](https://www.hiltonsandestinbeach.com/spa-fitness/serenity-by-the-sea) at Hilton Sandestin Beach is a 14,500-square-foot spa with 16 treatment rooms, offering massages, facials, body treatments, a salon, and whirlpools, saunas and steam rooms, plus couples' massages. Ask whether it books guests who are not staying at the hotel before you plan around it. Planning a spa day for two? Our [couples massage guide](/blog/couples-massage-destin/) compares the options.
 
 ## Breweries, live music and the bar scene
 
