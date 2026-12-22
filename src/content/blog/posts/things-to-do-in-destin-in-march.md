@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin in March (2027 Guide)"
 description: "Things to do in Destin in March 2027: St. Patrick's Day at Baytowne, free Wednesday concerts, NOAA weather, spring break beach rules and March fishing."
+image: bs-destin-umbrellas
 date: 2026-12-17
 updated: 2026-12-17
 status: published

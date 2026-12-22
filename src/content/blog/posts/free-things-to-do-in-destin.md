@@ -1,6 +1,7 @@
 ---
 title: "Free Things to Do in Destin: A Local's Honest List"
 description: "Free things to do in Destin, checked against official sources: free-parking beaches, the harbor, Gator Beach, kids' classes, a free museum, and what costs money."
+image: bs-destin-umbrellas-aerial
 date: 2026-12-17
 updated: 2026-12-17
 status: published

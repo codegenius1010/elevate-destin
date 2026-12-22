@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin in October: A Local's Guide"
 description: "Things to do in Destin in October: the month-long Fishing Rodeo, fall festivals, Halloween, NOAA weather and water temps, and how to plan a shoulder-season trip."
+image: bs-fishing-charter
 date: 2026-12-17
 updated: 2026-12-17
 status: published

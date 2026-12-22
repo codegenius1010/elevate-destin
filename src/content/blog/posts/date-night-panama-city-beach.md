@@ -2,6 +2,7 @@
 title: "Date Night in Panama City Beach: Where to Go and What to Do"
 seoTitle: "Date Night in Panama City Beach: Where to Go"
 description: "Date night in Panama City Beach: sunset on the piers, Schooners' sunset cannon, dinner on the Grand Lagoon, Pier Park, St. Andrews and rainy-night plans."
+image: bs-pcb-pier-sunset
 date: 2026-12-22
 updated: 2026-12-22
 status: published

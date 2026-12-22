@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin When It Rains: A Local Plan"
 description: "Things to do in Destin when it rains: aquariums, museums, bowling, escape rooms, breweries and shows, plus lightning safety and beach flags after a storm."
+image: bs-rain-window
 date: 2026-12-17
 updated: 2026-12-17
 status: published

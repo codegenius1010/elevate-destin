@@ -2,6 +2,7 @@
 title: "Date Night in Pensacola: Ideas for Every Kind of Couple"
 seoTitle: "Date Night in Pensacola: Ideas for Every Couple"
 description: "Date night in Pensacola, from sunset on Pensacola Beach to dinner on Palafox, Gallery Night, the Saenger Theatre, glow kayaks and rainy-night plans."
+image: bs-pensacola-downtown
 date: 2026-12-22
 updated: 2026-12-22
 status: published

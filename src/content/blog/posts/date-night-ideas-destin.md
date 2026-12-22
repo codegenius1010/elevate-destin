@@ -1,6 +1,7 @@
 ---
 title: "Best Date Night Ideas in Destin (2027 Local Guide)"
 description: "Date night ideas in Destin, sorted by mood: sunset spots, dinner with a view, active nights, rainy-night plans, low-budget dates and special occasions."
+image: bs-beach-picnic
 date: 2026-12-22
 updated: 2026-12-22
 status: published

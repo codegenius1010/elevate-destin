@@ -1,0 +1,254 @@
+{
+	"bs-crab-island": [
+		"public/media/blog/photos/bs-crab-island-480.webp",
+		"public/media/blog/photos/bs-crab-island-960.webp",
+		"public/media/blog/photos/bs-crab-island-1440.webp",
+		"public/media/blog/bs-crab-island-og.jpg"
+	],
+	"bs-harborwalk": [
+		"public/media/blog/photos/bs-harborwalk-480.webp",
+		"public/media/blog/photos/bs-harborwalk-960.webp",
+		"public/media/blog/photos/bs-harborwalk-1440.webp",
+		"public/media/blog/bs-harborwalk-og.jpg"
+	],
+	"bs-destin-harbor-pass": [
+		"public/media/blog/photos/bs-destin-harbor-pass-480.webp",
+		"public/media/blog/photos/bs-destin-harbor-pass-960.webp",
+		"public/media/blog/photos/bs-destin-harbor-pass-1440.webp",
+		"public/media/blog/bs-destin-harbor-pass-og.jpg"
+	],
+	"bs-destin-inlet": [
+		"public/media/blog/photos/bs-destin-inlet-480.webp",
+		"public/media/blog/photos/bs-destin-inlet-960.webp",
+		"public/media/blog/photos/bs-destin-inlet-1440.webp",
+		"public/media/blog/bs-destin-inlet-og.jpg"
+	],
+	"bs-pcb-pier-sunset": [
+		"public/media/blog/photos/bs-pcb-pier-sunset-480.webp",
+		"public/media/blog/photos/bs-pcb-pier-sunset-960.webp",
+		"public/media/blog/photos/bs-pcb-pier-sunset-1440.webp",
+		"public/media/blog/bs-pcb-pier-sunset-og.jpg"
+	],
+	"bs-seaside-30a": [
+		"public/media/blog/photos/bs-seaside-30a-480.webp",
+		"public/media/blog/photos/bs-seaside-30a-960.webp",
+		"public/media/blog/photos/bs-seaside-30a-1440.webp",
+		"public/media/blog/bs-seaside-30a-og.jpg"
+	],
+	"bs-pensacola-pier": [
+		"public/media/blog/photos/bs-pensacola-pier-480.webp",
+		"public/media/blog/photos/bs-pensacola-pier-960.webp",
+		"public/media/blog/photos/bs-pensacola-pier-1440.webp",
+		"public/media/blog/bs-pensacola-pier-og.jpg"
+	],
+	"bs-pensacola-downtown": [
+		"public/media/blog/photos/bs-pensacola-downtown-480.webp",
+		"public/media/blog/photos/bs-pensacola-downtown-960.webp",
+		"public/media/blog/photos/bs-pensacola-downtown-1440.webp",
+		"public/media/blog/bs-pensacola-downtown-og.jpg"
+	],
+	"bs-pensacola-beach": [
+		"public/media/blog/photos/bs-pensacola-beach-480.webp",
+		"public/media/blog/photos/bs-pensacola-beach-960.webp",
+		"public/media/blog/photos/bs-pensacola-beach-1440.webp",
+		"public/media/blog/bs-pensacola-beach-og.jpg"
+	],
+	"bs-destin-umbrellas-aerial": [
+		"public/media/blog/photos/bs-destin-umbrellas-aerial-480.webp",
+		"public/media/blog/photos/bs-destin-umbrellas-aerial-960.webp",
+		"public/media/blog/photos/bs-destin-umbrellas-aerial-1440.webp",
+		"public/media/blog/bs-destin-umbrellas-aerial-og.jpg"
+	],
+	"bs-destin-umbrellas": [
+		"public/media/blog/photos/bs-destin-umbrellas-480.webp",
+		"public/media/blog/photos/bs-destin-umbrellas-960.webp",
+		"public/media/blog/photos/bs-destin-umbrellas-1440.webp",
+		"public/media/blog/bs-destin-umbrellas-og.jpg"
+	],
+	"bs-bridge-sunset": [
+		"public/media/blog/photos/bs-bridge-sunset-480.webp",
+		"public/media/blog/photos/bs-bridge-sunset-960.webp",
+		"public/media/blog/photos/bs-bridge-sunset-1440.webp",
+		"public/media/blog/bs-bridge-sunset-og.jpg"
+	],
+	"bs-couple-hands-sunset": [
+		"public/media/blog/photos/bs-couple-hands-sunset-480.webp",
+		"public/media/blog/photos/bs-couple-hands-sunset-960.webp",
+		"public/media/blog/photos/bs-couple-hands-sunset-1440.webp",
+		"public/media/blog/bs-couple-hands-sunset-og.jpg"
+	],
+	"bs-couple-silhouette": [
+		"public/media/blog/photos/bs-couple-silhouette-480.webp",
+		"public/media/blog/photos/bs-couple-silhouette-960.webp",
+		"public/media/blog/photos/bs-couple-silhouette-1440.webp",
+		"public/media/blog/bs-couple-silhouette-og.jpg"
+	],
+	"bs-beach-picnic": [
+		"public/media/blog/photos/bs-beach-picnic-480.webp",
+		"public/media/blog/photos/bs-beach-picnic-960.webp",
+		"public/media/blog/photos/bs-beach-picnic-1440.webp",
+		"public/media/blog/bs-beach-picnic-og.jpg"
+	],
+	"bs-candlelit-dinner": [
+		"public/media/blog/photos/bs-candlelit-dinner-480.webp",
+		"public/media/blog/photos/bs-candlelit-dinner-960.webp",
+		"public/media/blog/photos/bs-candlelit-dinner-1440.webp",
+		"public/media/blog/bs-candlelit-dinner-og.jpg"
+	],
+	"bs-dinner-night": [
+		"public/media/blog/photos/bs-dinner-night-480.webp",
+		"public/media/blog/photos/bs-dinner-night-960.webp",
+		"public/media/blog/photos/bs-dinner-night-1440.webp",
+		"public/media/blog/bs-dinner-night-og.jpg"
+	],
+	"bs-couple-boat-sunset": [
+		"public/media/blog/photos/bs-couple-boat-sunset-480.webp",
+		"public/media/blog/photos/bs-couple-boat-sunset-960.webp",
+		"public/media/blog/photos/bs-couple-boat-sunset-1440.webp",
+		"public/media/blog/bs-couple-boat-sunset-og.jpg"
+	],
+	"bs-couples-massage": [
+		"public/media/blog/photos/bs-couples-massage-480.webp",
+		"public/media/blog/photos/bs-couples-massage-960.webp",
+		"public/media/blog/photos/bs-couples-massage-1440.webp",
+		"public/media/blog/bs-couples-massage-og.jpg"
+	],
+	"bs-couples-spa": [
+		"public/media/blog/photos/bs-couples-spa-480.webp",
+		"public/media/blog/photos/bs-couples-spa-960.webp",
+		"public/media/blog/photos/bs-couples-spa-1440.webp",
+		"public/media/blog/bs-couples-spa-og.jpg"
+	],
+	"bs-palm-lights": [
+		"public/media/blog/photos/bs-palm-lights-480.webp",
+		"public/media/blog/photos/bs-palm-lights-960.webp",
+		"public/media/blog/photos/bs-palm-lights-1440.webp",
+		"public/media/blog/bs-palm-lights-og.jpg"
+	],
+	"bs-fireworks": [
+		"public/media/blog/photos/bs-fireworks-480.webp",
+		"public/media/blog/photos/bs-fireworks-960.webp",
+		"public/media/blog/photos/bs-fireworks-1440.webp",
+		"public/media/blog/bs-fireworks-og.jpg"
+	],
+	"bs-receptionist": [
+		"public/media/blog/photos/bs-receptionist-480.webp",
+		"public/media/blog/photos/bs-receptionist-960.webp",
+		"public/media/blog/photos/bs-receptionist-1440.webp",
+		"public/media/blog/bs-receptionist-og.jpg"
+	],
+	"bs-cafe-owner": [
+		"public/media/blog/photos/bs-cafe-owner-480.webp",
+		"public/media/blog/photos/bs-cafe-owner-960.webp",
+		"public/media/blog/photos/bs-cafe-owner-1440.webp",
+		"public/media/blog/bs-cafe-owner-og.jpg"
+	],
+	"bs-rosemary-beach": [
+		"public/media/blog/photos/bs-rosemary-beach-480.webp",
+		"public/media/blog/photos/bs-rosemary-beach-960.webp",
+		"public/media/blog/photos/bs-rosemary-beach-1440.webp",
+		"public/media/blog/bs-rosemary-beach-og.jpg"
+	],
+	"bs-friends-sparklers": [
+		"public/media/blog/photos/bs-friends-sparklers-480.webp",
+		"public/media/blog/photos/bs-friends-sparklers-960.webp",
+		"public/media/blog/photos/bs-friends-sparklers-1440.webp",
+		"public/media/blog/bs-friends-sparklers-og.jpg"
+	],
+	"bs-outdoor-concert": [
+		"public/media/blog/photos/bs-outdoor-concert-480.webp",
+		"public/media/blog/photos/bs-outdoor-concert-960.webp",
+		"public/media/blog/photos/bs-outdoor-concert-1440.webp",
+		"public/media/blog/bs-outdoor-concert-og.jpg"
+	],
+	"bs-mardi-gras": [
+		"public/media/blog/photos/bs-mardi-gras-480.webp",
+		"public/media/blog/photos/bs-mardi-gras-960.webp",
+		"public/media/blog/photos/bs-mardi-gras-1440.webp",
+		"public/media/blog/bs-mardi-gras-og.jpg"
+	],
+	"bs-winter-beach-walk": [
+		"public/media/blog/photos/bs-winter-beach-walk-480.webp",
+		"public/media/blog/photos/bs-winter-beach-walk-960.webp",
+		"public/media/blog/photos/bs-winter-beach-walk-1440.webp",
+		"public/media/blog/bs-winter-beach-walk-og.jpg"
+	],
+	"bs-fishing-charter": [
+		"public/media/blog/photos/bs-fishing-charter-480.webp",
+		"public/media/blog/photos/bs-fishing-charter-960.webp",
+		"public/media/blog/photos/bs-fishing-charter-1440.webp",
+		"public/media/blog/bs-fishing-charter-og.jpg"
+	],
+	"bs-rain-window": [
+		"public/media/blog/photos/bs-rain-window-480.webp",
+		"public/media/blog/photos/bs-rain-window-960.webp",
+		"public/media/blog/photos/bs-rain-window-1440.webp",
+		"public/media/blog/bs-rain-window-og.jpg"
+	],
+	"bs-pottery-date": [
+		"public/media/blog/photos/bs-pottery-date-480.webp",
+		"public/media/blog/photos/bs-pottery-date-960.webp",
+		"public/media/blog/photos/bs-pottery-date-1440.webp",
+		"public/media/blog/bs-pottery-date-og.jpg"
+	],
+	"bs-owner-paperwork": [
+		"public/media/blog/photos/bs-owner-paperwork-480.webp",
+		"public/media/blog/photos/bs-owner-paperwork-960.webp",
+		"public/media/blog/photos/bs-owner-paperwork-1440.webp",
+		"public/media/blog/bs-owner-paperwork-og.jpg"
+	],
+	"bs-contactless-payment": [
+		"public/media/blog/photos/bs-contactless-payment-480.webp",
+		"public/media/blog/photos/bs-contactless-payment-960.webp",
+		"public/media/blog/photos/bs-contactless-payment-1440.webp",
+		"public/media/blog/bs-contactless-payment-og.jpg"
+	],
+	"bs-stressed-owner": [
+		"public/media/blog/photos/bs-stressed-owner-480.webp",
+		"public/media/blog/photos/bs-stressed-owner-960.webp",
+		"public/media/blog/photos/bs-stressed-owner-1440.webp",
+		"public/media/blog/bs-stressed-owner-og.jpg"
+	],
+	"bs-web-design": [
+		"public/media/blog/photos/bs-web-design-480.webp",
+		"public/media/blog/photos/bs-web-design-960.webp",
+		"public/media/blog/photos/bs-web-design-1440.webp",
+		"public/media/blog/bs-web-design-og.jpg"
+	],
+	"bs-growth-chart": [
+		"public/media/blog/photos/bs-growth-chart-480.webp",
+		"public/media/blog/photos/bs-growth-chart-960.webp",
+		"public/media/blog/photos/bs-growth-chart-1440.webp",
+		"public/media/blog/bs-growth-chart-og.jpg"
+	],
+	"bs-five-stars": [
+		"public/media/blog/photos/bs-five-stars-480.webp",
+		"public/media/blog/photos/bs-five-stars-960.webp",
+		"public/media/blog/photos/bs-five-stars-1440.webp",
+		"public/media/blog/bs-five-stars-og.jpg"
+	],
+	"bs-map-search": [
+		"public/media/blog/photos/bs-map-search-480.webp",
+		"public/media/blog/photos/bs-map-search-960.webp",
+		"public/media/blog/photos/bs-map-search-1440.webp",
+		"public/media/blog/bs-map-search-og.jpg"
+	],
+	"bs-thumbs-down": [
+		"public/media/blog/photos/bs-thumbs-down-480.webp",
+		"public/media/blog/photos/bs-thumbs-down-960.webp",
+		"public/media/blog/photos/bs-thumbs-down-1440.webp",
+		"public/media/blog/bs-thumbs-down-og.jpg"
+	],
+	"bs-phone-map": [
+		"public/media/blog/photos/bs-phone-map-480.webp",
+		"public/media/blog/photos/bs-phone-map-960.webp",
+		"public/media/blog/photos/bs-phone-map-1440.webp",
+		"public/media/blog/bs-phone-map-og.jpg"
+	],
+	"bs-open-sign": [
+		"public/media/blog/photos/bs-open-sign-480.webp",
+		"public/media/blog/photos/bs-open-sign-960.webp",
+		"public/media/blog/photos/bs-open-sign-1440.webp",
+		"public/media/blog/bs-open-sign-og.jpg"
+	]
+}

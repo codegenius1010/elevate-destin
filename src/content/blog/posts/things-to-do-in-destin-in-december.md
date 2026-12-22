@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin in December: A Local Holiday Guide"
 description: "Things to do in Destin in December: the lighted boat parade, tree lightings, holiday lights, markets, NOAA weather, winter fishing rules and dining tips."
+image: bs-palm-lights
 date: 2026-12-17
 updated: 2026-12-17
 status: published

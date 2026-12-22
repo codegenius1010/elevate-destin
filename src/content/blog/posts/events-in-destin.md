@@ -1,6 +1,7 @@
 ---
 title: "Events in Destin: A Month-by-Month Guide to the Year"
 description: "Events in Destin, month by month: the Fishing Rodeo, Seafood Festival, Gumbo Festival, Blue Marlin Classic, holiday parades and how to plan around them."
+image: bs-outdoor-concert
 date: 2026-12-17
 updated: 2026-12-17
 status: published

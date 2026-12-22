@@ -1,6 +1,7 @@
 ---
 title: "Romantic Restaurants in Destin, FL: Where to Book Date Night"
 description: "Romantic restaurants in Destin, FL and nearby, sorted by type: Gulf and harbor sunset views, fine dining, quieter spots, and special-occasion tables."
+image: bs-candlelit-dinner
 date: 2026-12-17
 updated: 2026-12-17
 status: published

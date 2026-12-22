@@ -1,6 +1,7 @@
 ---
 title: "Missed Call Text Back: How It Works and How to Set It Up"
 description: "Missed call text back explained: how the automated text works, who it helps, how to set it up, and the consent and A2P 10DLC rules to check first."
+image: bs-receptionist
 date: 2026-12-17
 updated: 2026-12-17
 status: published
