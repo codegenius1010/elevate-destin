@@ -117,9 +117,9 @@ Some spas, like Om Relaxation Spa, sell add-ons only with a massage or facial, n
 
 A massage is often over by late afternoon. Many of the spas above close by 5 or 6 PM, which leaves the evening open. If you are planning a whole trip around it, our [romantic getaway guide for Destin](/blog/romantic-getaway-destin-florida/) covers when to come and where to stay, and our [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/) has ideas for the rest of your time.
 
-We should be clear about what we do and do not offer. Elevate Destin does not offer massage. What we are building is [Elevate Date Nights](/date-nights/), a private spa and romantic retreat for two adults, 21 and older, at a private residence in Destin. Only one couple uses the space at a time. Think of it as the place to go after the massage: a private hot tub under the open sky, a spa shower, a firepit with everything for s'mores, warm ambient lighting, your own music, and soft robes and towels waiting when you arrive.
+We should be clear about what we do and do not offer. Elevate Destin does not offer massage. What we are building is Elevate Date Nights, [a private hot tub and firepit evening for two](/date-nights/), for adults 21 and older, at a private property in Destin. Only one couple uses the space at a time. Think of it as the place to go after the massage: a private hot tub under the open sky, a spa shower, a firepit with everything for s'mores, warm ambient lighting, your own music, and soft robes and towels waiting when you arrive.
 
-Our first package, the [Fire & Ice Ritual](/date-nights/fire-and-ice/), is 90 minutes of warm water, fire and quiet for the two of you. Date Nights is not taking bookings yet. Join the priority list to hear first when it opens.
+Our first package, the [Fire & Ice Ritual](/date-nights/fire-and-ice/), is 90 minutes of warm water, a cold plunge, fire and quiet for the two of you. Date Nights is not taking bookings yet. [Join the priority list](/date-nights/book/) to hear first when it opens.
 
 ## Frequently asked questions
 

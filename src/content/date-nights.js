@@ -19,8 +19,8 @@ export const dateNights = {
 	audience: 'A private, hourly experience for two adults (21+). Not overnight accommodation.',
 
 	hero: {
-		title: 'An Evening That’s Entirely Yours.',
-		text: 'Discover a private spa and romantic retreat for two in Destin, Florida. A beautifully prepared environment where you can disconnect from everyday life and reconnect with each other.',
+		title: 'A Private Destin Date Night, Entirely Yours.',
+		text: 'A private spa and romantic retreat for two in Destin, Florida: a hot tub, a cold plunge, a firepit, and an evening set up before you arrive, for one couple at a time.',
 		// Approved property photo/video ids from src/content/media/date-nights.js (none approved yet).
 		image: null,
 		video: null,
@@ -36,8 +36,8 @@ export const dateNights = {
 	// Second Skin Boudoir is an independent business and the photography partner.
 	photographyPartner: {
 		name: 'Second Skin Boudoir',
-		url: null, // Add the verified Second Skin Boudoir URL (e.g. its couples boudoir page).
-		couplesUrl: null,
+		url: 'https://secondskinboudoir.com/', // verified 2026-12-22
+		couplesUrl: 'https://secondskinboudoir.com/destin-boudoir-getaway', // mentions couples sessions; verified 2026-12-22
 	},
 }
 
@@ -46,7 +46,7 @@ export const dateNights = {
 // one can go live (enforced by the content validator).
 export const amenities = [
 	{ id: 'hot-tub', name: 'Private hot tub', text: 'Warm water under the open sky, reserved for the two of you.', outdoor: true, approved: true },
-	{ id: 'cold-plunge', name: 'Cold plunge', text: 'A crisp contrast to the hot tub, for the fire-and-ice ritual.', outdoor: true, approved: false },
+	{ id: 'cold-plunge', name: 'Cold plunge', text: 'A crisp contrast to the hot tub, for the fire-and-ice ritual.', outdoor: true, approved: true },
 	{ id: 'spa-shower', name: 'Spa shower', text: 'A spacious shower to rinse, reset, and linger.', outdoor: false, approved: true },
 	{ id: 'massage-chair', name: 'Massage chair', text: 'Settle in and let the tension of the week go.', outdoor: false, approved: true },
 	{ id: 'firepit', name: "Firepit and s'mores", text: "A crackling fire, and everything you need for s'mores.", outdoor: true, approved: true },
@@ -55,7 +55,7 @@ export const amenities = [
 	{ id: 'robes', name: 'Robes and towels', text: 'Soft robes and fresh towels, ready when you arrive.', outdoor: false, approved: true },
 	{ id: 'charcuterie', name: 'Charcuterie and strawberries', text: 'A charcuterie board and fresh strawberries, set out for the two of you.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
 	{ id: 'couples-photography', name: 'Professional couples photography', text: 'A short professional session, so you leave with photos of the night.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
-	{ id: 'led-candle-fireplace', name: 'LED candle fireplace', text: 'A glowing candle fireplace for the evening.', outdoor: false, approved: false },
+	{ id: 'led-candle-fireplace', name: 'LED candle fireplace', text: 'A glowing candle fireplace for the evening.', outdoor: false, approved: true, packages: ['signature-evening', 'boudoir-night'] },
 ]
 
 const FIRE_AND_ICE_INCLUDES = ['hot-tub', 'cold-plunge', 'spa-shower', 'massage-chair', 'firepit', 'led-lighting', 'music', 'robes']
@@ -89,7 +89,7 @@ export const packages = [
 		recommended: true,
 		summary: 'The full evening: everything in Fire & Ice, an extra hour, charcuterie and strawberries, and a short professional photo session.',
 		description: [
-			'Our Signature Evening adds time and the details that turn a night out into an occasion: a charcuterie board with fresh strawberries, the glow of an LED candle fireplace, and a short professional couples photo session so you have something to keep.',
+			'Our Signature Evening adds time and the details that turn a night out into an occasion: a charcuterie board with fresh strawberries, the glow of an LED candle fireplace, and a 15-minute couples photo session with our photography partner, Second Skin Boudoir, so you have something to keep.',
 			'Two and a half hours, entirely yours.',
 		],
 		includes: [...FIRE_AND_ICE_INCLUDES, 'led-candle-fireplace', 'charcuterie', 'couples-photography'],
@@ -241,32 +241,42 @@ export const dateNightFaqs = [
 	['How much does it cost?', 'Prices are per couple: the Fire & Ice Ritual is $299 for 90 minutes and the Signature Evening is $599 for two and a half hours. Boudoir Night collections start at $1,199.'],
 	['Is this overnight accommodation?', 'No. Elevate Date Nights is an hourly private experience for two adults, 21 and older. There are no overnight stays.'],
 	['How private is it?', 'Completely. Only one couple uses the space at a time, and the location is shared privately with confirmed guests only.'],
+	['Can we book it now?', 'Not yet. Reservations are not open. Join the priority list and we will contact you personally when they are. Joining is free and nonbinding.'],
 	['What is included?', 'Each experience lists its inclusions above. Robes, towels, glassware, and an ice bucket are always provided.'],
 	['What should we wear?', 'Bring swimwear for the hot tub and cold plunge, and something comfortable for the rest of the evening. Robes are provided.'],
-	['Is photography included?', 'The Signature Evening includes a 15-minute professional couples photo session with ten edited photos. Boudoir Night includes a couples boudoir session with our photography partner, Second Skin Boudoir. Using any photo for marketing is always optional.'],
+	['Is photography included?', 'The Signature Evening includes a 15-minute couples photo session with ten edited photos, taken by our photography partner, Second Skin Boudoir. Boudoir Night includes a couples boudoir session with our photography partner, Second Skin Boudoir. Using any photo for marketing is always optional.'],
 	['Is food included?', 'The Signature Evening and Boudoir Night include a charcuterie board with fresh strawberries, and it can be added to the Fire & Ice Ritual. We do not serve dinner. You can share dietary needs and food allergies when you book.'],
 	['Can we bring drinks?', 'Yes, it is BYOB. Glassware and an ice bucket are provided.'],
 	['What is the cancellation policy?', 'Our proposed policy is a full refund with at least 48 hours’ notice and a credit for later cancellations. Final terms will be shared before booking opens.'],
 	['How do we get there?', 'Private arrival instructions are sent after your booking is confirmed.'],
 ]
 
-// Editorial guide (draft until every third-party entry is verified).
-export const guides = [
-	{
-		slug: 'date-night-ideas-in-destin',
-		status: 'draft',
-		title: 'Date Night Ideas in Destin',
-		description: 'Romantic things to do in Destin for couples: waterfront dinners, sunsets, entertainment, and private experiences.',
-		// Each entry needs a verified source and date before the guide can publish.
-		// { name, category, area, text, url, verifiedAt: 'YYYY-MM-DD', source: 'https://…', own: false }
-		sections: [
-			{ id: 'dinner', title: 'Waterfront and romantic dining', entries: [] },
-			{ id: 'sunset', title: 'Sunset experiences', entries: [] },
-			{ id: 'water', title: 'On the water', entries: [] },
-			{ id: 'entertainment', title: 'Entertainment and nightlife', entries: [] },
-			{ id: 'private', title: 'Private romantic experiences', entries: [
-				{ name: 'Elevate Date Nights', category: 'Private spa experience', area: 'Destin', text: 'Our own private spa and romantic experience for two. Yes, this one is ours.', url: '/date-nights/', own: true, verifiedAt: '2026-12-17', source: '/date-nights/' },
-			] },
-		],
-	},
+// Landing page: who the evening is for. Kept short; each one answers "is this for us?"
+export const whoFor = [
+	{ title: 'Anniversaries', text: 'Mark the year with an evening that is about the two of you, not a crowded dining room. The Signature Evening adds photos to keep.' },
+	{ title: 'Birthdays', text: 'A surprise that feels personal: the space is set before you arrive, and the night belongs to the person you are celebrating.' },
+	{ title: 'A vacation night', text: 'Visiting Destin? Trade one restaurant night for something you cannot do at the condo or the hotel pool. Dinner before, or after.' },
+	{ title: 'Locals’ night out', text: 'For couples who live here and rarely get a night off. Book the sitter, skip the tourist spots, and slow down for a few hours.' },
+]
+
+// Landing page: how the evening flows. A suggested rhythm, not a schedule; guests move at their own pace.
+export const eveningFlow = [
+	{ title: 'Arrive to a space that is ready', text: 'Lights are low, music is on, and robes and towels are waiting. Private arrival details are sent after your reservation is confirmed.' },
+	{ title: 'Hot tub and cold plunge', text: 'Move between warm water and a bracing cold plunge, as many rounds as you like. Bring swimwear.' },
+	{ title: 'Reset', text: 'Rinse off in the spa shower, then take turns in the massage chair.' },
+	{ title: 'By the fire', text: 'Finish at the firepit with s’mores and your own drinks. It is BYOB, with glassware and an ice bucket provided.' },
+	{ title: 'Signature Evening extras', text: 'An extra hour, charcuterie and strawberries by the LED candle fireplace, and a 15-minute couples photo session with ten edited photos.', packages: ['signature-evening'] },
+]
+
+// Landing page gallery: media ids from src/content/media/date-nights.js, in display order.
+// Slots without an approved, processed photo are hidden on the live site.
+export const gallery = [
+	{ id: 'dn-hot-tub', label: 'Hot tub' },
+	{ id: 'dn-firepit', label: 'Firepit' },
+	{ id: 'dn-string-lights', label: 'String lights' },
+	{ id: 'dn-cold-plunge', label: 'Cold plunge' },
+	{ id: 'dn-spa-shower', label: 'Spa shower' },
+	{ id: 'dn-massage-chair', label: 'Massage chair' },
+	{ id: 'dn-interior', label: 'Interior lounge' },
+	{ id: 'dn-charcuterie', label: 'Charcuterie' },
 ]

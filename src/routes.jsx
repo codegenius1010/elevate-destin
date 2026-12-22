@@ -12,12 +12,14 @@ import Partners from './pages/Partners.jsx'
 import About from './pages/About.jsx'
 import { BlogIndex, BlogPost } from './pages/Blog.jsx'
 import { NotFound, Privacy, Redirect } from './pages/Misc.jsx'
-import DateNightsLanding, { BookPage, GiftCardsPage, GuidePage, PackagePage, ValentinesPage } from './pages/DateNights.jsx'
+import DateNightsLanding, { BookPage, GiftCardsPage, PackagePage, ValentinesPage } from './pages/DateNights.jsx'
 import {
 	getBusinesses, getEpisodes, getEvent, getGallery, getInitiative, getMedia, getPastEvents,
 	getServices, getUpcomingEvents, isPast, formatDate, getPosts, getCluster,
 } from './content/queries.js'
-import { blogPostingLd, breadcrumbLd, eventLd, faqLd, localBusinessLd, organizationLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
+import { blogPostingLd, breadcrumbLd, eventLd, faqLd, localBusinessLd, organizationLd, packageServiceLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
+
+const isBookable = (mode, status) => mode === 'live' && status === 'live'
 
 /** Retired URLs that must keep working. */
 export const REDIRECTS = { '/white-social/': { to: '/events/white-social-2026/', label: 'The White Social' } }
@@ -34,7 +36,8 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	const { site, podcast } = content
 	const opts = { includeDrafts }
 	const crumbs = (...items) => [HOME, ...items]
-	const page = (Component, props, meta) => ({ Component, props, meta: { path, ...meta, jsonLd: [...(meta.jsonLd ?? []), meta.crumbs ? breadcrumbLd(site, meta.crumbs) : null] }, status: 200 })
+	// Every page describes the organization (sitewide entity), its own data, and its breadcrumb trail.
+	const page = (Component, props, meta) => ({ Component, props, meta: { path, ...meta, jsonLd: [organizationLd(site), ...(meta.jsonLd ?? []), meta.crumbs ? breadcrumbLd(site, meta.crumbs) : null] }, status: 200 })
 
 	if (REDIRECTS[path]) {
 		const r = REDIRECTS[path]
@@ -56,7 +59,7 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 			image: getMedia(content, 'ws-10')?.og,
 			imageAlt: 'Guests dressed in white at The White Social in Destin',
 			fonts: ['serif'], // Date Nights feature section
-			jsonLd: [organizationLd(site), websiteLd(site)],
+			jsonLd: [websiteLd(site)],
 		})
 	}
 
@@ -198,14 +201,15 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	const dnPackages = dn.packages.filter((p) => dnVisible(p.status))
 	const dnCampaign = (slug) => dn.campaigns.find((c) => c.slug === slug && dnVisible(c.status))
 	const DN = { label: 'Date Nights', href: '/date-nights/' }
-	const dnMeta = { fonts: ['serif'], ogType: 'website' }
+	// Branded share image until real property photography exists (design/date-nights-og/make-og.mjs).
+	const dnMeta = { fonts: ['serif'], ogType: 'website', image: getMedia(content, 'dn-hot-tub')?.og ?? '/images/date-nights-og.jpg', imageAlt: 'Elevate Date Nights: a private Destin date night for two' }
 
 	if (path === '/date-nights/') {
 		const c = crumbs(DN)
 		return page(DateNightsLanding, { packages: dnPackages, giftCardsPublished: Boolean(dnCampaign('gift-cards')) }, {
 			...dnMeta,
-			title: 'Destin Date Night: Private Spa Experience for Couples | Elevate Date Nights',
-			description: 'A private spa and romantic retreat for two in Destin, Florida: hot tub, cold plunge, firepit, and charcuterie for two. Hourly private experiences for couples, from $299 per couple.',
+			title: 'Destin Date Night: Private Spa for Two | Elevate',
+			description: 'A private Destin date night for two: hot tub, cold plunge, firepit and spa shower, one couple at a time. From $299 per couple.',
 			crumbs: c,
 			jsonLd: [{
 				'@context': 'https://schema.org', '@type': 'ItemList', name: 'Elevate Date Nights experiences',
@@ -222,20 +226,11 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 			const price = pkg.price ?? pkg.priceFrom
 			return page(PackagePage, { pkg, others: dnPackages.filter((p) => p.id !== pkg.id), crumbs: c }, {
 				...dnMeta,
-				title: `${pkg.name}: ${pkg.collections ? 'from ' : ''}$${price} per Couple in Destin | Elevate Date Nights`,
-				description: `${pkg.summary} ${pkg.durationMinutes ? `${pkg.durationMinutes} minutes, ` : ''}${pkg.collections ? 'from ' : ''}$${price} per couple. A private experience for two adults in Destin, FL.`,
+				title: `${pkg.name}: ${pkg.collections ? 'From ' : ''}$${price.toLocaleString('en-US')} Destin Date Night | Elevate`,
+				description: `${pkg.summary} ${pkg.durationMinutes ? `${pkg.durationMinutes} minutes, ` : ''}${pkg.collections ? 'from ' : ''}$${price.toLocaleString('en-US')} per couple. A private experience for two adults in Destin, FL.`,
 				crumbs: c,
-				// Offer data only (no address): the business location is intentionally not published.
-				jsonLd: [{
-					'@context': 'https://schema.org', '@type': 'Service', name: pkg.name, description: pkg.summary, areaServed: { '@type': 'City', name: 'Destin, FL' },
-					provider: { '@id': `${site.url}/#organization` },
-					// Offers are only described once the experience is actually bookable.
-					...(pkg.status === 'live' ? {
-						offers: pkg.collections
-							? pkg.collections.map((col) => ({ '@type': 'Offer', name: col.name, price: col.price, priceCurrency: 'USD', availability: 'https://schema.org/InStock' }))
-							: { '@type': 'Offer', price: pkg.price, priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
-					} : {}),
-				}],
+				// Service data only (no address): the business location is intentionally not published.
+				jsonLd: [packageServiceLd(site, pkg, isBookable(dn.settings.bookingMode, pkg.status))],
 			})
 		}
 		if (m[1] === 'book') {
@@ -251,18 +246,6 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 		if (val) {
 			const c = crumbs(DN, { label: "Valentine's", href: path })
 			return page(ValentinesPage, { campaign: val, crumbs: c }, { ...dnMeta, title: "Valentine's Day in Destin for Couples | Elevate Date Nights", description: "Plan a private Valentine's evening for two in Destin: the Valentine's Signature Evening and Boudoir Night collections.", crumbs: c })
-		}
-	}
-
-	m = path.match(/^\/guides\/([a-z0-9-]+)\/$/)
-	if (m) {
-		const guide = dn.guides.find((g) => g.slug === m[1] && (includeDrafts || g.status === 'published'))
-		if (guide) {
-			const c = crumbs({ label: guide.title, href: path })
-			return page(GuidePage, { guide, crumbs: c }, {
-				...dnMeta, ogType: 'article', title: `${guide.title}: Romantic Things to Do for Couples`, description: guide.description, crumbs: c,
-				jsonLd: [{ '@context': 'https://schema.org', '@type': 'Article', headline: guide.title, description: guide.description, author: { '@id': `${site.url}/#organization` }, publisher: { '@id': `${site.url}/#organization` } }],
-			})
 		}
 	}
 
@@ -326,13 +309,12 @@ export function listRoutes(content, now) {
 		{ path: '/about/', priority: '0.6' },
 		{ path: '/blog/', priority: '0.7', sitemap: getPosts(content, now).length > 0 },
 		...getPosts(content, now).map((p) => ({ path: `/blog/${p.slug}/`, priority: '0.6', lastmod: p.updated })),
-		{ path: '/privacy/', priority: '0.2', sitemap: false },
+		{ path: '/privacy/', priority: '0.2' },
 		// Date Nights: drafts are never listed or built.
 		{ path: '/date-nights/', priority: '0.8' },
 		...content.dateNights.packages.filter((p) => p.status !== 'draft').map((p) => ({ path: `/date-nights/${p.slug}/`, priority: '0.7' })),
 		{ path: '/date-nights/book/', sitemap: false },
 		...content.dateNights.campaigns.filter((c) => c.slug && c.status !== 'draft').map((c) => ({ path: `/date-nights/${c.slug}/`, priority: '0.6' })),
-		...content.dateNights.guides.filter((g) => g.status === 'published').map((g) => ({ path: `/guides/${g.slug}/`, priority: '0.6' })),
 		...Object.keys(REDIRECTS).map((path) => ({ path, sitemap: false })),
 	]
 	return routes.map((r) => ({ sitemap: true, ...r }))

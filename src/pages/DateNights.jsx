@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react'
-import { ArrowRight, Check, Clock, Gift, Lock, Sparkles } from 'lucide-react'
+import { ArrowRight, Camera, Check, Clock, Gift, Lock, Sparkles } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { Breadcrumbs, Picture, useSite } from '../components/ui.jsx'
+import { isDev } from '../lib/env.js'
 import { InquiryForm } from '../components/InquiryForm.jsx'
 import { track, EVENTS } from '../lib/analytics.js'
 
@@ -58,6 +59,7 @@ export function PackageCard({ pkg, headingLevel: H = 'h3' }) {
 		<article className={`dn-package${pkg.recommended ? ' dn-package--featured' : ''}`}>
 			{pkg.recommended && <p className="dn-package__flag">Recommended</p>}
 			<H className="dn-package__name"><a href={pkgHref(pkg)}>{pkg.name}</a></H>
+			{pkg.recommended && <p className="dn-package__why">Our most complete evening, and the one we suggest for an anniversary or a first visit.</p>}
 			<p className="dn-package__price">
 				{pkg.collections ? <>From <strong>{money(pkg.priceFrom)}</strong></> : <strong>{money(pkg.price)}</strong>} <span>per couple</span>
 			</p>
@@ -84,6 +86,32 @@ function PriorityBand({ title = 'Be first to reserve.', text = 'Reservations are
 			<div className="wrap dn-band">
 				<div><h2 id="priority-band-title">{title}</h2><p>{text}</p></div>
 				<DnButton href="/date-nights/book/#priority">Join the Priority List</DnButton>
+			</div>
+		</section>
+	)
+}
+
+/**
+ * Property photos. Only approved, processed photos render; an empty slot is a labeled placeholder in
+ * development and is hidden on the live site. With no photos at all, the section is not rendered.
+ */
+function DnGallery() {
+	const { content } = useSite()
+	const slots = content.dateNights.gallery.map((g) => ({ ...g, media: content.media.byId[g.id] ?? null }))
+	const shown = slots.filter((g) => g.media || isDev)
+	if (!shown.length) return null
+	return (
+		<section className="dn-section" aria-labelledby="gallery-title">
+			<div className="wrap">
+				<p className="dn-eyebrow">The space</p>
+				<h2 id="gallery-title">A look <em>inside.</em></h2>
+				<ul className="dn-gallery">
+					{shown.map((g) => (
+						<li key={g.id} className={g.media ? '' : 'dn-gallery__slot'}>
+							{g.media ? <Picture media={g.media} sizes="(max-width: 700px) 100vw, 33vw" /> : <div><Camera size={22} aria-hidden="true" /><p>{g.label}</p><code>{g.id}.jpg</code><p className="dn-fine">Photo slot (development only)</p></div>}
+						</li>
+					))}
+				</ul>
 			</div>
 		</section>
 	)
@@ -126,6 +154,8 @@ export default function DateNightsLanding({ packages, giftCardsPublished }) {
 					</div>
 				</section>
 
+				<DnGallery />
+
 				<section className="dn-section" aria-labelledby="how-title">
 					<div className="wrap dn-split">
 						<div>
@@ -136,11 +166,22 @@ export default function DateNightsLanding({ packages, giftCardsPublished }) {
 					</div>
 				</section>
 
-				<section className="dn-section dn-section--deep" aria-labelledby="occasions-title">
+				<section className="dn-section dn-section--deep" aria-labelledby="who-title">
 					<div className="wrap">
-						<p className="dn-eyebrow">Made for</p>
-						<h2 id="occasions-title">Any reason <em>to slow down together.</em></h2>
-						<ul className="dn-occasions">{dn.occasions.map((o) => <li key={o}>{o}</li>)}</ul>
+						<p className="dn-eyebrow">Who it's for</p>
+						<h2 id="who-title">Any reason <em>to slow down together.</em></h2>
+						<ul className="dn-cards">{dn.whoFor.map((w) => <li key={w.title}><h3>{w.title}</h3><p>{w.text}</p></li>)}</ul>
+					</div>
+				</section>
+
+				<section className="dn-section" aria-labelledby="flow-title">
+					<div className="wrap dn-split">
+						<div>
+							<p className="dn-eyebrow">How the evening flows</p>
+							<h2 id="flow-title">At your <em>own pace.</em></h2>
+							<p className="dn-fine">A suggested rhythm, not a schedule. Food is limited to s'mores and, with the Signature Evening, charcuterie and strawberries. We do not serve dinner.</p>
+						</div>
+						<ol className="dn-steps dn-steps--flow">{dn.eveningFlow.map((f, i) => <li key={f.title}><span aria-hidden="true">{i + 1}</span><div><h3>{f.title}</h3><p>{f.text}</p></div></li>)}</ol>
 					</div>
 				</section>
 
@@ -148,11 +189,25 @@ export default function DateNightsLanding({ packages, giftCardsPublished }) {
 					<div className="wrap dn-split">
 						<div>
 							<Lock size={28} strokeWidth={1.4} aria-hidden="true" />
+							<p className="dn-eyebrow">Why it's private</p>
 							<h2 id="privacy-title">Privacy, <em>by design.</em></h2>
 						</div>
-						<div>
-							<p>The experience is hosted at a private property in Destin. Only one couple is ever there at a time, and the location and arrival details are shared privately after your reservation is confirmed.</p>
-							<p>{dn.settings.audience}</p>
+						<ul className="dn-list dn-list--roomy">
+							<li><Check size={15} aria-hidden="true" />One couple at a time. No other guests, no shared pool, no waiting for a turn.</li>
+							<li><Check size={15} aria-hidden="true" />Hosted at a private property in Destin. The location and arrival details are shared only after your reservation is confirmed.</li>
+							<li><Check size={15} aria-hidden="true" />Not a hotel, a resort spa, or a rental. It is an hourly experience for two adults, 21 and older, with no overnight stays.</li>
+							<li><Check size={15} aria-hidden="true" />Photos are for you. Using any photo for marketing is optional and never a condition of booking.</li>
+						</ul>
+					</div>
+				</section>
+
+				<section className="dn-section dn-section--deep" aria-labelledby="plan-title">
+					<div className="wrap">
+						<p className="dn-eyebrow">Plan the rest of the night</p>
+						<h2 id="plan-title">Make a <em>whole evening of it.</em></h2>
+						<div className="dn-guides">
+							<a className="dn-guide-link" href="/blog/date-night-ideas-destin/"><h3>Best date night ideas in Destin</h3><p>Sunset spots, dinner, active nights, rainy-night plans, and two sample evenings.</p><span className="dn-link">Read the date night guide</span></a>
+							<a className="dn-guide-link" href="/blog/things-to-do-in-destin-for-couples/"><h3>Things to do in Destin for couples</h3><p>A one-day plan and a weekend plan for two, from the beach to dinner.</p><span className="dn-link">Read the couples guide</span></a>
 						</div>
 					</div>
 				</section>
@@ -195,6 +250,7 @@ export function PackagePage({ pkg, others, crumbs }) {
 							{pkg.description.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
 							{!pkg.collections && <><h3>Included</h3><ul className="dn-list">{pkg.includeLabels.map((i) => <li key={i}><Check size={15} aria-hidden="true" />{i}</li>)}</ul></>}
 							{pkg.photoValue?.approved && <p className="dn-fine">The photo session is a {money(pkg.photoValue.amount)} value.</p>}
+							{pkg.photoSession && partner.url && <p className="dn-fine">Photos by our photography partner, <a href={partner.url} target="_blank" rel="noopener noreferrer" data-track={EVENTS.SECOND_SKIN_REFERRAL} data-track-location={pkg.id}>{partner.name}<span className="sr-only"> (opens in a new tab)</span></a>.</p>}
 							{pkg.dietaryInfo && <p className="dn-fine">You can share dietary requirements and food allergies when you book.</p>}
 						</div>
 					</div>
@@ -219,7 +275,7 @@ export function PackagePage({ pkg, others, crumbs }) {
 							<div className="dn-note">
 								<p><strong>How the evening flows.</strong> Your photography session comes first, then the evening slows down for the rest of your Signature Evening. We are finalizing the exact itinerary and timing, and we'll share it before reservations open.</p>
 								<p><strong>Consent and privacy.</strong> {pkg.consent} Your images are delivered privately by Second Skin Boudoir and are never shown on this website.</p>
-								{partner.url && <p><a className="dn-link" href={partner.url} target="_blank" rel="noopener noreferrer" data-track={EVENTS.SECOND_SKIN_REFERRAL} data-track-location={pkg.id}>Learn about couples boudoir photography with {partner.name}<span className="sr-only"> (opens in a new tab)</span></a></p>}
+								{partner.url && <p><a className="dn-link" href={partner.couplesUrl ?? partner.url} target="_blank" rel="noopener noreferrer" data-track={EVENTS.SECOND_SKIN_REFERRAL} data-track-location={pkg.id}>Learn about couples boudoir photography with {partner.name}<span className="sr-only"> (opens in a new tab)</span></a></p>}
 							</div>
 						</div>
 					</section>
@@ -285,7 +341,7 @@ export function BookPage({ crumbs }) {
 							<ul className="dn-list">
 								<li><Check size={15} aria-hidden="true" />We'll email you when reservations open, before we announce publicly.</li>
 								<li><Check size={15} aria-hidden="true" />Joining the list is not a reservation and there's nothing to pay.</li>
-								<li><Check size={15} aria-hidden="true" />We only use your details for Date Night updates. See our <a href="/privacy/">Privacy page</a>.</li>
+								<li><Check size={15} aria-hidden="true" /><span>We only use your details for Date Night updates. See our <a href="/privacy/">Privacy page</a>.</span></li>
 							</ul>
 						</aside>
 						<div className="form-card form-card--dn"><InquiryForm {...content.forms.priority} /></div>
@@ -369,33 +425,6 @@ export function ValentinesPage({ campaign, crumbs }) {
 					</div>
 				</section>
 				<PriorityBand title="Plan Valentine's early." />
-			</div>
-		</Layout>
-	)
-}
-
-// ── /guides/date-night-ideas-in-destin/ ───────────────────────────────────
-export function GuidePage({ guide, crumbs }) {
-	return (
-		<Layout>
-			<div className="dn dn--guide">
-				<Hero crumbs={crumbs} eyebrow="Guide · Destin for couples" title={guide.title} text={guide.description} />
-				<section className="dn-section" aria-label="Guide">
-					<div className="wrap dn-prose dn-guide">
-						{guide.sections.filter((s) => s.entries.length).map((s) => (
-							<section key={s.id} aria-labelledby={`g-${s.id}`}>
-								<h2 id={`g-${s.id}`}>{s.title}</h2>
-								{s.entries.map((e) => (
-									<article key={e.name} className={e.own ? 'dn-guide__own' : ''}>
-										<h3>{e.url ? <a href={e.url} {...(e.url.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{e.name}</a> : e.name}</h3>
-										<p className="dn-fine">{e.category} · {e.area}{e.own ? ' · Our own experience' : ''}</p>
-										<p>{e.text}</p>
-									</article>
-								))}
-							</section>
-						))}
-					</div>
-				</section>
 			</div>
 		</Layout>
 	)

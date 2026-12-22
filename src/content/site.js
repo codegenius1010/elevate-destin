@@ -5,7 +5,9 @@ const INSTAGRAM_HANDLE = 'elevatedestin'
 
 export const site = {
 	name: 'Elevate Destin',
-	url: (env.VITE_SITE_URL || 'https://elevatedestin.com').replace(/\/$/, ''),
+	// www is the primary domain on Vercel (the bare domain redirects to it), so canonicals, og:url,
+	// the sitemap, and structured data always use www, even if VITE_SITE_URL is set to the bare domain.
+	url: (env.VITE_SITE_URL || 'https://www.elevatedestin.com').replace(/\/$/, '').replace(/^https?:\/\/elevatedestin\.com$/, 'https://www.elevatedestin.com'),
 	tagline: 'Good People. Better Connections.',
 	description: 'Discover the people, businesses, and experiences that make the Emerald Coast extraordinary. Social events, local stories, and community in Destin, 30A, and beyond.',
 	region: 'Destin, 30A & the Emerald Coast',

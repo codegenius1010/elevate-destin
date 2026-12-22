@@ -2,7 +2,7 @@
 title: "Valentine’s Day in Destin: A 2027 Plan for Two"
 description: "Valentine’s Day in Destin for 2027: the SOLARIS dinner cruise, beach picnic rules, spa ideas, February weather and how to book dinner before it fills."
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 status: published
 cluster: date-nights
 cta: date-nights
@@ -127,11 +127,25 @@ What that means for your plans:
 - **The Gulf is cold.** It is a beach-walk month, not a swimming month.
 - **Have a rain plan.** A spa appointment or a long dinner makes a good backup.
 
+## Valentine’s planning timeline
+
+Valentine’s weekend is one of the busiest of the quiet season, and the best tables, cruise seats and spa times go first. Working back from Sunday, February 14, 2027:
+
+| When | What to do |
+| --- | --- |
+| Late December to early January (6 to 8 weeks out) | Reserve the SOLARIS cruise if you want it, especially the adults-only Sunday sailing. Book a couples spa treatment. Book your stay if you are traveling. |
+| Mid-January (4 weeks out) | Reserve dinner. If a restaurant hasn’t opened Valentine’s reservations yet, ask when it will and set a reminder. Line up a sitter. |
+| Late January (2 to 3 weeks out) | Order anything personalized: flowers, a printed photo, a gift that needs engraving. Decide which night is the big one: Friday, Saturday or Sunday. |
+| The week of | Check the forecast and pick your rain plan. Pack a jacket for the sunset. If you are doing a beach picnic, remember: no glass on Destin beaches. |
+| The day | Be on the sand or the boat by about 5:15 PM for the 5:33 PM sunset, with dinner booked for after. |
+
+For more ideas to fill the weekend, see our [Destin date night guide](/blog/date-night-ideas-destin/).
+
 ## A private evening for two: Elevate Date Nights
 
-Restaurants and cruises are shared spaces. If you would rather spend part of Valentine’s weekend with no one else around, that is the idea behind [Elevate Date Nights](/date-nights/), our private spa and romantic retreat for two adults (21 and over) at a private residence in Destin, reserved by the hour. Think a private hot tub, a firepit with s’mores, robes and your own music, with the space set before you arrive.
+Restaurants and cruises are shared spaces. If you would rather spend part of Valentine’s weekend with no one else around, that is the idea behind [Elevate Date Nights](/date-nights/), our private spa and romantic retreat for two adults (21 and over) at a private property in Destin, reserved by the hour. Think a private hot tub, a cold plunge, a firepit with s’mores, robes and your own music, with the space set before you arrive.
 
-Date Nights is not booking yet. You can see what is planned, such as the [Fire & Ice Ritual](/date-nights/fire-and-ice/), and join the priority list to hear first when reservations open.
+Date Nights is not booking yet. You can see what is planned, such as the [Fire & Ice Ritual](/date-nights/fire-and-ice/) and the [Signature Evening](/date-nights/signature-evening/). If Valentine’s is the night you have in mind, [join the Date Nights priority list](/date-nights/book/) and choose Valentine’s Day as your occasion. We will contact you personally when reservations open.
 
 ## Frequently asked questions
 

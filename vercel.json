@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "elevatedestin.com" }],
+      "destination": "https://www.elevatedestin.com/:path*",
+      "permanent": true
+    },
+    { "source": "/white-social", "destination": "/events/white-social-2026/", "permanent": true },
+    { "source": "/white-social/", "destination": "/events/white-social-2026/", "permanent": true },
+    { "source": "/white-social/index.html", "destination": "/events/white-social-2026/", "permanent": true }
+  ]
+}

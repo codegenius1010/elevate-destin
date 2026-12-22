@@ -31,6 +31,7 @@ test('Date Nights content cannot contain address or arrival fields', () => {
 test('a package cannot go live while booking mode is coming-soon or with unapproved amenities', () => {
 	const c = clone()
 	c.dateNights.packages[0].status = 'live'
+	c.dateNights.amenities.find((a) => a.id === 'cold-plunge').approved = false
 	const { errors } = validateContent(c)
 	assert.ok(errors.some((e) => e.includes("bookingMode is 'live'")))
 	assert.ok(errors.some((e) => e.includes('cold-plunge')))
@@ -70,12 +71,6 @@ test('sponsor website must be https and instagram a bare handle', () => {
 	const errors = validateContent(c).errors.filter((e) => e.includes('Bad Co'))
 	assert.ok(errors.some((e) => e.includes('https URL')))
 	assert.ok(errors.some((e) => e.includes('bare handle')))
-})
-
-test('a published guide needs verified third-party entries', () => {
-	const c = clone()
-	c.dateNights.guides[0].status = 'published'
-	assert.ok(validateContent(c).errors.some((e) => e.includes('verified third-party entries')))
 })
 
 test('events move from upcoming to past by Emerald Coast date', () => {

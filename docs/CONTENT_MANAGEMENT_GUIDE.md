@@ -62,7 +62,6 @@ See [DATE_NIGHT_EXPERIENCE_PLAN.md](DATE_NIGHT_EXPERIENCE_PLAN.md). The short ve
 - `dateNights.bookingMode` controls the division: `draft`, `coming-soon`, `waitlist`, or `live`. It is `coming-soon` today.
 - A package can only be `live` when the booking mode is `live`, its duration is set, every amenity it includes is approved, and every launch gate in `ops/launch-readiness.json` is confirmed. The build enforces each of these.
 - This file is public. Validation rejects any key that looks private, such as `address`, `arrival…`, `accessCode`, `lat`/`lng`, `custody…`, `cost…`, `margin…`, or `contribution…`. Private data belongs in `ops/` or in the booking system.
-- Guides (`guides`) publish only when at least 6 third-party entries each have `verifiedAt` and `source` filled in.
 
 ## Previewing
 

@@ -10,7 +10,6 @@ Elevate Date Nights is a private, couples-only spa evening at a private residenc
 | Public pages (in sitemap) | `/date-nights/`, `/date-nights/fire-and-ice/`, `/date-nights/signature-evening/`, `/date-nights/boudoir/` |
 | Public, noindex | `/date-nights/book/` (the priority list form today; the booking flow later) |
 | Built only when their campaign leaves `draft` | `/date-nights/gift-cards/`, `/date-nights/valentines/` |
-| Built only when published (needs 6+ verified entries) | `/guides/date-night-ideas-in-destin/` |
 | Homepage | The fourth division card and the "An Evening That's Entirely Yours." feature. Join the Community stays the primary CTA. |
 | Navigation | Home · Social Events · Date Nights · Podcast · Discover Local · For Businesses · Join the Community |
 | Launch gates | 13 of 13 **open** (`ops/launch-readiness.json`). The build refuses `live` until each one is confirmed with a name and date. |
@@ -29,8 +28,8 @@ Add-ons are Boudoir Mini, Keepsake Photography, Extra Hour, Firepit Cinema, LED 
 
 ```
 src/content/date-nights.js   Public catalog: settings, amenities, packages, add-ons, schedule template,
-                             terms (draft), occasions, campaigns, FAQs, guides. Validated: no private keys.
-src/pages/DateNights.jsx     Landing, package pages, book/priority, gift cards, Valentine's, guide.
+                             terms (draft), occasions, campaigns, FAQs. Validated: no private keys.
+src/pages/DateNights.jsx     Landing, package pages, book/priority, gift cards, Valentine's.
 server/date-nights/          Booking engine (not bundled): time zone math, rules, holds, payments,
                              cancellations, damage hold, gift cards, campaign counters, reporting, launch gates.
 ops/                         Private: launch-readiness.json, financial-assumptions.json. Never deployed.

@@ -8,6 +8,7 @@ import { isDev } from '../lib/env.js'
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 const URLISH = /^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/i
 const MIN_FILL_MS = 2500 // faster than this is almost certainly a bot
+const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date()) // YYYY-MM-DD on the Emerald Coast
 
 function validate(fields, values) {
 	const errors = {}
@@ -19,6 +20,8 @@ function validate(fields, values) {
 		if (f.type === 'email' && !EMAIL.test(v.trim())) errors[f.name] = 'Please enter a valid email address, like name@example.com.'
 		if (f.type === 'url' && !URLISH.test(v.trim())) errors[f.name] = 'Please enter a web address, like yourbusiness.com.'
 		if (f.type === 'tel' && v.replace(/\D/g, '').length < 10) errors[f.name] = 'Please enter a 10-digit phone number, or leave this blank.'
+		if (f.type === 'date' && !/^\d{4}-\d{2}-\d{2}$/.test(v)) errors[f.name] = 'Please choose a date, or leave this blank.'
+		else if (f.type === 'date' && f.future && v < today()) errors[f.name] = 'Please choose a date in the future, or leave this blank.'
 		if (f.maxLength && String(v).length > f.maxLength) errors[f.name] = `Please keep this under ${f.maxLength} characters.`
 	}
 	return errors
@@ -50,7 +53,7 @@ function ContactFallback({ title, include }) {
  * Config-driven, accessible inquiry form.
  * fields: [{ name, label, type, required, autoComplete, options, hint, maxLength, wide }]
  */
-export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill }) {
+export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill, trackParams }) {
 	const uid = useId()
 	const { content } = useSite()
 	const configured = Boolean(formEndpoint(kind))
@@ -64,7 +67,8 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 	const summaryRef = useRef(null)
 	const successRef = useRef(null)
 
-	useEffect(() => { loadedAt.current = Date.now() }, [])
+	const [minDate, setMinDate] = useState(undefined) // set after hydration so server and client HTML match
+	useEffect(() => { loadedAt.current = Date.now(); setMinDate(today()) }, [])
 	// Prefill from the URL (e.g. ?type=podcast-sponsor) after hydration.
 	useEffect(() => {
 		if (!prefill) return
@@ -73,7 +77,10 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 		for (const [param, field] of Object.entries(prefill)) {
 			const v = params.get(param)
 			const f = fields.find((x) => x.name === field)
-			if (v && f && (!f.options || f.options.some((o) => o.value === v))) updates[field] = v
+			if (!v || !f) continue
+			// Accept an option's value or one of its aliases (e.g. ?package=boudoir for boudoir-night).
+			const match = f.options ? f.options.find((o) => o.value === v || o.aliases?.includes(v))?.value : v
+			if (match) updates[field] = match
 		}
 		if (Object.keys(updates).length) setValues((s) => ({ ...s, ...updates }))
 	}, [prefill, fields])
@@ -81,6 +88,8 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 
 	if (!configured && !isDev) return <ContactFallback title={fallbackTitle} include={fallbackInclude} />
 
+	// Analytics parameters from non-personal fields only (e.g. package, occasion).
+	const eventParams = () => Object.fromEntries(Object.entries(trackParams ?? {}).filter(([field]) => values[field]).map(([field, param]) => [param, values[field]]))
 	const set = (name, value) => {
 		const next = { ...values, [name]: value }
 		setValues(next)
@@ -89,7 +98,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 	const onFocus = () => {
 		if (started.current) return
 		started.current = true
-		track(startEvent, { form: kind })
+		track(startEvent, { form: kind, ...eventParams() })
 	}
 	const onSubmit = async (e) => {
 		e.preventDefault()
@@ -103,9 +112,10 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 		if (honeypot.current?.value || Date.now() - loadedAt.current < MIN_FILL_MS) { setState('error'); return }
 		setState('sending')
 		try {
-			await submitForm(kind, { ...values, page: window.location.pathname, utm: getUtm(), submittedAt: new Date().toISOString() })
+			// _hp and _elapsedMs let the server repeat the spam checks for requests that skip this page.
+			await submitForm(kind, { ...values, page: window.location.pathname, utm: getUtm(), submittedAt: new Date().toISOString(), _hp: honeypot.current?.value ?? '', _elapsedMs: Date.now() - loadedAt.current })
 			setState('success')
-			track(submitEvent, { form: kind })
+			track(submitEvent, { form: kind, ...eventParams() })
 		} catch {
 			setState('error')
 		}
@@ -180,7 +190,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 									{f.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
 								</select>
 							) : (
-								<input {...common} type={f.type === 'url' ? 'text' : f.type ?? 'text'} inputMode={f.type === 'url' ? 'url' : undefined} autoComplete={f.autoComplete} maxLength={f.maxLength} value={values[f.name]} onChange={(e) => set(f.name, e.target.value)} />
+								<input {...common} type={f.type === 'url' ? 'text' : f.type ?? 'text'} inputMode={f.type === 'url' ? 'url' : undefined} autoComplete={f.autoComplete} maxLength={f.maxLength} {...(f.type === 'date' && f.future ? { min: minDate } : {})} value={values[f.name]} onChange={(e) => set(f.name, e.target.value)} />
 							)}
 							{err && <p className="field__error" id={`${fid}-err`}>{err}</p>}
 						</div>

@@ -118,9 +118,9 @@ For an anniversary, a proposal or a milestone birthday, a few restaurants offer 
 
 ## After dinner: a private place to end the night
 
-Dinner out is half the date. For the other half, we built [Elevate Date Nights](/date-nights/), a private spa and romantic retreat for two adults at a private residence in Destin. The [Fire & Ice Ritual](/date-nights/fire-and-ice/) is ninety minutes with a private hot tub, a cold plunge and a firepit, and the [Signature Evening](/date-nights/signature-evening/) adds more time and a charcuterie board. We do not serve dinner, so it pairs well with any restaurant on this list. Date Nights is not booking yet, but you can join the priority list to hear first when it opens.
+Dinner out is half the date. For the other half, we built [a private spa evening for two](/date-nights/), Elevate Date Nights, at a private property in Destin. The [Fire & Ice Ritual](/date-nights/fire-and-ice/) is ninety minutes with a private hot tub, a cold plunge and a firepit, and the [Signature Evening](/date-nights/signature-evening/) adds more time and a charcuterie board. We do not serve dinner, so it pairs well with any restaurant on this list. Date Nights is not booking yet, but you can [join the priority list](/date-nights/book/) to hear first when it opens.
 
-For more ideas beyond dinner, see our guide to [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/), or plan a whole weekend with our [romantic getaway guide](/blog/romantic-getaway-destin-florida/).
+For more ideas beyond dinner, see our [Destin date night ideas](/blog/date-night-ideas-destin/), our guide to [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/), or plan a whole weekend with our [romantic getaway guide](/blog/romantic-getaway-destin-florida/).
 
 ## Frequently asked questions
 
