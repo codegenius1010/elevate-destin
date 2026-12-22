@@ -575,5 +575,68 @@ export default {
 		"thumb": "/media/blog/photos/bs-pasta-making-couple-kitchen-480.webp",
 		"color": "rgb(248 248 248)",
 		"og": "/media/blog/bs-pasta-making-couple-kitchen-og.jpg"
+	},
+	"bs-cruise-deck-tables-sunset-r3": {
+		"width": 3264,
+		"height": 2448,
+		"src": "/media/blog/photos/bs-cruise-deck-tables-sunset-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-cruise-deck-tables-sunset-r3-480.webp 480w, /media/blog/photos/bs-cruise-deck-tables-sunset-r3-960.webp 960w, /media/blog/photos/bs-cruise-deck-tables-sunset-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-cruise-deck-tables-sunset-r3-480.webp",
+		"color": "rgb(8 8 8)",
+		"og": "/media/blog/bs-cruise-deck-tables-sunset-r3-og.jpg"
+	},
+	"bs-waterfront-dinner-table-sunset-r3": {
+		"width": 5881,
+		"height": 3921,
+		"src": "/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-480.webp 480w, /media/blog/photos/bs-waterfront-dinner-table-sunset-r3-960.webp 960w, /media/blog/photos/bs-waterfront-dinner-table-sunset-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-waterfront-dinner-table-sunset-r3-480.webp",
+		"color": "rgb(72 40 40)",
+		"og": "/media/blog/bs-waterfront-dinner-table-sunset-r3-og.jpg"
+	},
+	"bs-pensacola-downtown-aerial-r3": {
+		"width": 4096,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-pensacola-downtown-aerial-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-pensacola-downtown-aerial-r3-480.webp 480w, /media/blog/photos/bs-pensacola-downtown-aerial-r3-960.webp 960w, /media/blog/photos/bs-pensacola-downtown-aerial-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-pensacola-downtown-aerial-r3-480.webp",
+		"color": "rgb(88 104 152)",
+		"og": "/media/blog/bs-pensacola-downtown-aerial-r3-og.jpg"
+	},
+	"bs-emerald-coast-sunset-beach-walk-r3": {
+		"width": 4096,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-480.webp 480w, /media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-960.webp 960w, /media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-emerald-coast-sunset-beach-walk-r3-480.webp",
+		"color": "rgb(104 104 104)",
+		"og": "/media/blog/bs-emerald-coast-sunset-beach-walk-r3-og.jpg"
+	},
+	"bs-destin-harbor-pink-sunset-boats-r3": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-480.webp 480w, /media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-960.webp 960w, /media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-destin-harbor-pink-sunset-boats-r3-480.webp",
+		"color": "rgb(248 184 168)",
+		"og": "/media/blog/bs-destin-harbor-pink-sunset-boats-r3-og.jpg"
+	},
+	"bs-okaloosa-island-pier-aerial-r3": {
+		"width": 1920,
+		"height": 1080,
+		"src": "/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-480.webp 480w, /media/blog/photos/bs-okaloosa-island-pier-aerial-r3-960.webp 960w, /media/blog/photos/bs-okaloosa-island-pier-aerial-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-okaloosa-island-pier-aerial-r3-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-okaloosa-island-pier-aerial-r3-og.jpg"
+	},
+	"bs-couple-toast-sunset-table-r3": {
+		"width": 5616,
+		"height": 3744,
+		"src": "/media/blog/photos/bs-couple-toast-sunset-table-r3-960.webp",
+		"srcset": "/media/blog/photos/bs-couple-toast-sunset-table-r3-480.webp 480w, /media/blog/photos/bs-couple-toast-sunset-table-r3-960.webp 960w, /media/blog/photos/bs-couple-toast-sunset-table-r3-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-couple-toast-sunset-table-r3-480.webp",
+		"color": "rgb(248 216 200)",
+		"og": "/media/blog/bs-couple-toast-sunset-table-r3-og.jpg"
 	}
 }

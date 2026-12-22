@@ -3,7 +3,7 @@ title: "Things to Do on 30A: A Town-by-Town Guide From Destin"
 description: "Things to do on 30A, town by town: Seaside, Rosemary and Alys Beach, Grayton, WaterColor, Seagrove, plus dune lakes, state parks, the bike path and parking."
 image: bs-seaside-30a
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 status: published
 cluster: social
 cta: social
@@ -126,7 +126,7 @@ For food and drink, the Santa Rosa Beach listing includes Idyll Hounds Brewing C
 
 ## Things to do in 30A for adults
 
-If it is a grown-ups' day, build it around food and a slow walk. Start with breakfast at Black Bear Bread Co. and a gallery stop in Grayton Beach, bike to Seaside for lunch on Airstream Row, and end with dinner in Alys Beach or Rosemary Beach. For drinks, Santa Rosa Beach has a brewery and a distillery, and Alys Beach has a bottle shop and tasting room. Plan a driver or rideshare for the trip back to Destin.
+If it is a grown-ups' day, build it around food and a slow walk. Start with breakfast at Black Bear Bread Co. and a gallery stop in Grayton Beach, bike to Seaside for lunch on Airstream Row, and end with dinner in Alys Beach or Rosemary Beach. For drinks, Santa Rosa Beach has a brewery and a distillery, and Alys Beach has a bottle shop and tasting room. Plan a driver or rideshare for the trip back to Destin. If you keep driving east past Rosemary Beach, our guide to [things to do in Panama City Beach for couples](/blog/date-night-panama-city-beach/) picks up from there.
 
 If you live here, or just moved here, and want people to explore 30A with, that is why we started our [Elevate Destin events](/events/). Our socials, like [The White Social](/events/white-social-2026/) and our [New Year's Eve house party](/events/new-years-eve-2026/), are built for meeting good people along the Emerald Coast. Couples who want a quieter night in Destin can also look at [Elevate Date Nights](/date-nights/), our private retreat for two. It is not booking yet, but you can join the priority list.
 

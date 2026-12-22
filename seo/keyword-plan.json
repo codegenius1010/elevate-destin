@@ -1,7 +1,7 @@
 {
   "about": "Keyword plan for the Elevate Destin blog. One article per item; one primary keyword per article (never two posts on one keyword). scripts/blog-next.mjs picks the next item; the seo-blog skill writes it and sets status. See docs/BLOG_GUIDE.md.",
   "research": {
-    "date": "2026-12-17",
+    "date": "2026-12-22",
     "source": "DataForSEO: Google Ads search volume (12-month average), DataForSEO Labs keyword suggestions and keyword difficulty, live Google SERP checks",
     "location": "United States, English. Local Destin queries are searched almost entirely by locals and visitors, so national volume is the local demand.",
     "notes": [
@@ -599,7 +599,10 @@
       "secondaryKeywords": [
         "sunset cruise destin fl",
         "romantic sunset cruise destin",
-        "destin dinner cruise"
+        "destin dinner cruise",
+        "dinner cruise destin",
+        "dinner cruises destin fl",
+        "destin sunset dinner cruise"
       ],
       "volume": 1600,
       "kd": 8,
@@ -860,22 +863,25 @@
     },
     {
       "id": "date-night-ideas-destin",
-      "primaryKeyword": "date night ideas destin",
+      "primaryKeyword": "date night destin fl",
       "secondaryKeywords": [
         "date night destin",
-        "destin date night ideas",
-        "romantic date night destin fl"
+        "romantic things to do in destin",
+        "date night ideas destin",
+        "romantic date night destin fl",
+        "date night destin fl restaurants",
+        "destin date night ideas"
       ],
-      "volume": null,
+      "volume": 140,
       "kd": null,
-      "cpc": null,
+      "cpc": 1.05,
       "intent": "commercial",
-      "peakMonth": 2,
+      "peakMonth": 7,
       "cluster": "date-nights",
       "cta": "date-nights",
       "relevance": 3,
       "articleType": "ideas guide",
-      "angle": "Destin date night ideas grouped by mood (sunset, dinner, active, rainy night, low budget, private and special occasion), a quick-pick table and two sample evenings. The site's Destin date-night guide; /date-nights/ links to it. Volume not yet measured: Google groups 'destin date night' variants (see notes).",
+      "angle": "Hub for Destin date nights: 30+ ideas by mood (sunsets and rooftops, dinner with a view, active, shows, rainy nights, low budget, private evenings), nearby towns (30A, Fort Walton Beach, Niceville, Sandestin), links to every date-night guide. Volume measured 2026-12-22 (DataForSEO, US): date night destin fl 140 (peak 260 in July), date night destin 50, romantic things to do in destin 50, date night ideas destin 20.",
       "status": "published",
       "slug": "date-night-ideas-destin",
       "publishedAt": "2026-12-22"
@@ -886,9 +892,10 @@
       "secondaryKeywords": [
         "date night ideas pensacola",
         "romantic things to do in pensacola",
-        "pensacola date ideas"
+        "pensacola date ideas",
+        "romantic restaurants pensacola"
       ],
-      "volume": null,
+      "volume": 320,
       "kd": null,
       "cpc": null,
       "intent": "commercial",
@@ -904,24 +911,50 @@
     },
     {
       "id": "date-night-panama-city-beach",
-      "primaryKeyword": "date night panama city beach",
+      "primaryKeyword": "things to do in panama city beach for couples",
       "secondaryKeywords": [
+        "date night panama city beach",
+        "romantic restaurants panama city beach",
         "date night ideas panama city beach",
         "romantic things to do in panama city beach",
         "pcb date night"
       ],
-      "volume": null,
+      "volume": 390,
       "kd": null,
-      "cpc": null,
+      "cpc": 0.7,
       "intent": "commercial",
-      "peakMonth": 3,
+      "peakMonth": 5,
       "cluster": "date-nights",
       "cta": "date-nights",
       "relevance": 2,
       "articleType": "ideas guide",
-      "angle": "Real Panama City Beach date ideas first (piers, Schooners, Grand Lagoon dinners, Pier Park, St. Andrews), beach rules; Destin only as an optional trip. Volume not yet measured.",
+      "angle": "Real Panama City Beach date ideas first (piers, Schooners, Grand Lagoon dinners, Pier Park, St. Andrews), beach rules; Destin only as an optional trip. Volume measured 2026-12-22 (DataForSEO, US): things to do in panama city beach for couples 390, romantic restaurants panama city beach 140, date night panama city beach 110.",
       "status": "published",
       "slug": "date-night-panama-city-beach",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "id": "sunset-in-destin",
+      "primaryKeyword": "sunset in destin",
+      "secondaryKeywords": [
+        "destin sunset",
+        "sunset destin fl",
+        "destin florida sunset",
+        "best place to watch sunset in destin",
+        "destin sunset time"
+      ],
+      "volume": 1900,
+      "kd": null,
+      "cpc": null,
+      "intent": "informational",
+      "peakMonth": 7,
+      "cluster": "date-nights",
+      "cta": "date-nights",
+      "relevance": 2,
+      "articleType": "guide",
+      "angle": "Month-by-month 2027 sunset times (timeanddate.com), which way the sun sets by season, the best public spots (Henderson Beach State Park, James Lee Park, Norriego Point, Mattie Kelly Park, the harbor), watching from the water, sunset dinners, and a date-night plan. SERP 2026-12-22: calculators without spots, or spot lists without times and rules.",
+      "status": "published",
+      "slug": "sunset-in-destin",
       "publishedAt": "2026-12-22"
     }
   ],

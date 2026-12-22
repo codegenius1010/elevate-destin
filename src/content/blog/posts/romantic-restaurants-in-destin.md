@@ -3,7 +3,7 @@ title: "Romantic Restaurants in Destin, FL: Where to Book Date Night"
 description: "Romantic restaurants in Destin, FL and nearby, sorted by type: Gulf and harbor sunset views, fine dining, quieter spots, and special-occasion tables."
 image: bs-candlelit-dinner
 date: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-22
 status: published
 cluster: date-nights
 cta: date-nights
@@ -125,7 +125,7 @@ For an anniversary, a proposal or a milestone birthday, a few restaurants offer 
 
 Dinner out is half the date. For the other half, we built [a private spa evening for two](/date-nights/), Elevate Date Nights, at a private property in Destin. The [Fire & Ice Ritual](/date-nights/fire-and-ice/) is ninety minutes with a private hot tub, a cold plunge and a firepit, and the [Signature Evening](/date-nights/signature-evening/) adds more time and a charcuterie board. We do not serve dinner, so it pairs well with any restaurant on this list. Date Nights is not booking yet, but you can [join the priority list](/date-nights/book/) to hear first when it opens.
 
-For more ideas beyond dinner, see our [Destin date night ideas](/blog/date-night-ideas-destin/), our guide to [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/), or plan a whole weekend with our [romantic getaway guide](/blog/romantic-getaway-destin-florida/).
+For more ideas beyond dinner, see our [Destin date night ideas](/blog/date-night-ideas-destin/), our guide to [things to do in Destin for couples](/blog/things-to-do-in-destin-for-couples/), or plan a whole weekend with our [romantic getaway guide](/blog/romantic-getaway-destin-florida/). Want the sunset before dinner? Our [Destin sunset and dinner cruise guide](/blog/destin-sunset-cruise/) compares the boats.
 
 ## Frequently asked questions
 
