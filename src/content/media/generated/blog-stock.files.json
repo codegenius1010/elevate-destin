@@ -142,5 +142,113 @@
 		"public/media/blog/photos/bs-cafe-owner-960.webp",
 		"public/media/blog/photos/bs-cafe-owner-1440.webp",
 		"public/media/blog/bs-cafe-owner-og.jpg"
+	],
+	"bs-rosemary-beach": [
+		"public/media/blog/photos/bs-rosemary-beach-480.webp",
+		"public/media/blog/photos/bs-rosemary-beach-960.webp",
+		"public/media/blog/photos/bs-rosemary-beach-1440.webp",
+		"public/media/blog/bs-rosemary-beach-og.jpg"
+	],
+	"bs-friends-sparklers": [
+		"public/media/blog/photos/bs-friends-sparklers-480.webp",
+		"public/media/blog/photos/bs-friends-sparklers-960.webp",
+		"public/media/blog/photos/bs-friends-sparklers-1440.webp",
+		"public/media/blog/bs-friends-sparklers-og.jpg"
+	],
+	"bs-outdoor-concert": [
+		"public/media/blog/photos/bs-outdoor-concert-480.webp",
+		"public/media/blog/photos/bs-outdoor-concert-960.webp",
+		"public/media/blog/photos/bs-outdoor-concert-1440.webp",
+		"public/media/blog/bs-outdoor-concert-og.jpg"
+	],
+	"bs-mardi-gras": [
+		"public/media/blog/photos/bs-mardi-gras-480.webp",
+		"public/media/blog/photos/bs-mardi-gras-960.webp",
+		"public/media/blog/photos/bs-mardi-gras-1440.webp",
+		"public/media/blog/bs-mardi-gras-og.jpg"
+	],
+	"bs-winter-beach-walk": [
+		"public/media/blog/photos/bs-winter-beach-walk-480.webp",
+		"public/media/blog/photos/bs-winter-beach-walk-960.webp",
+		"public/media/blog/photos/bs-winter-beach-walk-1440.webp",
+		"public/media/blog/bs-winter-beach-walk-og.jpg"
+	],
+	"bs-fishing-charter": [
+		"public/media/blog/photos/bs-fishing-charter-480.webp",
+		"public/media/blog/photos/bs-fishing-charter-960.webp",
+		"public/media/blog/photos/bs-fishing-charter-1440.webp",
+		"public/media/blog/bs-fishing-charter-og.jpg"
+	],
+	"bs-rain-window": [
+		"public/media/blog/photos/bs-rain-window-480.webp",
+		"public/media/blog/photos/bs-rain-window-960.webp",
+		"public/media/blog/photos/bs-rain-window-1440.webp",
+		"public/media/blog/bs-rain-window-og.jpg"
+	],
+	"bs-pottery-date": [
+		"public/media/blog/photos/bs-pottery-date-480.webp",
+		"public/media/blog/photos/bs-pottery-date-960.webp",
+		"public/media/blog/photos/bs-pottery-date-1440.webp",
+		"public/media/blog/bs-pottery-date-og.jpg"
+	],
+	"bs-owner-paperwork": [
+		"public/media/blog/photos/bs-owner-paperwork-480.webp",
+		"public/media/blog/photos/bs-owner-paperwork-960.webp",
+		"public/media/blog/photos/bs-owner-paperwork-1440.webp",
+		"public/media/blog/bs-owner-paperwork-og.jpg"
+	],
+	"bs-contactless-payment": [
+		"public/media/blog/photos/bs-contactless-payment-480.webp",
+		"public/media/blog/photos/bs-contactless-payment-960.webp",
+		"public/media/blog/photos/bs-contactless-payment-1440.webp",
+		"public/media/blog/bs-contactless-payment-og.jpg"
+	],
+	"bs-stressed-owner": [
+		"public/media/blog/photos/bs-stressed-owner-480.webp",
+		"public/media/blog/photos/bs-stressed-owner-960.webp",
+		"public/media/blog/photos/bs-stressed-owner-1440.webp",
+		"public/media/blog/bs-stressed-owner-og.jpg"
+	],
+	"bs-web-design": [
+		"public/media/blog/photos/bs-web-design-480.webp",
+		"public/media/blog/photos/bs-web-design-960.webp",
+		"public/media/blog/photos/bs-web-design-1440.webp",
+		"public/media/blog/bs-web-design-og.jpg"
+	],
+	"bs-growth-chart": [
+		"public/media/blog/photos/bs-growth-chart-480.webp",
+		"public/media/blog/photos/bs-growth-chart-960.webp",
+		"public/media/blog/photos/bs-growth-chart-1440.webp",
+		"public/media/blog/bs-growth-chart-og.jpg"
+	],
+	"bs-five-stars": [
+		"public/media/blog/photos/bs-five-stars-480.webp",
+		"public/media/blog/photos/bs-five-stars-960.webp",
+		"public/media/blog/photos/bs-five-stars-1440.webp",
+		"public/media/blog/bs-five-stars-og.jpg"
+	],
+	"bs-map-search": [
+		"public/media/blog/photos/bs-map-search-480.webp",
+		"public/media/blog/photos/bs-map-search-960.webp",
+		"public/media/blog/photos/bs-map-search-1440.webp",
+		"public/media/blog/bs-map-search-og.jpg"
+	],
+	"bs-thumbs-down": [
+		"public/media/blog/photos/bs-thumbs-down-480.webp",
+		"public/media/blog/photos/bs-thumbs-down-960.webp",
+		"public/media/blog/photos/bs-thumbs-down-1440.webp",
+		"public/media/blog/bs-thumbs-down-og.jpg"
+	],
+	"bs-phone-map": [
+		"public/media/blog/photos/bs-phone-map-480.webp",
+		"public/media/blog/photos/bs-phone-map-960.webp",
+		"public/media/blog/photos/bs-phone-map-1440.webp",
+		"public/media/blog/bs-phone-map-og.jpg"
+	],
+	"bs-open-sign": [
+		"public/media/blog/photos/bs-open-sign-480.webp",
+		"public/media/blog/photos/bs-open-sign-960.webp",
+		"public/media/blog/photos/bs-open-sign-1440.webp",
+		"public/media/blog/bs-open-sign-og.jpg"
 	]
 }

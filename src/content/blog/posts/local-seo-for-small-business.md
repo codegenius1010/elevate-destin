@@ -1,6 +1,7 @@
 ---
 title: "Local SEO for Small Business: An Emerald Coast Guide"
 description: "Local SEO for small business, made practical: your Google Business Profile, reviews, location pages, local links and how to measure results."
+image: bs-phone-map
 date: 2026-12-17
 updated: 2026-12-17
 status: published

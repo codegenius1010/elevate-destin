@@ -1,6 +1,7 @@
 ---
 title: "How to Accept Credit Card Payments as a Small Business"
 description: "How to accept credit card payments as a small business: payment apps vs merchant accounts, card readers, online checkout, setup steps, PCI and payouts."
+image: bs-contactless-payment
 date: 2026-12-17
 updated: 2026-12-17
 status: published

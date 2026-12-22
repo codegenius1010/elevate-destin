@@ -1,6 +1,7 @@
 ---
 title: "30A Events: A Season-by-Season Calendar for 2027"
 description: "30A events by season: the songwriters festival, wine weekends, summer concerts, fall food festivals and holiday traditions, with the months they happen."
+image: bs-rosemary-beach
 date: 2026-12-17
 updated: 2026-12-17
 status: published

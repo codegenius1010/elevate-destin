@@ -1,6 +1,7 @@
 ---
 title: "Small Business Marketing Ideas, Sorted by Budget"
 description: "Small business marketing ideas sorted into free, low-cost and investment tiers, with local plays for Emerald Coast owners and a simple way to pick your first two."
+image: bs-open-sign
 date: 2026-12-17
 updated: 2026-12-17
 status: published

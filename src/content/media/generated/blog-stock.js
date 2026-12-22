@@ -215,5 +215,167 @@ export default {
 		"thumb": "/media/blog/photos/bs-cafe-owner-480.webp",
 		"color": "rgb(8 8 56)",
 		"og": "/media/blog/bs-cafe-owner-og.jpg"
+	},
+	"bs-rosemary-beach": {
+		"width": 3840,
+		"height": 2160,
+		"src": "/media/blog/photos/bs-rosemary-beach-960.webp",
+		"srcset": "/media/blog/photos/bs-rosemary-beach-480.webp 480w, /media/blog/photos/bs-rosemary-beach-960.webp 960w, /media/blog/photos/bs-rosemary-beach-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-rosemary-beach-480.webp",
+		"color": "rgb(136 184 216)",
+		"og": "/media/blog/bs-rosemary-beach-og.jpg"
+	},
+	"bs-friends-sparklers": {
+		"width": 5097,
+		"height": 3403,
+		"src": "/media/blog/photos/bs-friends-sparklers-960.webp",
+		"srcset": "/media/blog/photos/bs-friends-sparklers-480.webp 480w, /media/blog/photos/bs-friends-sparklers-960.webp 960w, /media/blog/photos/bs-friends-sparklers-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-friends-sparklers-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-friends-sparklers-og.jpg"
+	},
+	"bs-outdoor-concert": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-outdoor-concert-960.webp",
+		"srcset": "/media/blog/photos/bs-outdoor-concert-480.webp 480w, /media/blog/photos/bs-outdoor-concert-960.webp 960w, /media/blog/photos/bs-outdoor-concert-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-outdoor-concert-480.webp",
+		"color": "rgb(8 8 8)",
+		"og": "/media/blog/bs-outdoor-concert-og.jpg"
+	},
+	"bs-mardi-gras": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-mardi-gras-960.webp",
+		"srcset": "/media/blog/photos/bs-mardi-gras-480.webp 480w, /media/blog/photos/bs-mardi-gras-960.webp 960w, /media/blog/photos/bs-mardi-gras-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-mardi-gras-480.webp",
+		"color": "rgb(8 24 8)",
+		"og": "/media/blog/bs-mardi-gras-og.jpg"
+	},
+	"bs-winter-beach-walk": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-winter-beach-walk-960.webp",
+		"srcset": "/media/blog/photos/bs-winter-beach-walk-480.webp 480w, /media/blog/photos/bs-winter-beach-walk-960.webp 960w, /media/blog/photos/bs-winter-beach-walk-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-winter-beach-walk-480.webp",
+		"color": "rgb(216 200 184)",
+		"og": "/media/blog/bs-winter-beach-walk-og.jpg"
+	},
+	"bs-fishing-charter": {
+		"width": 4000,
+		"height": 2667,
+		"src": "/media/blog/photos/bs-fishing-charter-960.webp",
+		"srcset": "/media/blog/photos/bs-fishing-charter-480.webp 480w, /media/blog/photos/bs-fishing-charter-960.webp 960w, /media/blog/photos/bs-fishing-charter-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-fishing-charter-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-fishing-charter-og.jpg"
+	},
+	"bs-rain-window": {
+		"width": 5245,
+		"height": 3497,
+		"src": "/media/blog/photos/bs-rain-window-960.webp",
+		"srcset": "/media/blog/photos/bs-rain-window-480.webp 480w, /media/blog/photos/bs-rain-window-960.webp 960w, /media/blog/photos/bs-rain-window-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-rain-window-480.webp",
+		"color": "rgb(216 232 232)",
+		"og": "/media/blog/bs-rain-window-og.jpg"
+	},
+	"bs-pottery-date": {
+		"width": 5460,
+		"height": 3640,
+		"src": "/media/blog/photos/bs-pottery-date-960.webp",
+		"srcset": "/media/blog/photos/bs-pottery-date-480.webp 480w, /media/blog/photos/bs-pottery-date-960.webp 960w, /media/blog/photos/bs-pottery-date-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-pottery-date-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-pottery-date-og.jpg"
+	},
+	"bs-owner-paperwork": {
+		"width": 6720,
+		"height": 4480,
+		"src": "/media/blog/photos/bs-owner-paperwork-960.webp",
+		"srcset": "/media/blog/photos/bs-owner-paperwork-480.webp 480w, /media/blog/photos/bs-owner-paperwork-960.webp 960w, /media/blog/photos/bs-owner-paperwork-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-owner-paperwork-480.webp",
+		"color": "rgb(216 232 232)",
+		"og": "/media/blog/bs-owner-paperwork-og.jpg"
+	},
+	"bs-contactless-payment": {
+		"width": 9504,
+		"height": 6336,
+		"src": "/media/blog/photos/bs-contactless-payment-960.webp",
+		"srcset": "/media/blog/photos/bs-contactless-payment-480.webp 480w, /media/blog/photos/bs-contactless-payment-960.webp 960w, /media/blog/photos/bs-contactless-payment-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-contactless-payment-480.webp",
+		"color": "rgb(88 72 72)",
+		"og": "/media/blog/bs-contactless-payment-og.jpg"
+	},
+	"bs-stressed-owner": {
+		"width": 3936,
+		"height": 2624,
+		"src": "/media/blog/photos/bs-stressed-owner-960.webp",
+		"srcset": "/media/blog/photos/bs-stressed-owner-480.webp 480w, /media/blog/photos/bs-stressed-owner-960.webp 960w, /media/blog/photos/bs-stressed-owner-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-stressed-owner-480.webp",
+		"color": "rgb(232 104 88)",
+		"og": "/media/blog/bs-stressed-owner-og.jpg"
+	},
+	"bs-web-design": {
+		"width": 6240,
+		"height": 4160,
+		"src": "/media/blog/photos/bs-web-design-960.webp",
+		"srcset": "/media/blog/photos/bs-web-design-480.webp 480w, /media/blog/photos/bs-web-design-960.webp 960w, /media/blog/photos/bs-web-design-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-web-design-480.webp",
+		"color": "rgb(216 216 216)",
+		"og": "/media/blog/bs-web-design-og.jpg"
+	},
+	"bs-growth-chart": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-growth-chart-960.webp",
+		"srcset": "/media/blog/photos/bs-growth-chart-480.webp 480w, /media/blog/photos/bs-growth-chart-960.webp 960w, /media/blog/photos/bs-growth-chart-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-growth-chart-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-growth-chart-og.jpg"
+	},
+	"bs-five-stars": {
+		"width": 7008,
+		"height": 4672,
+		"src": "/media/blog/photos/bs-five-stars-960.webp",
+		"srcset": "/media/blog/photos/bs-five-stars-480.webp 480w, /media/blog/photos/bs-five-stars-960.webp 960w, /media/blog/photos/bs-five-stars-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-five-stars-480.webp",
+		"color": "rgb(24 40 40)",
+		"og": "/media/blog/bs-five-stars-og.jpg"
+	},
+	"bs-map-search": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-map-search-960.webp",
+		"srcset": "/media/blog/photos/bs-map-search-480.webp 480w, /media/blog/photos/bs-map-search-960.webp 960w, /media/blog/photos/bs-map-search-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-map-search-480.webp",
+		"color": "rgb(200 216 232)",
+		"og": "/media/blog/bs-map-search-og.jpg"
+	},
+	"bs-thumbs-down": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-thumbs-down-960.webp",
+		"srcset": "/media/blog/photos/bs-thumbs-down-480.webp 480w, /media/blog/photos/bs-thumbs-down-960.webp 960w, /media/blog/photos/bs-thumbs-down-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-thumbs-down-480.webp",
+		"color": "rgb(24 40 40)",
+		"og": "/media/blog/bs-thumbs-down-og.jpg"
+	},
+	"bs-phone-map": {
+		"width": 5760,
+		"height": 3840,
+		"src": "/media/blog/photos/bs-phone-map-960.webp",
+		"srcset": "/media/blog/photos/bs-phone-map-480.webp 480w, /media/blog/photos/bs-phone-map-960.webp 960w, /media/blog/photos/bs-phone-map-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-phone-map-480.webp",
+		"color": "rgb(232 232 232)",
+		"og": "/media/blog/bs-phone-map-og.jpg"
+	},
+	"bs-open-sign": {
+		"width": 6000,
+		"height": 4000,
+		"src": "/media/blog/photos/bs-open-sign-960.webp",
+		"srcset": "/media/blog/photos/bs-open-sign-480.webp 480w, /media/blog/photos/bs-open-sign-960.webp 960w, /media/blog/photos/bs-open-sign-1440.webp 1440w",
+		"thumb": "/media/blog/photos/bs-open-sign-480.webp",
+		"color": "rgb(248 248 248)",
+		"og": "/media/blog/bs-open-sign-og.jpg"
 	}
 }

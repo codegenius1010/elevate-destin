@@ -39,6 +39,26 @@ export const blogStockPhotos = [
 	{ id: 'bs-fireworks', source: 'fireworks.jpg', alt: 'Fireworks bursting over the water at night', license: envato('6281cd14-d15e-4f98-a60e-e00cf2c73ff9'), note: 'not taken in Destin; alt text stays generic' },
 	{ id: 'bs-receptionist', source: 'receptionist.jpg', alt: 'A receptionist answering the phone at a front desk', license: envato('8a2d8fcd-c762-48b5-8844-d5465646e8fc') },
 	{ id: 'bs-cafe-owner', source: 'cafe-owner-tablet.jpg', alt: 'A café owner checking a tablet behind the counter', license: envato('53e5649a-8ac7-4c18-a0a8-8fa26b50c0b5') },
+
+	// ── Second pass (2026-12-22) ──
+	{ id: 'bs-rosemary-beach', source: 'rosemary-beach.jpg', alt: 'Aerial view of Rosemary Beach on Scenic Highway 30A, with beach walkovers down to the Gulf', license: envato('c8c28fdc-8bb7-482b-b019-ffabd0c9a02c', 'stock-video'), note: 'frame from video at 7.2s; Envato title and tags name Rosemary Beach / 30A' },
+	{ id: 'bs-friends-sparklers', source: 'friends-sparklers.jpg', alt: 'Three friends laughing with sparklers on the beach', license: envato('f3988aa2-25b4-4797-be5d-3ab646dd0c51') },
+	{ id: 'bs-outdoor-concert', source: 'outdoor-concert.jpg', alt: 'A crowd watching a lit stage at an outdoor concert at night', license: envato('618fa974-d84a-4dcd-a5f3-3b1894ad38d8'), note: 'not a Destin event; alt text stays generic' },
+	{ id: 'bs-mardi-gras', source: 'mardi-gras.jpg', alt: 'A Mardi Gras mask and purple, green and gold beads', license: envato('ad647831-5dd7-4101-95b9-41830754b521') },
+	{ id: 'bs-winter-beach-walk', source: 'winter-beach-walk.jpg', alt: 'A couple in sweaters walking hand in hand on a quiet beach', license: envato('a0896297-356a-4986-99ce-8f428f942996'), note: 'not taken in Destin; alt text stays generic' },
+	{ id: 'bs-fishing-charter', source: 'fishing-charter.jpg', alt: 'A trolling rod on the back of a fishing boat heading offshore', license: envato('360950bb-e2c1-4094-9bfd-74aed9729025'), note: 'not a Destin charter; alt text stays generic' },
+	{ id: 'bs-rain-window', source: 'rain-window.jpg', alt: 'Raindrops on a window looking out at the coast', license: envato('3ac64243-34ab-4d53-98a4-634ef23d9f60') },
+	{ id: 'bs-pottery-date', source: 'pottery-date.jpg', alt: 'A couple laughing while painting pottery together', license: envato('cff51d83-0047-4415-b63f-208b314e8818') },
+	{ id: 'bs-owner-paperwork', source: 'owner-paperwork.jpg', alt: 'A small business owner reviewing statements at her desk', license: envato('8253cc4b-490b-4fae-b1dd-511fa22e095e') },
+	{ id: 'bs-contactless-payment', source: 'contactless-payment.jpg', alt: 'A customer tapping her phone to pay at a café counter', license: envato('bc50e366-a9ca-4ae9-b4fc-1f2a7231c7e4') },
+	{ id: 'bs-stressed-owner', source: 'stressed-owner.jpg', alt: 'A frustrated shop owner rubbing his eyes in front of a laptop', license: envato('40f16b0a-a7c5-4734-bf3b-35a269857da4') },
+	{ id: 'bs-web-design', source: 'web-design.jpg', alt: 'A designer working on a website layout on a laptop', license: envato('7b4b47be-77d7-4350-bd87-d8ddcaef30ec') },
+	{ id: 'bs-growth-chart', source: 'growth-chart.jpg', alt: 'A growth chart on a laptop screen', license: envato('73f5aa64-467b-4159-b2b7-22cb499294dc') },
+	{ id: 'bs-five-stars', source: 'five-stars.jpg', alt: 'Hands holding a phone showing five stars', license: envato('1ec8dc90-15d2-484f-adad-fe4eac777044') },
+	{ id: 'bs-map-search', source: 'map-search.jpg', alt: 'Someone searching a map app for a nearby restaurant', license: envato('0007a284-0369-49ff-9458-673d55c9a6c5') },
+	{ id: 'bs-thumbs-down', source: 'thumbs-down.jpg', alt: 'A man giving a thumbs down while holding his phone', license: envato('4d13bf16-5fcd-4c71-822f-fa4ca2365792') },
+	{ id: 'bs-phone-map', source: 'phone-map.jpg', alt: 'A hand holding a phone with a map open', license: envato('0be96127-2565-4890-8389-55e34142b8d8') },
+	{ id: 'bs-open-sign', source: 'open-sign.jpg', alt: 'A shop owner turning the sign on her door to Open', license: envato('3cb20307-a3c8-4187-880b-6c699606121c') },
 ].map((p) => ({ type: 'image', caption: null, credit: null, featured: false, role: ['og'], approved: true, ...p }))
 
 export default { collection: 'blog', photos: blogStockPhotos, videos: [] }

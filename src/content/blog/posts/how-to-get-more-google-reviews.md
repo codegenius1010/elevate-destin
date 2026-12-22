@@ -1,6 +1,7 @@
 ---
 title: "How to Get More Google Reviews: A Rule-Safe Guide"
 description: "How to get more Google reviews the right way: find your review link and QR code, ask at the right moment, and stay inside Google's rules and the FTC's."
+image: bs-five-stars
 date: 2026-12-17
 updated: 2026-12-17
 status: published

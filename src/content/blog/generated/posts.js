@@ -16,7 +16,7 @@ export default [
 			"events on 30a",
 			"30a events this weekend"
 		],
-		"image": null,
+		"image": "bs-rosemary-beach",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -235,7 +235,7 @@ export default [
 			"bachelorette party ideas destin",
 			"bachelorette weekend destin"
 		],
-		"image": null,
+		"image": "bs-friends-sparklers",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -691,7 +691,7 @@ export default [
 			"how to lower credit card processing fees",
 			"interchange plus vs flat rate"
 		],
-		"image": null,
+		"image": "bs-owner-paperwork",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -1402,7 +1402,7 @@ export default [
 			"annual events in destin",
 			"destin events this weekend"
 		],
-		"image": null,
+		"image": "bs-outdoor-concert",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -1639,7 +1639,7 @@ export default [
 			"reinstate google business profile",
 			"google business profile appeal"
 		],
-		"image": null,
+		"image": "bs-stressed-owner",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -1857,7 +1857,7 @@ export default [
 			"website cost for small business",
 			"web design cost"
 		],
-		"image": null,
+		"image": "bs-web-design",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -1956,7 +1956,7 @@ export default [
 			"local seo cost",
 			"seo cost for small business"
 		],
-		"image": null,
+		"image": "bs-growth-chart",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -2064,7 +2064,7 @@ export default [
 			"merchant account vs payment processor",
 			"card reader for small business"
 		],
-		"image": null,
+		"image": "bs-contactless-payment",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -2188,7 +2188,7 @@ export default [
 			"google review link",
 			"get google reviews for my business"
 		],
-		"image": null,
+		"image": "bs-five-stars",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -2298,7 +2298,7 @@ export default [
 			"google business profile tips",
 			"optimize google my business"
 		],
-		"image": null,
+		"image": "bs-map-search",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -2416,7 +2416,7 @@ export default [
 			"negative review response examples",
 			"can you remove a google review"
 		],
-		"image": null,
+		"image": "bs-thumbs-down",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -2513,7 +2513,7 @@ export default [
 			"how to rank on google maps",
 			"local search optimization"
 		],
-		"image": null,
+		"image": "bs-phone-map",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -3152,7 +3152,7 @@ export default [
 			"low cost marketing ideas for small business",
 			"marketing ideas for local business"
 		],
-		"image": null,
+		"image": "bs-open-sign",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -3759,7 +3759,7 @@ export default [
 			"destin mardi gras",
 			"february events destin"
 		],
-		"image": null,
+		"image": "bs-mardi-gras",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -3872,7 +3872,7 @@ export default [
 			"things to do in destin in winter",
 			"destin in winter"
 		],
-		"image": null,
+		"image": "bs-winter-beach-walk",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -4096,7 +4096,7 @@ export default [
 			"destin fishing rodeo",
 			"destin seafood festival"
 		],
-		"image": null,
+		"image": "bs-fishing-charter",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -4214,7 +4214,7 @@ export default [
 			"rainy day destin",
 			"indoor activities destin fl"
 		],
-		"image": null,
+		"image": "bs-rain-window",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [
@@ -4456,7 +4456,7 @@ export default [
 			"date night ideas for couples",
 			"romantic date ideas"
 		],
-		"image": null,
+		"image": "bs-pottery-date",
 		"imageAlt": null,
 		"author": "Elevate Destin",
 		"sources": [

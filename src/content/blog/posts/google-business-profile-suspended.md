@@ -2,6 +2,7 @@
 title: "Google Business Profile Suspended? How to Appeal and Recover"
 seoTitle: "Google Business Profile Suspended? How to Appeal"
 description: "Google Business Profile suspended? What suspended, disabled and restricted mean, the usual causes, how to appeal with the right evidence, and what to avoid."
+image: bs-stressed-owner
 date: 2026-12-17
 updated: 2026-12-17
 status: published

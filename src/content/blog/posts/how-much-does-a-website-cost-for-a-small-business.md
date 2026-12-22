@@ -1,6 +1,7 @@
 ---
 title: "How Much Does a Website Cost for a Small Business?"
 description: "How much does a website cost for a small business? Current builder prices, domain and payment fees, agency rates, hidden costs and how to compare quotes."
+image: bs-web-design
 date: 2026-12-17
 updated: 2026-12-17
 status: published

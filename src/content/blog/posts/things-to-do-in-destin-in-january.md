@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin in January (2027 Guide)"
 description: "Things to do in Destin in January 2027: real NOAA weather and water temps, the 30A Songwriters Festival, winter fishing, indoor picks and off-season deals."
+image: bs-winter-beach-walk
 date: 2026-12-17
 updated: 2026-12-17
 status: published

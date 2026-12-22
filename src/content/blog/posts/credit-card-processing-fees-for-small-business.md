@@ -1,6 +1,7 @@
 ---
 title: "Credit Card Processing Fees for Small Business, Explained"
 description: "Credit card processing fees for small business, explained: interchange, pricing models, statement fees, Florida surcharge rules and ways to pay less."
+image: bs-owner-paperwork
 date: 2026-12-17
 updated: 2026-12-17
 status: published

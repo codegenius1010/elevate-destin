@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin in February (2027 Guide)"
 description: "Things to do in Destin in February 2027: Mardi Gras at Baytowne Wharf, the Sandestin Gumbo Festival, NOAA weather, winter fishing and quiet-season tips."
+image: bs-mardi-gras
 date: 2026-12-17
 updated: 2026-12-17
 status: published

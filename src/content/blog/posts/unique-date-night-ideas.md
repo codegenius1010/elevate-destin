@@ -1,6 +1,7 @@
 ---
 title: "Unique Date Night Ideas: 40 Picks, Sorted by Mood"
 description: "Unique date night ideas sorted by mood: at home, outdoors, active, creative, food, seasonal, budget and splurge, plus why new experiences help couples."
+image: bs-pottery-date
 date: 2026-12-17
 updated: 2026-12-17
 status: published

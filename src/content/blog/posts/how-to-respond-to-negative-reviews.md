@@ -1,6 +1,7 @@
 ---
 title: "How to Respond to Negative Reviews: Templates and Rules"
 description: "How to respond to negative reviews calmly: a five-step reply framework, example templates, when Google will remove a review, and what never to write."
+image: bs-thumbs-down
 date: 2026-12-17
 updated: 2026-12-17
 status: published
