@@ -2,6 +2,7 @@
 title: "Couples Massage in Destin: Where to Go and What to Expect"
 seoTitle: "Couples Massage Destin: Spas, Etiquette and Tips"
 description: "Couples massage Destin guide: day spas and resort spas with side-by-side rooms, how to check a Florida license, tipping, etiquette and what to expect."
+image: bs-couples-massage
 date: 2026-12-17
 updated: 2026-12-17
 status: published

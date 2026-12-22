@@ -1,6 +1,7 @@
 ---
 title: "Things to Do in Destin for Couples: A Local Guide"
 description: "Things to do in Destin for couples, with a one-day plan and a weekend plan: quiet beaches, sunset cruises, Crab Island, kayaking and waterfront dinners."
+image: bs-couple-hands-sunset
 date: 2026-12-17
 updated: 2026-12-22
 status: published

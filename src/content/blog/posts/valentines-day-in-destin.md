@@ -1,6 +1,7 @@
 ---
 title: "Valentine’s Day in Destin: A 2027 Plan for Two"
 description: "Valentine’s Day in Destin for 2027: the SOLARIS dinner cruise, beach picnic rules, spa ideas, February weather and how to book dinner before it fills."
+image: bs-dinner-night
 date: 2026-12-17
 updated: 2026-12-22
 status: published

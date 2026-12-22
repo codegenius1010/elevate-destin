@@ -2,6 +2,7 @@
 title: "Spas in Destin: Resort, Day and Med Spas Compared"
 seoTitle: "Spas in Destin, FL: Resort and Day Spas by Area"
 description: "Spas in Destin, Miramar Beach, Sandestin and 30A, grouped by area: resort spas vs day spas vs med spas, service charges, booking tips and rainy-day ideas."
+image: bs-couples-spa
 date: 2026-12-17
 updated: 2026-12-17
 status: published

@@ -1,6 +1,7 @@
 ---
 title: "How Much Does SEO Cost? Pricing Models and Red Flags"
 description: "How much does SEO cost? Survey-based price ranges, the four pricing models, what drives cost, what a fair monthly scope includes and the red flags to avoid."
+image: bs-growth-chart
 date: 2026-12-17
 updated: 2026-12-17
 status: published

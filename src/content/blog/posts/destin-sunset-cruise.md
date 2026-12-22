@@ -1,6 +1,7 @@
 ---
 title: "Destin Sunset Cruise Guide: Types, Times and Tips"
 description: "A Destin sunset cruise guide: dolphin, dinner, pirate and private charter options, prices as of December 2026, sunset times by season and what to ask."
+image: bs-couple-boat-sunset
 date: 2026-12-17
 updated: 2026-12-17
 status: published

@@ -2,6 +2,7 @@
 title: "Romantic Getaway in Destin, Florida: A Trip Planner"
 seoTitle: "Romantic Getaway Destin Florida: Where to Stay + Plan"
 description: "Plan a romantic getaway to Destin, Florida: the best months by NOAA weather, where to stay by area, a 3-night itinerary for two, and beach safety tips."
+image: bs-couple-silhouette
 date: 2026-12-17
 updated: 2026-12-17
 status: published

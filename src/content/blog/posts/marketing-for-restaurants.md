@@ -1,6 +1,7 @@
 ---
 title: "Marketing for Restaurants: A Plan for Tourist Towns"
 description: "Marketing for restaurants in a beach town: set up your Google profile and menu, earn honest reviews, fix your website, and keep locals coming in the off-season."
+image: bs-cafe-owner
 date: 2026-12-17
 updated: 2026-12-17
 status: published

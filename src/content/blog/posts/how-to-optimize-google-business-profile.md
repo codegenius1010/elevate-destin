@@ -1,6 +1,7 @@
 ---
 title: "How to Optimize Google Business Profile: A Local Checklist"
 description: "How to optimize Google Business Profile, step by step: categories, hours, service areas, photos, posts and replies, plus Emerald Coast storm and season tips."
+image: bs-map-search
 date: 2026-12-17
 updated: 2026-12-17
 status: published

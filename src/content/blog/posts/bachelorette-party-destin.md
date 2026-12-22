@@ -2,6 +2,7 @@
 title: "Bachelorette Party in Destin: A Weekend Planner"
 seoTitle: "Bachelorette Party Destin: Itinerary, Boats and Rules"
 description: "Plan a bachelorette party in Destin: a 3-day itinerary, Crab Island boat basics, harbor dinners, nightlife, and the Florida rules your group should know."
+image: bs-friends-sparklers
 date: 2026-12-17
 updated: 2026-12-17
 status: published

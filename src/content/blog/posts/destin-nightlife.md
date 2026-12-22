@@ -1,6 +1,7 @@
 ---
 title: "Destin Nightlife: A Local Guide to Destin After Dark"
 description: "Destin nightlife by area: harbor bars, Baytowne Wharf dancing, Okaloosa Island beach nights and 30A live music, plus quieter ideas and a plan for the ride home."
+image: bs-bridge-sunset
 date: 2026-12-17
 updated: 2026-12-22
 status: published
