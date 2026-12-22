@@ -38,7 +38,7 @@ The best time to visit Destin for most people is April through May or late Septe
 
 ## Destin weather by month: the NOAA numbers
 
-We use NOAA's official numbers instead of guessing. Air temperatures and rainfall are NOAA's 1991-2020 climate normals for the Destin-Fort Walton Beach airport station (USW00053853). Water temperatures come from NOAA's Coastal Water Temperature Guide. It has no station in Destin itself, so we show the two nearest: Pensacola to the west and Panama City Beach to the east. Destin sits between them.
+We use NOAA's official numbers instead of guessing. Air temperatures and rainfall are NOAA's 1991-2020 climate normals for the Destin-Fort Walton Beach airport station (USW00053853). Water temperatures come from NOAA's [Coastal Water Temperature Guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html). It has no station in Destin itself, so we show the two nearest: Pensacola to the west and Panama City Beach to the east. Destin sits between them.
 
 | Month | Avg high (°F) | Avg low (°F) | Rain (in) | Gulf water, Pensacola (°F) | Gulf water, Panama City Beach (°F) |
 | --- | --- | --- | --- | --- | --- |
@@ -67,9 +67,9 @@ March is when Destin wakes up. Highs climb from about 71°F in March to about 84
 
 We did not find a Destin-specific spring break ordinance, but the year-round beach rules matter most in spring:
 
-- **No glass on the beach.** The City of Destin says glass is not allowed on the beach under city ordinance. Its beach page also lists pets, fires, fireworks, littering and vehicles as not allowed.
-- **No alcohol in the beach parks.** The Okaloosa County Sheriff's Office says glass containers and alcoholic beverages are prohibited in all county and City of Destin beach parks.
-- **Read the flags.** The official Destin-Fort Walton Beach tourism site explains the flag colors: yellow means moderate surf or currents, red means high surf or currents, and a double red flag means the water is closed to the public. Purple warns of dangerous marine life. Spring water can be cool and rough, so check the flag before anyone swims.
+- **No glass on the beach.** The [City of Destin](https://www.cityofdestin.com/281/Beach-Information) says glass is not allowed on the beach under city ordinance. Its beach page also lists pets, fires, fireworks, littering and vehicles as not allowed.
+- **No alcohol in the beach parks.** The [Okaloosa County Sheriff's Office](https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/) says glass containers and alcoholic beverages are prohibited in all county and City of Destin beach parks.
+- **Read the flags.** The [official Destin-Fort Walton Beach tourism site](https://www.destinfwb.com/explore/beaches/beach-flags-and-safety/) explains the flag colors: yellow means moderate surf or currents, red means high surf or currents, and a double red flag means the water is closed to the public. Purple warns of dangerous marine life. Spring water can be cool and rough, so check the flag before anyone swims.
 
 April and May are the sweet spot of spring. The spring break rush has passed, the water is warm enough for most swimmers by May, and May is the second-driest month of the year.
 
@@ -79,11 +79,11 @@ Summer is Destin's high season. School is out, the beaches and the harbor are at
 
 If summer is your only window, plan around it: beach early in the morning or late in the afternoon, book dinners and charters ahead, and keep an indoor backup for stormy afternoons. Our guide to [things to do in Destin when it rains](/blog/things-to-do-in-destin-when-it-rains/) has ideas for those hours.
 
-Summer also has its own events. The Emerald Coast Blue Marlin Classic, a big-game fishing tournament at Baytowne Marina in Sandestin, is listed for June 16-20, 2027.
+Summer also has its own events. The [Emerald Coast Blue Marlin Classic](https://www.sandestin.com/things-to-do/events/emerald-coast-blue-marlin-classic), a big-game fishing tournament at Baytowne Marina in Sandestin, is listed for June 16-20, 2027.
 
 ## Hurricane season: June 1 to November 30
 
-The National Weather Service says the Atlantic hurricane season runs from June 1 to November 30 each year. That covers all of summer and the whole fall shoulder season. You should plan for the chance of a storm:
+The [National Weather Service](https://www.weather.gov/safety/hurricane) says the Atlantic hurricane season runs from June 1 to November 30 each year. That covers all of summer and the whole fall shoulder season. You should plan for the chance of a storm:
 
 - Book refundable or flexible rates where you can, and read your rental's cancellation policy.
 - Consider travel insurance, and check what it covers for named storms.
@@ -98,8 +98,8 @@ Ask locals when to go to Destin and many will say October. Once school is back i
 
 Fall is also when Destin celebrates its fishing roots:
 
-- **The Destin Seafood Festival** runs on the Destin Harbor Boardwalk. The 2026 festival was September 25-27.
-- **The Destin Fishing Rodeo** runs October 1-31 every year. It started in May 1948 and was later moved to October to stretch the tourist season by a month.
+- **The [Destin Seafood Festival](https://www.destinseafoodfest.com/)** runs on the Destin Harbor Boardwalk. The 2026 festival was September 25-27.
+- **The [Destin Fishing Rodeo](https://destinfishingrodeo.org/?p=45)** runs October 1-31 every year. It started in May 1948 and was later moved to October to stretch the tourist season by a month.
 
 November cools off, with highs around 72°F and water in the high 60s to around 70°F. It is a good month for walks, golf and quiet dinners, though most people stop swimming. Remember that hurricane season lasts until November 30.
 
@@ -124,7 +124,7 @@ If you want warm water and lower rates, the best compromise is usually late Apri
 ## Best time to visit Destin for...
 
 - **Beaches and swimming:** May through October, when the Gulf averages the upper 70s or warmer. For warm water with smaller crowds, aim for May, September or early October.
-- **Fishing:** Any month, since Destin is a fishing town. October brings the month-long Destin Fishing Rodeo, and June has the Blue Marlin Classic. Seasons and limits vary by species, so check the Florida Fish and Wildlife Conservation Commission's saltwater rules before you keep a fish.
+- **Fishing:** Any month, since Destin is a fishing town. October brings the month-long Destin Fishing Rodeo, and June has the Blue Marlin Classic. Seasons and limits vary by species, so check the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/fishing/saltwater/recreational/)'s saltwater rules before you keep a fish.
 - **Deals:** November through February, outside the holiday weeks. You trade swimming for quiet beaches and mild days.
 - **Events:** September and October for seafood and fishing, December for holiday lights and parades. Our [month-by-month guide to events in Destin](/blog/events-in-destin/) covers the full year, and you can see what our community is planning on our [upcoming events](/events/) page.
 - **Couples:** April, May and October, when evenings are warm, the beaches are calmer and dinner reservations are easier to get. Our [romantic getaway in Destin](/blog/romantic-getaway-destin-florida/) planner has an itinerary for two, and [Elevate Date Nights](/date-nights/), our private retreat for couples in Destin, is not booking yet but has a priority list you can join.

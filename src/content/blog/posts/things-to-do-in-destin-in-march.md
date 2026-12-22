@@ -53,7 +53,7 @@ March is when the air warms up faster than the water. NOAA's official 1991-2020 
 
 That is about five degrees warmer than February. In practice, early March can still feel like winter after a cold front, and late March often feels like spring. Pack shorts and a sweatshirt, and a rain jacket for the evening.
 
-The Gulf is the catch. NOAA's Coastal Water Temperature Guide has no station in Destin, but it lists a March average of 65.4°F at Pensacola to the west and 64.8°F at Panama City Beach to the east. Destin sits between them, so expect water in the mid-60s. Wading, shelling and paddleboarding on a calm day are pleasant; a long swim is bracing for most people. By April, the same NOAA table shows averages of 71.9°F at Pensacola and 70.3°F at Panama City Beach.
+The Gulf is the catch. NOAA's [Coastal Water Temperature Guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html) has no station in Destin, but it lists a March average of 65.4°F at Pensacola to the west and 64.8°F at Panama City Beach to the east. Destin sits between them, so expect water in the mid-60s. Wading, shelling and paddleboarding on a calm day are pleasant; a long swim is bracing for most people. By April, the same NOAA table shows averages of 71.9°F at Pensacola and 70.3°F at Panama City Beach.
 
 For how March compares with the rest of the year, see our [best time to visit Destin](/blog/best-time-to-visit-destin/) guide. This post sticks to what to do once you are here.
 
@@ -74,24 +74,24 @@ The concert lineup was still listed as "coming soon" when we checked. For our ow
 
 St. Patrick's Day 2027 falls on a Wednesday, which makes for a midweek celebration rather than a big weekend.
 
-**St. Patrick's Day at Baytowne, Wednesday, March 17, 6-9 PM.** Sandestin lists a St. Patrick's Day celebration at The Village of Baytowne Wharf in Miramar Beach with live music, festive decor, Irish-themed fun, food and family-friendly activities. The listing hints at a "pot o' gold" with details still to come. It lines up with that week's free Wednesday concert, and Sandestin suggests a stroll along the boardwalk to watch the sunset.
+**[St. Patrick's Day at Baytowne](https://www.sandestin.com/things-to-do/events/st-patricks-day-at-baytowne), Wednesday, March 17, 6-9 PM.** Sandestin lists a St. Patrick's Day celebration at The Village of Baytowne Wharf in Miramar Beach with live music, festive decor, Irish-themed fun, food and family-friendly activities. The listing hints at a "pot o' gold" with details still to come. It lines up with that week's free Wednesday concert, and Sandestin suggests a stroll along the boardwalk to watch the sunset.
 
 **HarborWalk Village on the Destin Harbor.** HarborWalk has hosted a family St. Patrick's street fair in past years. In 2025 it ran on March 17 from 1 to 4 PM, with Irish dance from the Carpenter Academy of Irish Dance, strolling bagpipers, kids' crafts and a leprechaun treasure hunt. We have not found a 2027 date yet, so treat it as "usually in March" and watch HarborWalk's own channels.
 
-If you are celebrating with a group, the night after St. Patrick's Day is Bubbly Baytowne: on Thursday, March 18, from 5 to 10 PM, guests 21 and up can sip a pour of bubbly in the Village shops while they browse. It is free, and the Village stays open to the public.
+If you are celebrating with a group, the night after St. Patrick's Day is [Bubbly Baytowne](https://www.sandestin.com/things-to-do/events/bubbly-baytowne-6): on Thursday, March 18, from 5 to 10 PM, guests 21 and up can sip a pour of bubbly in the Village shops while they browse. It is free, and the Village stays open to the public.
 
 ## Destin spring break: crowds and beach rules
 
 Spring break spreads across March as different schools and colleges take their week off, so some weeks are calm and others are packed. On the busy weeks, expect fuller restaurants, longer waits at popular spots, more traffic on Highway 98 and harder parking at beach accesses. Go early in the day for the beach, book dinner ahead, and save Harbor and Baytowne evenings for weeknights when you can.
 
-The rules that matter most in spring are the year-round ones. We did not find a separate Destin spring break ordinance. The Okaloosa County Sheriff's Office lists these "don'ts" for county beaches:
+The rules that matter most in spring are the year-round ones. We did not find a separate Destin spring break ordinance. The [Okaloosa County Sheriff's Office](https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/) lists these "don'ts" for county beaches:
 
 - **No glass** on the beach, and alcoholic beverages are prohibited in all county and City of Destin beach parks.
 - **No animals, no fires and no vehicles** on the beach (beach cleaning machines, approved beach services and emergency vehicles excepted).
 - **Heed the warning flags.** A red flag means conditions are dangerous; yellow means enter the water with caution.
 - **No boating near the beach.** Motorboats, including jet skis, must stay at least 700 feet from the Gulf shoreline.
 
-The City of Destin adds that pets, fires, fireworks, glass, littering and vehicles are not allowed on its beaches, that beach trails must stay clear, and that items left overnight at beach trails are removed. Take everything you brought home with you.
+The [City of Destin](https://www.cityofdestin.com/281/Beach-Information) adds that pets, fires, fireworks, glass, littering and vehicles are not allowed on its beaches, that beach trails must stay clear, and that items left overnight at beach trails are removed. Take everything you brought home with you.
 
 Warmer days also bring the boats out. If a sandbar day is on your list, read our [Crab Island guide](/blog/crab-island-destin/) first: the water there is still cool in March, so pick a warm, calm afternoon.
 
@@ -100,9 +100,9 @@ Warmer days also bring the boats out. If a sandbar day is on your list, read our
 March is a good month for families who want the beach without the summer heat. Our picks:
 
 1. **Henderson Beach State Park.** The 200-acre park in Destin has about a mile of shoreline, a three-quarter-mile pet-friendly nature trail through the dunes and a paved road about a mile long for an easy bike ride. It also has 60 campsites for tents and RVs. A March afternoon here is about as good as the beach gets before the water warms up.
-2. **Emerald Coast Science Center.** This hands-on science museum in Fort Walton Beach has interactive exhibits and programs for ages 2 and up. Its posted hours vary by season, so call before you go.
-3. **Destin History and Fishing Museum.** A good stop on a cool or windy day, open Tuesday through Saturday, 10 AM to 4 PM. As the name says, it is about Destin's history and its fishing life, a good primer before you head to the docks.
-4. **The Wednesday concerts at Baytowne.** Free, outdoors, and early enough for younger kids.
+2. **[Emerald Coast Science Center](https://ecscience.org/admission-info).** This hands-on science museum in Fort Walton Beach has interactive exhibits and programs for ages 2 and up. Its posted hours vary by season, so call before you go.
+3. **[Destin History and Fishing Museum](https://www.destinhistoryandfishingmuseum.org/).** A good stop on a cool or windy day, open Tuesday through Saturday, 10 AM to 4 PM. As the name says, it is about Destin's history and its fishing life, a good primer before you head to the docks.
+4. **The [Wednesday concerts at Baytowne](https://www.sandestin.com/things-to-do/events/wednesday-concert-series-at-baytowne).** Free, outdoors, and early enough for younger kids.
 
 For a gray day, our [things to do in Destin when it rains](/blog/things-to-do-in-destin-when-it-rains/) list has more indoor ideas.
 
@@ -114,7 +114,7 @@ For couples and friend groups, March has a lot going for it: comfortable evening
 - **Sunset at Baytowne.** Pair a boardwalk stroll at sunset with dinner in the Village, then stay for the free Wednesday concert.
 - **Saturday morning market.** The Grand Boulevard Farmers Market runs every Saturday from 9 AM to 1 PM, a slow start before an afternoon on the beach.
 - **Plan a group weekend.** March weather suits a celebration trip. Our [bachelorette party in Destin](/blog/bachelorette-party-destin/) guide covers planning for a group.
-- **Look ahead to early April.** The 40th Annual Sandestin Wine Festival is set for April 8-11, 2027 at Baytowne Wharf, with Grand Tasting sessions on April 9 and 10 for guests 21 and older.
+- **Look ahead to early April.** The [40th Annual Sandestin Wine Festival](https://www.sandestin.com/things-to-do/events/40th-annual-sandestin-wine-festival) is set for April 8-11, 2027 at Baytowne Wharf, with Grand Tasting sessions on April 9 and 10 for guests 21 and older.
 
 Elevate Social hosts social nights, themed parties and networking gatherings for locals and visitors. We will post any spring dates on our [events page](/events/) as soon as they are set.
 
@@ -122,10 +122,10 @@ Elevate Social hosts social nights, themed parties and networking gatherings for
 
 March is when spring fishing starts to pick up, and a couple of Gulf rules change this month. All of these come from the Florida Fish and Wildlife Conservation Commission (FWC) for Gulf state waters:
 
-- **Gray triggerfish reopen on March 1.** FWC lists the Gulf state waters season as March 1 through May 31 and again August 1 through December 31, with a 15-inch fork length minimum and a bag limit of one per person per day. Federal waters follow the same seasons but can close early.
-- **Sheepshead are open year-round,** with a 12-inch minimum and a bag limit of eight per person. In March and April, a 50-fish vessel limit per trip applies.
-- **Cobia** have a 36-inch fork length minimum and a limit of one per person or two per vessel, whichever is less.
-- **You need a license** unless you are exempt. FWC requires a Florida saltwater fishing license to take saltwater fish. Nonresidents can buy a 3-day license for $17, a 7-day license for $30 or an annual license for $47. If you book a charter, ask whether your trip covers licensing.
+- **[Gray triggerfish](https://myfwc.com/fishing/saltwater/recreational/triggerfish/) reopen on March 1.** FWC lists the Gulf state waters season as March 1 through May 31 and again August 1 through December 31, with a 15-inch fork length minimum and a bag limit of one per person per day. Federal waters follow the same seasons but can close early.
+- **[Sheepshead](https://myfwc.com/fishing/saltwater/recreational/sheepshead/) are open year-round,** with a 12-inch minimum and a bag limit of eight per person. In March and April, a 50-fish vessel limit per trip applies.
+- **[Cobia](https://myfwc.com/fishing/saltwater/recreational/cobia/)** have a 36-inch fork length minimum and a limit of one per person or two per vessel, whichever is less.
+- **You need a license** unless you are exempt. FWC requires a [Florida saltwater fishing license](https://myfwc.com/license/recreational/saltwater-fishing/) to take saltwater fish. Nonresidents can buy a 3-day license for $17, a 7-day license for $30 or an annual license for $47. If you book a charter, ask whether your trip covers licensing.
 
 Seasons and limits change, so check FWC's current rules for every species before you keep it. And dress for the boat: a 70-degree day feels a lot colder on open water.
 

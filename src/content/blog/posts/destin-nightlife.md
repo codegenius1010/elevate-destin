@@ -47,7 +47,7 @@ related:
   - bachelorette-party-destin
 ---
 
-Destin nightlife is not one strip. It is four different nights out, and which one you get depends on where you park. The Destin Harbor and HarborWalk Village are the loudest and latest, with bars that stay open into the small hours. The Village of Baytowne Wharf in Sandestin is the dressed-up option, with a dance club, a lagoon and a calendar of free concerts. Okaloosa Island is the beach-bar night, casual and close to the sand. And 30A is the slow night: live music, a sunset drink, and home at a reasonable hour.
+Destin nightlife is not one strip. It is four different nights out, and which one you get depends on where you park. The Destin Harbor and [HarborWalk Village](https://www.emeraldgrande.com/harborwalk-village/) are the loudest and latest, with bars that stay open into the small hours. [The Village of Baytowne Wharf](https://baytownewharf.com/) in Sandestin is the dressed-up option, with a dance club, a lagoon and a calendar of free concerts. Okaloosa Island is the beach-bar night, casual and close to the sand. And 30A is the slow night: live music, a sunset drink, and home at a reasonable hour.
 
 Below we walk through each area: what is there after dark, which spots suit which kind of evening, and the practical details that decide whether your night goes well. Hours, lineups and seasons change often along the Emerald Coast, so treat every time here as a starting point and check the venue's own page before you go.
 
@@ -70,23 +70,23 @@ When people search for Destin bars, most of what they find sits along Harbor Bou
 
 A few harbor spots worth knowing:
 
-- **Coyote Ugly Saloon** (100 Harbor Boulevard) is the late-night option. Its own page lists hours of 7 PM to 4 AM on Sunday and Wednesday through Saturday, with Monday and Tuesday marked closed, and live DJs on Friday and Saturday nights. Expect dancing, on the floor and on the bar.
-- **AJ's Seafood & Oyster Bar** (116 Harbor Boulevard) started as a local hangout for fresh oysters and cold beer and now advertises live music nightly. It is a good first stop: dinner and a band with a harbor view, then decide where the night goes.
+- **[Coyote Ugly Saloon](https://www.coyoteuglysaloon.com/destin/)** (100 Harbor Boulevard) is the late-night option. Its own page lists hours of 7 PM to 4 AM on Sunday and Wednesday through Saturday, with Monday and Tuesday marked closed, and live DJs on Friday and Saturday nights. Expect dancing, on the floor and on the bar.
+- **[AJ's Seafood & Oyster Bar](https://www.ajsdestin.com/)** (116 Harbor Boulevard) started as a local hangout for fresh oysters and cold beer and now advertises live music nightly. It is a good first stop: dinner and a band with a harbor view, then decide where the night goes.
 - **The Boathouse Oyster Bar** (288 Harbor Boulevard) is listed by the official tourism site as having live music and cold drinks every night, on the water in the heart of Destin. It is the more casual, oyster-shack end of the harbor.
 
-If you want the harbor without the bar crowd, take it in from the water. The Southern Star, based at HarborWalk Village, runs a 1.5-hour Sunset Dolphin Cruise, listed at $29 to $39 on its site when we checked. Book ahead in summer.
+If you want the harbor without the bar crowd, take it in from the water. [The Southern Star](https://www.southernstardolphincruise.com/), based at HarborWalk Village, runs a 1.5-hour Sunset Dolphin Cruise, listed at $29 to $39 on its site when we checked. Book ahead in summer.
 
-**Beyond the harbor.** Two Destin venues are worth knowing even though they are not on Harbor Boulevard. **Club LA** (34876 Emerald Coast Parkway) is a concert venue with a calendar of touring rock acts and tribute bands, doors usually around 7 PM, and shows listed for ages 16 and up. **Magic Destin**, at The Palms Destin Resort on Indian Bayou Trail, bills itself as magic, illusions and comedy in a small room with limited seating, built for all ages. Both are good answers to "things to do in Destin at night" when you want a show instead of a bar.
+**Beyond the harbor.** Two Destin venues are worth knowing even though they are not on Harbor Boulevard. **[Club LA](https://www.rockdestin.com/)** (34876 Emerald Coast Parkway) is a concert venue with a calendar of touring rock acts and tribute bands, doors usually around 7 PM, and shows listed for ages 16 and up. **[Magic Destin](https://www.magicdestin.com/)**, at The Palms Destin Resort on Indian Bayou Trail, bills itself as magic, illusions and comedy in a small room with limited seating, built for all ages. Both are good answers to "things to do in Destin at night" when you want a show instead of a bar.
 
 ## Baytowne Wharf in Sandestin: dancing, concerts and a lagoon
 
 The Village of Baytowne Wharf is a walkable village of shops, restaurants, galleries and nightlife on Choctawhatchee Bay in Sandestin, Miramar Beach, east of Destin. It is a good choice for groups with different plans: some can dance, some can sit by the water with a drink, and everyone can find each other later.
 
-- **The Village Door** (136 Fisherman's Cove) is a restaurant by day and a club at night. Its site lists the restaurant from 11 AM to 10 PM daily with live music listed every night of the week, and **The Village Door Club** on Friday and Saturday from 8:30 PM to 2 AM, with a DJ and a live band. That makes it one of the clearest late-night dancing options east of Destin.
-- **Hotel Effie Sandestin** (1 Grand Sandestin Boulevard) has **The Lobby Bar**, open 3 PM to 11 PM daily for drinks and shareable small plates, and the **Ara Rooftop Pool & Lounge**, with poolside DJs. The rooftop runs limited hours on select dates, so check before you go.
+- **[The Village Door](https://thevillagedoor.com/)** (136 Fisherman's Cove) is a restaurant by day and a club at night. Its site lists the restaurant from 11 AM to 10 PM daily with live music listed every night of the week, and **The Village Door Club** on Friday and Saturday from 8:30 PM to 2 AM, with a DJ and a live band. That makes it one of the clearest late-night dancing options east of Destin.
+- **[Hotel Effie Sandestin](https://www.hoteleffie.com/dining/)** (1 Grand Sandestin Boulevard) has **The Lobby Bar**, open 3 PM to 11 PM daily for drinks and shareable small plates, and the **Ara Rooftop Pool & Lounge**, with poolside DJs. The rooftop runs limited hours on select dates, so check before you go.
 - **Wednesday Night Concerts** return in the spring. Sandestin lists them at Baytowne Wharf on Wednesdays from 7 to 9 PM through March and April 2027.
 
-One rule to know if you have teenagers with you: for its New Year's Eve countdown, Baytowne posted that guests under 21 must be with a parent or legal guardian after 10 PM. Check the event page for any big night you plan to attend.
+One rule to know if you have teenagers with you: for its [New Year's Eve countdown](https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown), Baytowne posted that guests under 21 must be with a parent or legal guardian after 10 PM. Check the event page for any big night you plan to attend.
 
 ## Okaloosa Island: beach bars and summer nights
 
@@ -101,9 +101,9 @@ This is the area we would pick for a mixed group of adults and kids, or for anyo
 Along Scenic Highway 30A, nightlife means dinner with a band and a sunset drink, not dancing until close. For a night out, two spots stand out:
 
 - **The Red Bar** (70 Hotz Avenue, Santa Rosa Beach) is what the South Walton tourism office calls a South Walton staple: a restaurant with a funky, eclectic feel and live music. Check its calendar for the night you want.
-- **Bud & Alley's** in Seaside (2236 East County Road 30-A) has a **Roof Deck Bar** open daily until 10 PM, and the restaurant itself talks up its sunset seating. Book ahead for weekend evenings.
+- **[Bud & Alley's](https://www.budandalleys.com/)** in Seaside (2236 East County Road 30-A) has a **Roof Deck Bar** open daily until 10 PM, and the restaurant itself talks up its sunset seating. Book ahead for weekend evenings.
 
-In winter, Seaside's **Sounds of Seaside** brings local musicians to the Seaside Amphitheater on Wednesday afternoons from 4 to 6 PM through December 2026. It ends before dark, which makes it a good start to an evening rather than the evening itself.
+In winter, Seaside's **[Sounds of Seaside](https://seasidefl.com/events)** brings local musicians to the Seaside Amphitheater on Wednesday afternoons from 4 to 6 PM through December 2026. It ends before dark, which makes it a good start to an evening rather than the evening itself.
 
 ## Things to do in Destin at night (beyond the bars)
 
@@ -112,13 +112,13 @@ Not every night out needs a bar. If you want to stay up late without a drink in 
 **On the water**
 
 - **Watch the sunset from a boat.** A sunset cruise from the harbor or Baytowne Marina is the easiest way to see Destin at dusk without fighting for a table. Our [sunset cruise guide](/blog/destin-sunset-cruise/) compares the options.
-- **Kayak in the dark.** Get Up and Go Kayaking, which launches in Mary Esther west of Destin, runs a guided Glow Tour of about 90 minutes in clear kayaks, with lights that show the water below.
+- **Kayak in the dark.** [Get Up and Go Kayaking](https://getupandgokayaking.com/locations/destin/), which launches in Mary Esther west of Destin, runs a guided Glow Tour of about 90 minutes in clear kayaks, with lights that show the water below.
 
 **Shows and games**
 
-- **Catch a show.** Magic Destin and the concert calendar at Club LA are both evenings where the entertainment is the point. A little farther, the Mattie Kelly Arts Center in Niceville hosts touring shows and the Northwest Florida Symphony Orchestra.
-- **Play.** The Track on Highway 98 has two 18-hole mini golf courses, go-karts and an arcade. Escapology in Miramar Beach runs private 60-minute escape rooms. Book escape rooms ahead on weekends.
-- **See a movie.** Destin Commons has an IMAX theater, and it is the reliable rainy-night answer.
+- **Catch a show.** Magic Destin and the concert calendar at Club LA are both evenings where the entertainment is the point. A little farther, the [Mattie Kelly Arts Center](https://www.mattiekellyartscenter.org/) in Niceville hosts touring shows and the Northwest Florida Symphony Orchestra.
+- **Play.** [The Track](https://funatthetrack.com/pages/destin-location) on Highway 98 has two 18-hole mini golf courses, go-karts and an arcade. [Escapology](https://www.escapology.com/destin-fl/) in Miramar Beach runs private 60-minute escape rooms. Book escape rooms ahead on weekends.
+- **See a movie.** [Destin Commons](https://destincommons.com/enjoy-entertainment/experiences/) has an IMAX theater, and it is the reliable rainy-night answer.
 
 **Low-key evenings**
 

@@ -40,7 +40,7 @@ An AI receptionist listens to what the caller says, works out what they want, an
 | Human answering service | Live operators answer, take messages, sometimes book | Costs more per call; operators know only what you have told them |
 | AI receptionist | Converses, answers questions from your information, books, takes details, transfers | Can misunderstand or answer wrongly; needs good setup and a clear handoff |
 
-Some vendors blend the last two. Smith.ai, for example, describes AI-first, hybrid and human-first plans on its site, with the AI handing complex calls to its live agents. If you want a person on the line for the calls that matter most, that hybrid model is worth a look.
+Some vendors blend the last two. [Smith.ai](https://smith.ai/), for example, describes AI-first, hybrid and human-first plans on its site, with the AI handing complex calls to its live agents. If you want a person on the line for the calls that matter most, that hybrid model is worth a look.
 
 ## What an AI receptionist handles well
 
@@ -49,7 +49,7 @@ The best use cases are calls that are frequent, predictable and time-sensitive:
 - **After-hours calls.** Evenings, weekends and holidays, when nobody is at the desk.
 - **Overflow.** When your line is busy or the team is with customers, the AI picks up instead of a voicemail box.
 - **Frequently asked questions.** Hours, service area, parking, what to bring, whether you take a certain insurance or card. The same ten questions answered the same way every time.
-- **Booking and rescheduling.** Many products connect to calendars. Zoom, for example, lists booking through Zoom Scheduler, Google, Microsoft and Calendly calendars.
+- **Booking and rescheduling.** Many products connect to calendars. [Zoom](https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/), for example, lists booking through Zoom Scheduler, Google, Microsoft and Calendly calendars.
 - **Lead capture.** Name, number, what they need, and how urgent it is, sent to you as a summary or written into your CRM.
 
 For a home service company, a salon, a dental or medical office, or a busy restaurant on the Emerald Coast, those calls often arrive exactly when everyone's hands are full.
@@ -71,13 +71,13 @@ AI receptionists are good, not perfect. Plan around three limits.
 
 ## How to set up an AI receptionist
 
-Every product is different, but the steps are similar. GoTo's setup guide for its AI receptionist, for example, walks through creating knowledge base articles, choosing a voice and language, defining the conversation flow (greeting, answering questions, collecting information, transferring), and adding the receptionist to the phone system's dial plan. A practical order:
+Every product is different, but the steps are similar. [GoTo's setup guide for its AI receptionist](https://support.goto.com/connect/help/set-up-and-use-ai-receptionist), for example, walks through creating knowledge base articles, choosing a voice and language, defining the conversation flow (greeting, answering questions, collecting information, transferring), and adding the receptionist to the phone system's dial plan. A practical order:
 
 1. **Pick the job.** After-hours only, overflow only, or every call. Start small: after-hours and overflow are the lowest-risk places to begin.
 2. **Write the knowledge.** Hours, services, service area, policies, booking rules, and the answers to your real top questions. Write what it must never say, too.
 3. **Set the handoff rules** from the section above, including an emergency path if your business has one.
 4. **Connect your tools.** Calendar, CRM, and where summaries and messages should go (email, text, your team inbox).
-5. **Route the calls.** Many products work with your existing number through call forwarding, so your Google Business Profile, website and ads keep the same number. Carriers offer forwarding for unanswered calls; Verizon, for example, documents dialing *71 plus the 10-digit number on a mobile phone to forward only the calls you don't answer.
+5. **Route the calls.** Many products work with your existing number through call forwarding, so your Google Business Profile, website and ads keep the same number. Carriers offer forwarding for unanswered calls; [Verizon](https://www.verizon.com/support/call-forwarding-faqs/), for example, documents dialing *71 plus the 10-digit number on a mobile phone to forward only the calls you don't answer.
 6. **Test it hard.** Call it yourself. Try accents, background noise, odd requests, a caller who wants a person, and a caller who is upset.
 7. **Review weekly at first.** Read transcripts, fix wrong answers in the knowledge base, and adjust what transfers.
 
@@ -85,9 +85,9 @@ Every product is different, but the steps are similar. GoTo's setup guide for it
 
 Most AI receptionists record or transcribe calls. That raises a legal question you should settle before you switch it on.
 
-**Florida requires every party's consent to record.** Florida Statutes section 934.03 makes it unlawful to intercept a wire, oral or electronic communication unless an exception applies, and one key exception is when "all of the parties to the communication have given prior consent." That is why Florida is often called an all-party (or two-party) consent state, and violations can carry serious penalties. In practice, many businesses play a clear notice at the start of the call, such as "This call may be recorded and transcribed," and many AI receptionist products let you add one. Ask your vendor how its notice works, and check with your attorney about whether your notice and setup meet the statute, especially if you take calls from other states.
+**Florida requires every party's consent to record.** [Florida Statutes section 934.03](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0934/Sections/0934.03.html) makes it unlawful to intercept a wire, oral or electronic communication unless an exception applies, and one key exception is when "all of the parties to the communication have given prior consent." That is why Florida is often called an all-party (or two-party) consent state, and violations can carry serious penalties. In practice, many businesses play a clear notice at the start of the call, such as "This call may be recorded and transcribed," and many AI receptionist products let you add one. Ask your vendor how its notice works, and check with your attorney about whether your notice and setup meet the statute, especially if you take calls from other states.
 
-**The FCC's 2024 AI voice ruling is about outbound calls.** In February 2024, the Federal Communications Commission issued a declaratory ruling that AI-generated voices count as "artificial" voices under the Telephone Consumer Protection Act. As law firms Orrick and Cooley explained at the time, that means calls placed to consumers using AI voices are subject to the TCPA's consent requirements, the same as prerecorded robocalls. The ruling did not ban the technology.
+**The FCC's 2024 AI voice ruling is about outbound calls.** In February 2024, the Federal Communications Commission issued a declaratory ruling that AI-generated voices count as "artificial" voices under the Telephone Consumer Protection Act. As law firms [Orrick](https://www.orrick.com/insights/2024/02/Did-the-FCC-Really-Ban-AI-Generated-Voice-Calls-No-But-Restrictions-Apply) and [Cooley](https://www.cooley.com/news/insight/2024/2024-02-15-fcc-ai-generated-robocalls-illegal-under-the-tcpa) explained at the time, that means calls placed to consumers using AI voices are subject to the TCPA's consent requirements, the same as prerecorded robocalls. The ruling did not ban the technology.
 
 The distinction that matters for a receptionist: when a customer calls you and your AI answers, your business is not placing a call. The ruling's focus is calls you make. If your AI tool also calls people back, sends reminder calls or runs outbound campaigns, those calls fall into TCPA territory, and consent rules can differ for marketing and non-marketing calls. Texting has its own rules too, which we cover in our guide to [missed call text back](/blog/missed-call-text-back/). This is general information, not legal advice: check with your attorney before you launch any outbound calling or texting.
 

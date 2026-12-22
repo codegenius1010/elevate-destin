@@ -43,7 +43,7 @@ related:
   - things-to-do-on-30a
 ---
 
-The best free things to do in Destin are the ones the town was built on: the Gulf beaches, the harbor full of charter boats, and the bayou parks behind them. The catch is parking. The beach itself costs nothing, but several of the closest lots do, so the real trick to a free day in Destin is knowing where you can leave the car. Below is our list, checked against the City of Destin, Okaloosa County, the state and each attraction's own site as of December 17, 2026, with a plain note on what costs money.
+The best free things to do in Destin are the ones the town was built on: the Gulf beaches, the harbor full of charter boats, and the bayou parks behind them. The catch is parking. The beach itself costs nothing, but several of the closest lots do, so the real trick to a free day in Destin is knowing where you can leave the car. Below is our list, checked against the [City of Destin](https://www.cityofdestin.com/281/Beach-Information), Okaloosa County, the state and each attraction's own site as of December 17, 2026, with a plain note on what costs money.
 
 Fees and schedules change, so check the signs at the lot before you go.
 
@@ -67,7 +67,7 @@ Destin's beaches are public, and the City of Destin lists its public beach parks
 
 **Tarpon Beach Gulf Front Park: free parking.** The newest option is also the best one for a free beach day. Okaloosa County and the City of Destin opened Tarpon Beach Gulf Front Park at 3310 Scenic Highway 98 on July 15, 2026. It adds 340 feet of beachfront access, bathrooms, four pavilions and free parking: 49 standard spaces, 3 ADA-accessible spaces and 29 spaces for low-speed vehicles. With that few spaces, arrive early on summer weekends.
 
-**James Lee Park.** On the east side of town, near the Walton County line, Okaloosa County's James Lee Park at 3510 Scenic Highway 98 offers swimming, fishing, several pavilions, restrooms and a beachfront with multiple access points. The county lists 170 parking spaces, six accessible spaces and a few golf cart-only spaces. The county's page does not list a parking fee. Okaloosa County has been exploring paid parking for non-residents at some beaches and parks, with residents staying free, so read the signs when you pull in.
+**James Lee Park.** On the east side of town, near the Walton County line, Okaloosa County's [James Lee Park](https://myokaloosa.gov/node/376) at 3510 Scenic Highway 98 offers swimming, fishing, several pavilions, restrooms and a beachfront with multiple access points. The county lists 170 parking spaces, six accessible spaces and a few golf cart-only spaces. The county's page does not list a parking fee. Okaloosa County has been exploring paid parking for non-residents at some beaches and parks, with residents staying free, so read the signs when you pull in.
 
 **Henderson Beach State Park** is beautiful, but it is not free: the city notes that it charges a daily admission fee.
 
@@ -75,7 +75,7 @@ Destin's beaches are public, and the City of Destin lists its public beach parks
 
 ## Norriego Point: calm water at the end of Holiday Isle
 
-Norriego Point is the sandy peninsula between Destin Harbor and the East Pass, the channel out to the Gulf. Visit Destin-Fort Walton Beach describes it as protected from the Gulf's strong tides and currents by the jetties on one side and the harbor on the other, which makes the water calm enough for swimming and snorkeling. Its guide suggests high tide for the clearest water and notes tide pools on the jetty side and a steady parade of boats through the pass.
+Norriego Point is the sandy peninsula between Destin Harbor and the East Pass, the channel out to the Gulf. [Visit Destin-Fort Walton Beach](https://www.destinfwb.com/blog/why-you-need-to-visit-norriego-point/) describes it as protected from the Gulf's strong tides and currents by the jetties on one side and the harbor on the other, which makes the water calm enough for swimming and snorkeling. Its guide suggests high tide for the clearest water and notes tide pools on the jetty side and a steady parade of boats through the pass.
 
 The beach and the view are free. Parking is not, unless you are a Destin resident with a decal. In September 2026 the Destin City Council approved $5-per-hour parking at the site, replacing the earlier $20-for-four-hours rate, and voted to put the parking revenue toward the Norriego Point park project. The city lists 27 parking spaces, plus restrooms and showers. You can reach it by car at the end of Gulf Shore Drive, or by water if you already have a kayak or paddleboard.
 
@@ -96,7 +96,7 @@ The Gulf gets the attention, but the bay side of Destin is quieter and easier to
 
 ## Fishing for free (and when you need a license)
 
-Fishing from a beach, a jetty or a bayou pier is one of the cheapest ways to spend a morning in Destin, but it is not license-free for everyone. The Florida Fish and Wildlife Conservation Commission (FWC) requires a saltwater fishing license to take or attempt to take saltwater fish, crabs and clams. You do not need one if you are:
+Fishing from a beach, a jetty or a bayou pier is one of the cheapest ways to spend a morning in Destin, but it is not license-free for everyone. The [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/license/recreational/saltwater-fishing/) (FWC) requires a saltwater fishing license to take or attempt to take saltwater fish, crabs and clams. You do not need one if you are:
 
 - Under 16.
 - A Florida resident age 65 or older with proof of age and residency.
@@ -107,20 +107,20 @@ Florida residents can also get a no-cost shoreline license, valid for fishing fr
 
 ## Free for kids: gators, classes and a museum
 
-**Gator Beach.** Gator Beach at Fudpucker's in Destin advertises free admission. Gates open at 11 AM daily and the gator shows start at noon. Feeding the gators and tours are extras, so set expectations with the kids before you walk in.
+**[Gator Beach](https://www.gatorbeach.com/).** Gator Beach at Fudpucker's in Destin advertises free admission. Gates open at 11 AM daily and the gator shows start at noon. Feeding the gators and tours are extras, so set expectations with the kids before you walk in.
 
-**Little Adventures.** From April through August, Visit Destin-Fort Walton Beach runs free 60 to 75-minute outdoor sessions for kids, led by local experts, with activities such as paddleboarding, snorkeling and shoreline fishing. Spots are limited, so check the calendar on the Little Adventures page and book ahead.
+**[Little Adventures](https://www.destinfwb.com/classes/).** From April through August, Visit Destin-Fort Walton Beach runs free 60 to 75-minute outdoor sessions for kids, led by local experts, with activities such as paddleboarding, snorkeling and shoreline fishing. Spots are limited, so check the calendar on the Little Adventures page and book ahead.
 
-**Air Force Armament Museum.** West of Destin, the Air Force Armament Museum at 100 Museum Drive at Eglin Air Force Base says admission is free and all are welcome. It lists hours of 9 AM to 5 PM every day and is open most federal holidays.
+**[Air Force Armament Museum](https://afarmamentmuseum.com/).** West of Destin, the Air Force Armament Museum at 100 Museum Drive at Eglin Air Force Base says admission is free and all are welcome. It lists hours of 9 AM to 5 PM every day and is open most federal holidays.
 
-**The Destin History & Fishing Museum** is open Tuesday through Saturday, 10 AM to 4 PM. We could not confirm free admission, so it is not on our free list; check the museum's site for prices.
+**The [Destin History & Fishing Museum](https://www.destinhistoryandfishingmuseum.org/)** is open Tuesday through Saturday, 10 AM to 4 PM. We could not confirm free admission, so it is not on our free list; check the museum's site for prices.
 
 ## Nearby: Seaside and the Timpoochee Trail
 
 If you are willing to drive east toward 30A, two more low-cost options are worth the trip. For a full town-by-town plan, see our [guide to things to do on 30A](/blog/things-to-do-on-30a/).
 
-- **Seaside's amphitheater.** Seaside's Central Square includes the Seaside Amphitheater, which the town describes as a place for concerts, movies under the stars and performances by its theater company. This December, its calendar lists Sounds of Seaside, live music from local musicians on Wednesdays from 4 to 6 PM, and the Seaside Farmers Market on Saturdays from 9 AM to 1 PM. The listings ask you to bring blankets and chairs and do not mention tickets, but they do not say "free" either, so check the event page first.
-- **The Timpoochee Trail.** Visit South Walton lists this paved, flat path at 19 miles, running through 12 beach neighborhoods along Scenic Highway 30A. It is wheelchair accessible, and leashed pets are allowed. Walking or biking your own bike there costs nothing; rentals and parking vary by town.
+- **Seaside's amphitheater.** Seaside's Central Square includes the [Seaside Amphitheater](https://seasidefl.com/stay/seasides-green-spaces), which the town describes as a place for concerts, movies under the stars and performances by its theater company. This December, its calendar lists [Sounds of Seaside](https://seasidefl.com/event/sounds-of-seaside-8/2026-12-02/), live music from local musicians on Wednesdays from 4 to 6 PM, and the [Seaside Farmers Market](https://seasidefl.com/event/seaside-farmers-market/2026-12-12/) on Saturdays from 9 AM to 1 PM. The listings ask you to bring blankets and chairs and do not mention tickets, but they do not say "free" either, so check the event page first.
+- **The Timpoochee Trail.** [Visit South Walton](https://www.visitsouthwalton.com/listing/timpoochee-trail) lists this paved, flat path at 19 miles, running through 12 beach neighborhoods along Scenic Highway 30A. It is wheelchair accessible, and leashed pets are allowed. Walking or biking your own bike there costs nothing; rentals and parking vary by town.
 
 ## Free and low-cost events through the year
 

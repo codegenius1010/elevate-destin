@@ -30,7 +30,7 @@ related:
   - local-seo-for-small-business
 ---
 
-If your Google Business Profile is suspended, the path back is the same for almost everyone: find out which decision Google made and why, fix the problem on the profile, gather documents that prove your business is real and matches the profile, and submit one appeal through Google's Business Profile appeals tool. Do not create a new profile while you wait. Google's own help pages say appeal decisions can take up to 5 business days, and that you get one appeal per decision, so it pays to get it right the first time. Below is what each type of restriction means in Google's words, the most common causes, how the appeal works, and how to keep it from happening again.
+If your Google Business Profile is suspended, the path back is the same for almost everyone: find out which decision Google made and why, fix the problem on the profile, gather documents that prove your business is real and matches the profile, and submit one appeal through [Google's Business Profile appeals tool](https://support.google.com/business/answer/13597551?hl=en). Do not create a new profile while you wait. Google's own help pages say appeal decisions can take up to 5 business days, and that you get one appeal per decision, so it pays to get it right the first time. Below is what each type of restriction means in Google's words, the most common causes, how the appeal works, and how to keep it from happening again.
 
 Nobody outside Google can promise a reinstatement. What you can control is a clean profile and a well-documented appeal.
 
@@ -54,14 +54,14 @@ A few details from Google's help pages are worth knowing:
 
 ## Why a Google Business Profile gets suspended
 
-Google rarely spells out more than the policy that was broken, but the appeals tool does show the decision date, the reason and a link to the policy. Start there. The most common causes, all drawn from Google's guidelines for representing your business, are:
+Google rarely spells out more than the policy that was broken, but the appeals tool does show the decision date, the reason and a link to the policy. Start there. The most common causes, all drawn from [Google's guidelines for representing your business](https://support.google.com/business/answer/3038177?hl=en), are:
 
 1. **Extra words in the business name.** Google says "Including unnecessary information in your business name isn't permitted" and that doing so "could result in the suspension of your Business Profile." Keyword stuffing, such as adding a city and a service after your real name, is the classic example.
 2. **An ineligible address.** If a business rents a mailing address but doesn't operate there, Google says "that location isn't eligible for a Business Profile." P.O. boxes and remote mailboxes are not acceptable, a "virtual" office has to be staffed during business hours, and a co-working space needs clear signage.
 3. **A service area that is set up wrong.** Service-area businesses should hide their street address, and Google says the area "shouldn't extend farther than about 2 hours of driving time from where your business is based."
 4. **More than one profile.** Google says "There should only be one profile per business" and not to create more than one page per location, whether in one account or several.
 5. **Categories used as keywords.** Google's guidelines say "Do not use categories solely as keywords."
-6. **Prohibited content and fake engagement.** Fake or incentivized reviews, misleading content and other material covered by Google's prohibited and restricted content policies can lead to content removal, review restrictions, or an account restriction.
+6. **Prohibited content and fake engagement.** Fake or incentivized reviews, misleading content and other material covered by [Google's prohibited and restricted content policies](https://support.google.com/business/answer/13762416?hl=en) can lead to content removal, [review restrictions](https://support.google.com/business/answer/14114287?hl=en), or an account restriction.
 7. **Edits that trigger re-verification.** Changing the name or address can send a verified profile back through verification (see below). That is not a violation, but a burst of edits to the name, address and category at once is worth avoiding.
 
 If you are not sure your profile is set up correctly in the first place, our [Google Business Profile optimization checklist](/blog/how-to-optimize-google-business-profile/) walks through the name, categories, hours and service-area rules field by field.
@@ -80,7 +80,7 @@ Appealing a profile that still breaks the rule is the fastest way to a "Not Appr
 
 Google's appeals tool is the official route for a suspended or disabled profile. According to Google's help pages, the steps are:
 
-1. Open the Google Business Profile appeals tool (linked from Google's "Fix suspended or disabled profiles" help page).
+1. Open the Google Business Profile appeals tool (linked from Google's ["Fix suspended or disabled profiles" help page](https://support.google.com/business/answer/4569145?hl=en)).
 2. Confirm the Google Account tied to the profile, or switch to the right one.
 3. Select the profile, then the decision you want to appeal. The tool shows the decision date, the reason, a link to the policy, whether it can be appealed and its status.
 4. Upload your evidence and explain in the text box why the profile should be reinstated.
@@ -90,7 +90,7 @@ If you have an **account restriction**, the order is different. Google says the 
 
 If you manage **more than 10 profiles** that were suspended, the tool asks whether you are requesting bulk reinstatement. You then attach a spreadsheet listing each Business Profile ID, plus supporting documents.
 
-**A recent change.** Search Engine Roundtable reported on July 8, 2026 that Google moved evidence uploads into the appeal itself. Under the older flow, local SEO Stefan Somborac described having 60 minutes to send documents after submitting the appeal, through a separate form. Older guides that mention that 60-minute window describe the previous process.
+**A recent change.** [Search Engine Roundtable reported](https://www.seroundtable.com/google-business-profiles-appeal-evidence-uploads-41641.html) on July 8, 2026 that Google moved evidence uploads into the appeal itself. Under the older flow, local SEO Stefan Somborac described having 60 minutes to send documents after submitting the appeal, through a separate form. Older guides that mention that 60-minute window describe the previous process.
 
 ### What evidence to gather
 
@@ -115,7 +115,7 @@ Three rules from Google matter here:
 
 If the appeal is denied, Google says you may request an additional review with new evidence, so look for documents you didn't include the first time. If a reinstated profile still has problems, Google points you to Google Business Profile Help.
 
-Restrictions can also grow with repeat behavior. Search Engine Roundtable reported in July 2026 on a Google email that added a new review restriction on top of earlier violations, blocking new and visible reviews for 2 months. Fixing the cause matters as much as winning the appeal.
+Restrictions can also grow with repeat behavior. Search Engine Roundtable [reported in July 2026](https://www.seroundtable.com/google-business-profile-restrictions-double-41594.html) on a Google email that added a new review restriction on top of earlier violations, blocking new and visible reviews for 2 months. Fixing the cause matters as much as winning the appeal.
 
 ## Re-verification: what it is and how to handle it
 
@@ -123,7 +123,7 @@ Re-verification is not a suspension. Google's help pages say that if you move to
 
 A few things help:
 
-- **Verification methods are chosen by Google.** Google says they "are automatically determined by Google and can't be changed." Video verification, phone or text, email and mail are all possible.
+- **Verification methods are chosen by Google.** [Google says](https://support.google.com/business/answer/7107242?hl=en) they "are automatically determined by Google and can't be changed." Video verification, phone or text, email and mail are all possible.
 - **Be ready to show the business.** For live video verification, Google asks you to be at your business and show signs, nearby businesses or a street sign, plus products, branded equipment, marketing materials or tools you use to serve customers.
 - **Stop editing while you verify.** Google says "Do not edit your business name, address, or category" during verification, because the code it sent you won't work.
 

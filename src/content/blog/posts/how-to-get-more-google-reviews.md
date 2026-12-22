@@ -36,7 +36,7 @@ Below is the system, with the rules from Google and the FTC. We are not lawyers,
 
 ## Step 1: Get your Google review link and QR code
 
-You do not need a third-party tool to get a Google review link. Google's help page lays out the steps:
+You do not need a third-party tool to get a Google review link. [Google's help page](https://support.google.com/business/answer/16816815) lays out the steps:
 
 1. Find your Business Profile by searching Google for your business while signed in to the account that manages it.
 2. Select **Read reviews**, then **Get more reviews**.
@@ -46,7 +46,7 @@ Two details save frustration. Google says review QR codes "can only be generated
 
 ## Step 2: How to ask for Google reviews (and when)
 
-The best time to ask is right after a good experience, while the details are fresh. The best way is whichever channel the customer already uses with you. Google suggests placing the request on receipts, in thank-you emails, at the end of chat conversations, and on printed QR codes in your store.
+The best time to ask is right after a good experience, while the details are fresh. The best way is whichever channel the customer already uses with you. [Google suggests](https://support.google.com/business/answer/3474122) placing the request on receipts, in thank-you emails, at the end of chat conversations, and on printed QR codes in your store.
 
 | Channel | When to ask | What makes it work |
 | --- | --- | --- |
@@ -56,9 +56,9 @@ The best time to ask is right after a good experience, while the details are fre
 | Email | Within a day or two | A personal note from the owner or the person who did the work |
 | Your website | Always | A "Review us on Google" link on your contact or thank-you page |
 
-**In person.** Asking face to face works because it is personal. Keep it light, and hand over the card instead of a tablet. Google's policy says "merchants should not require or pressure users to leave ratings or write reviews while on the premises," so never stand over someone while they type, and do not set up a review kiosk at the counter.
+**In person.** Asking face to face works because it is personal. Keep it light, and hand over the card instead of a tablet. [Google's policy](https://support.google.com/contributionpolicy/answer/7400114) says "merchants should not require or pressure users to leave ratings or write reviews while on the premises," so never stand over someone while they type, and do not set up a review kiosk at the counter.
 
-**Text.** Texting is fast, but business texts come with consent rules. The FCC "has long held" that the federal Telephone Consumer Protection Act restriction "encompasses both voice calls and texts." Text the review link only to customers who agreed to hear from you by text, keep the message about their visit, and honor anyone who asks you to stop. Our guide to [missed call text back](/blog/missed-call-text-back/) explains TCPA consent and carrier registration in more detail.
+**Text.** Texting is fast, but business texts come with consent rules. [The FCC](https://www.govinfo.gov/content/pkg/FR-2024-03-05/html/2024-04587.htm) "has long held" that the federal Telephone Consumer Protection Act restriction "encompasses both voice calls and texts." Text the review link only to customers who agreed to hear from you by text, keep the message about their visit, and honor anyone who asks you to stop. Our guide to [missed call text back](/blog/missed-call-text-back/) explains TCPA consent and carrier registration in more detail.
 
 **Email.** Send it from a real person, not a no-reply address.
 
@@ -94,11 +94,11 @@ Google's user-generated content policy for Maps is clear on how businesses may a
 - **Conflicts of interest.** Google names "current or former employment, a contractual or consultory relationship" as examples. Owners, staff and vendors should not review your business.
 - **Staff quotas and scripts.** Asking staff to "solicit a certain number of reviews," or reviews "that include specific content."
 
-Google says it may stop a profile from receiving new reviews for a set period, unpublish its existing reviews, or "display a warning to let consumers know that fake reviews were removed."
+[Google says](https://support.google.com/business/answer/14114287) it may stop a profile from receiving new reviews for a set period, unpublish its existing reviews, or "display a warning to let consumers know that fake reviews were removed."
 
 ## The FTC's 2024 rule on fake reviews (16 CFR Part 465)
 
-On August 14, 2024, the FTC announced its final Trade Regulation Rule on the Use of Consumer Reviews and Testimonials, approved 5-0. It is codified at 16 CFR Part 465 and took effect on October 21, 2024. In plain terms, the rule bans:
+On August 14, 2024, the FTC announced its [final Trade Regulation Rule on the Use of Consumer Reviews and Testimonials](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), approved 5-0. It is codified at [16 CFR Part 465](https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm) and took effect on October 21, 2024. In plain terms, the rule bans:
 
 - **Fake or false reviews and testimonials.** Writing, creating or selling reviews that misrepresent who the reviewer is or what they experienced, and buying or spreading them when a business "knew or should have known" they were fake.
 - **Buying positive or negative reviews.** Compensation conditioned, openly or by implication, on a review having a particular sentiment.
@@ -109,7 +109,7 @@ On August 14, 2024, the FTC announced its final Trade Regulation Rule on the Use
 
 The FTC says the rule "authorizes courts to impose civil penalties for knowing violations."
 
-Two points from the FTC's own Q&A are worth knowing. First, the rule "exempts generalized solicitations to purchasers for them to post reviews about their experiences," so asking all your customers is fine. Second, the rule itself "does not prohibit giving incentives for reviews" that are not tied to sentiment, but Google does prohibit them, so for Google reviews the answer is still no. On gating, the FTC's guide for marketers says, "Don't ask for reviews only from customers you think will leave positive ones," and its Q&A notes that while the rule has no specific ban, the FTC Act may still apply.
+Two points from the [FTC's own Q&A](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers) are worth knowing. First, the rule "exempts generalized solicitations to purchasers for them to post reviews about their experiences," so asking all your customers is fine. Second, the rule itself "does not prohibit giving incentives for reviews" that are not tied to sentiment, but Google does prohibit them, so for Google reviews the answer is still no. On gating, the FTC's guide for marketers says, "Don't ask for reviews only from customers you think will leave positive ones," and its Q&A notes that while the rule has no specific ban, the FTC Act may still apply.
 
 ## Build the habit with your team
 
@@ -124,7 +124,7 @@ Setting up an automatic, every-customer follow-up is the kind of work we do thro
 
 ## Reply to every review
 
-Replying belongs in any plan for how to get more Google reviews. Google's own advice is to reply because it shows customers "that their feedback matters." The steps: Open your Business Profile, select **Read reviews**, select **Reply** next to the review, and post. You must verify your business first. Google checks replies against its policies, which usually takes "up to 10 minutes," and the reviewer is notified. You can edit or delete a reply later.
+Replying belongs in any plan for how to get more Google reviews. [Google's own advice](https://support.google.com/business/answer/3474050) is to reply because it shows customers "that their feedback matters." The steps: Open your Business Profile, select **Read reviews**, select **Reply** next to the review, and post. You must verify your business first. Google checks replies against its policies, which usually takes "up to 10 minutes," and the reviewer is notified. You can edit or delete a reply later.
 
 Google's tips for good replies:
 

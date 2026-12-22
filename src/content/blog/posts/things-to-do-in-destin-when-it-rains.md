@@ -40,7 +40,7 @@ related:
   - best-time-to-visit-destin
 ---
 
-The best things to do in Destin when it rains are the ones that keep you dry without eating the whole day: the Gulfarium on Okaloosa Island, the Destin History & Fishing Museum, ocean-themed bowling at Uncle Buck's, an escape room, a brewery taproom, or a show at the Mattie Kelly Arts Center in Niceville. Most rain here does not last all day, especially in summer, so the trick is to have a short indoor plan ready and a way to know when the beach is safe again. Below are our picks, grouped by who you are with, plus what to know about lightning and beach flags after a storm.
+The best things to do in Destin when it rains are the ones that keep you dry without eating the whole day: the Gulfarium on Okaloosa Island, the [Destin History & Fishing Museum](https://www.destinhistoryandfishingmuseum.org/), ocean-themed bowling at [Uncle Buck's](https://www.unclebucksfishbowlandgrill.com/locations), an escape room, a brewery taproom, or a show at the [Mattie Kelly Arts Center](https://www.mattiekellyartscenter.org/) in Niceville. Most rain here does not last all day, especially in summer, so the trick is to have a short indoor plan ready and a way to know when the beach is safe again. Below are our picks, grouped by who you are with, plus what to know about lightning and beach flags after a storm.
 
 One note before you go: hours change by season, and rainy days are exactly when everyone else heads indoors too. Every detail below comes from the venue's own site or an official listing as of December 17, 2026. Check the venue's page or call before you drive.
 
@@ -59,9 +59,9 @@ One note before you go: hours change by season, and rainy days are exactly when 
 
 ## Indoor things to do in Destin for families
 
-**Gulfarium Marine Adventure Park.** The Gulfarium on Okaloosa Island is a mix of indoor and outdoor space, so it works best in a light rain rather than a downpour. Visit Destin-Fort Walton Beach points to the Aquatic Wonders exhibit, with octopus, seahorses and jellyfish, and the 33,000-gallon Living Sea exhibit with tropical fish. Dolphin shows happen in the outdoor theatre rain or shine, and covered awnings around the park give some shelter. Bring a rain jacket and you will see most of it.
+**Gulfarium Marine Adventure Park.** The Gulfarium on Okaloosa Island is a mix of indoor and outdoor space, so it works best in a light rain rather than a downpour. [Visit Destin-Fort Walton Beach](https://www.destinfwb.com/explore/land-adventures/indoor-activities/) points to the Aquatic Wonders exhibit, with octopus, seahorses and jellyfish, and the 33,000-gallon Living Sea exhibit with tropical fish. Dolphin shows happen in the outdoor theatre rain or shine, and covered awnings around the park give some shelter. Bring a rain jacket and you will see most of it.
 
-**Emerald Coast Science Center.** In Fort Walton Beach at 31 Memorial Parkway SW, the science center calls itself an interactive museum, with hands-on exhibits, animal encounters, a STEM makerspace and a mobile planetarium. It pitches its programs as fun for ages 2 to 102. Hours are posted on its site under hours and pricing, so check them before you load up the car.
+**[Emerald Coast Science Center](https://www.ecscience.org/).** In Fort Walton Beach at 31 Memorial Parkway SW, the science center calls itself an interactive museum, with hands-on exhibits, animal encounters, a STEM makerspace and a mobile planetarium. It pitches its programs as fun for ages 2 to 102. Hours are posted on its site under hours and pricing, so check them before you load up the car.
 
 **Arcades and climbing.** The official Destin-Fort Walton Beach indoor activities guide lists a few climate-controlled options:
 
@@ -74,23 +74,23 @@ One note before you go: hours change by season, and rainy days are exactly when 
 
 **Destin History & Fishing Museum.** At 108 Stahlman Avenue in Destin, the museum tells the story of the town from the early pioneers of the 1830s through the fishing industry, "from seine boats to the boats that you see in Destin Harbor today." Its site lists it as open Tuesday through Saturday, 10 AM to 4 PM. It is a short, easy visit and a good way to understand the harbor you have been looking at all week.
 
-**Air Force Armament Museum.** Off Highway 85 north of Shalimar, just outside (not on) Eglin Air Force Base, this museum collects and displays artifacts tied to Air Force armament and the aircraft that delivered it. Admission is free. Its site lists the indoor museum as open daily from 9 AM to 5 PM, closed on Thanksgiving and Christmas, and the outdoor airpark from sunup to sundown.
+**[Air Force Armament Museum](https://afarmamentmuseum.com/plan-your-visit/).** Off Highway 85 north of Shalimar, just outside (not on) Eglin Air Force Base, this museum collects and displays artifacts tied to Air Force armament and the aircraft that delivered it. Admission is free. Its site lists the indoor museum as open daily from 9 AM to 5 PM, closed on Thanksgiving and Christmas, and the outdoor airpark from sunup to sundown.
 
-**Heritage Park & Cultural Center, Fort Walton Beach.** Check before you go. The City of Fort Walton Beach says the Heritage Park museums are closed until further notice, and the Indian Temple Mound Museum will most likely stay closed until January 2027. The exception is the Camp Walton Schoolhouse Museum, which the city lists as open Tuesday through Saturday, 10 AM to 3 PM, with free admission.
+**[Heritage Park & Cultural Center](https://fwb.org/447/Museums), Fort Walton Beach.** Check before you go. The City of Fort Walton Beach says the Heritage Park museums are closed until further notice, and the Indian Temple Mound Museum will most likely stay closed until January 2027. The exception is the Camp Walton Schoolhouse Museum, which the city lists as open Tuesday through Saturday, 10 AM to 3 PM, with free admission.
 
 ## Bowling, shopping and a movie at Destin Commons
 
-Destin Commons, at 4100 Legendary Drive, describes itself as an outdoor destination with more than 80 stores, restaurants, family attractions and year-round events. That "outdoor" part matters on a wet day: you will walk between stores, so bring an umbrella. The tourism office calls it a good spot for a rainy-day matinee, and Bass Pro Shops is there too.
+[Destin Commons](https://www.destincommons.com/), at 4100 Legendary Drive, describes itself as an outdoor destination with more than 80 stores, restaurants, family attractions and year-round events. That "outdoor" part matters on a wet day: you will walk between stores, so bring an umbrella. The tourism office calls it a good spot for a rainy-day matinee, and Bass Pro Shops is there too.
 
 On the same street, **Uncle Buck's FishBowl & Grill** at 4251 Legendary Drive has 12 lanes of ocean-themed bowling and a family restaurant under one roof. Its locations page notes that it may open earlier on rain days, which tells you how busy it gets when the weather turns. Go early or expect a wait.
 
 ## Rainy day plans for adults
 
-**Escape rooms.** Escapology Destin is at 9375 US Highway 98 West in Miramar Beach. Games are private to your group, each runs 60 minutes, and the company suggests allowing 90 minutes for the whole visit. Rooms listed on its Destin page include Antidote, Mansion Murder and a Star Trek room. Book ahead on a rainy day, since everyone else has the same idea.
+**Escape rooms.** [Escapology Destin](https://www.escapology.com/destin-fl/) is at 9375 US Highway 98 West in Miramar Beach. Games are private to your group, each runs 60 minutes, and the company suggests allowing 90 minutes for the whole visit. Rooms listed on its Destin page include Antidote, Mansion Murder and a Star Trek room. Book ahead on a rainy day, since everyone else has the same idea.
 
 **Breweries.** A taproom is a natural rainy afternoon for grown-ups. The tourism office's brewery guide includes:
 
-- **Destin Brewery**, established in 2015, with The Deck at Destin Brewery at 110 Melvin Street. Its site lists it as closed Mondays.
+- **[Destin Brewery](https://www.destinbrewery.com/)**, established in 2015, with The Deck at Destin Brewery at 110 Melvin Street. Its site lists it as closed Mondays.
 - **Props Brewery & Taproom** at 125 Love Joy Road NW in Fort Walton Beach, owned and operated by two veterans.
 - **Wood Foot Beer Co.** in Fort Walton Beach, with a covered outdoor patio, trivia nights and community events.
 - **3rd Planet** in Niceville, brewing its beers in-house since 2015.
@@ -113,9 +113,9 @@ Couples looking for more ideas can browse [things to do in Destin for couples](/
 
 ## Summer thunderstorms and lightning safety
 
-Summer rain on the Emerald Coast usually means thunderstorms, not a gentle drizzle. The Florida Climate Center at Florida State University says virtually all summer rainstorms in Florida come with thunder and lightning, and calls Florida the lightning capital of the country. The National Weather Service office in Melbourne identifies July as the peak month for lightning in the state, and NWS Mobile, which covers Destin, regularly forecasts storms building in the afternoon along the sea breeze.
+Summer rain on the Emerald Coast usually means thunderstorms, not a gentle drizzle. The [Florida Climate Center](https://climatecenter.fsu.edu/topics/thunderstorms) at Florida State University says virtually all summer rainstorms in Florida come with thunder and lightning, and calls Florida the lightning capital of the country. The [National Weather Service office in Melbourne](https://www.weather.gov/mlb/fl_lightning_climo) identifies July as the peak month for lightning in the state, and NWS Mobile, which covers Destin, regularly forecasts storms building in the afternoon along the sea breeze.
 
-The National Weather Service's rule is simple: **when thunder roars, go indoors.** A few points from its guidance:
+The [National Weather Service](https://www.weather.gov/safety/lightning-safety)'s rule is simple: **when thunder roars, go indoors.** A few points from its guidance:
 
 - There is no safe place outside when thunderstorms are in the area.
 - Safe shelter is a substantial building with electricity or plumbing, or an enclosed, metal-topped vehicle with the windows up.

@@ -61,38 +61,38 @@ What that means for a couples trip:
 
 - **April and May** are the sweet spot for many couples. Highs run from the mid-70s to the mid-80s, and May is one of the two driest months in the NOAA data. Spring is a popular time to visit, so book rooms and dinners early.
 - **October** is the other strong choice. Highs are around 81°F and it is the driest month of the year on average, at under three inches of rain.
-- **June through September** is peak heat and peak crowds, with July and August averaging highs above 90°F and the most rain. It also falls inside the Atlantic hurricane season, which the National Weather Service says runs from June 1 to November 30. If you travel then, buy flexible rates and watch the forecast.
+- **June through September** is peak heat and peak crowds, with July and August averaging highs above 90°F and the most rain. It also falls inside the Atlantic hurricane season, which the [National Weather Service](https://www.weather.gov/safety/hurricane) says runs from June 1 to November 30. If you travel then, buy flexible rates and watch the forecast.
 - **December through February** is quiet and cool, with highs in the 60s. It is not swimming weather for most people, but it is good for beach walks, spa days and dinners without a wait.
 
 ## Where to stay: romantic places to stay in Destin, Florida, by area
 
-The area you pick shapes the whole trip. Destin, Miramar Beach, Sandestin and 30A are close on a map, but each has its own pace. The hotels below are named because they appear on the official Destin-Fort Walton Beach tourism site or describe themselves this way on their own websites. Rates change daily, so check each property directly.
+The area you pick shapes the whole trip. Destin, Miramar Beach, Sandestin and 30A are close on a map, but each has its own pace. The hotels below are named because they appear on the [official Destin-Fort Walton Beach tourism site](https://www.destinfwb.com/plan-your-trip/where-to-stay/) or describe themselves this way on their own websites. Rates change daily, so check each property directly.
 
 ### Destin beachfront
 
 Stay here if you want to walk out of your room onto the sand.
 
-- **Henderson Park Inn** calls itself an adults-only, secluded getaway made for two. It sits on the Gulf alongside Henderson Beach State Park, with breakfast and evening dining at its Beach Walk Cafe and a beachside dinner it calls "Toes in the Sand." It also lists a Romance Package.
-- **Henderson Beach Resort** is one of the top picks on the official Destin-Fort Walton Beach lodging page. The resort says it stands on the Gulf next to Henderson Beach State Park, with The Spa at Henderson, Primrose Coastal Italian and The Rooftop among its dining options.
+- **[Henderson Park Inn](https://www.hendersonparkinn.com/)** calls itself an adults-only, secluded getaway made for two. It sits on the Gulf alongside Henderson Beach State Park, with breakfast and evening dining at its Beach Walk Cafe and a beachside dinner it calls "Toes in the Sand." It also lists a Romance Package.
+- **[Henderson Beach Resort](https://www.hendersonbeachresort.com/)** is one of the top picks on the official Destin-Fort Walton Beach lodging page. The resort says it stands on the Gulf next to Henderson Beach State Park, with The Spa at Henderson, Primrose Coastal Italian and The Rooftop among its dining options.
 
 ### Destin Harbor
 
 Stay here if you want restaurants, boats and evening life within walking distance.
 
-- **Emerald Grande at HarborWalk Village** is also on the official tourism site's list. It sits on the Destin Harbor within HarborWalk Village, so shops, dining and boat departures are a short walk away. The resort lists suites from one to four bedrooms, indoor and outdoor pools, a spa, and a private beach reached by boat shuttle. The trade-off is that you are on the harbor rather than on the Gulf, so confirm the beach shuttle schedule when you book.
+- **[Emerald Grande](https://www.emeraldgrande.com/emerald-grande) at HarborWalk Village** is also on the official tourism site's list. It sits on the Destin Harbor within HarborWalk Village, so shops, dining and boat departures are a short walk away. The resort lists suites from one to four bedrooms, indoor and outdoor pools, a spa, and a private beach reached by boat shuttle. The trade-off is that you are on the harbor rather than on the Gulf, so confirm the beach shuttle schedule when you book.
 
 ### Miramar Beach and Sandestin
 
 Stay here if you want a resort base with a spa, several restaurants and less driving.
 
-- **Hilton Sandestin Beach Golf Resort & Spa** in Miramar Beach describes private beachfront, Serenity by the Sea Spa with couples treatment rooms, Seagar's Prime Steaks & Seafood, and the Gulf-Front Sandbar. Its couples page links to a romance package.
-- **Hotel Effie** is at the Sandestin resort area in Miramar Beach. It lists Spa Lilliana, the Ovide dining room, and Ara Rooftop Pool & Lounge, which the hotel calls the only rooftop pool on Florida's Emerald Coast.
+- **[Hilton Sandestin Beach Golf Resort & Spa](https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat)** in Miramar Beach describes private beachfront, Serenity by the Sea Spa with couples treatment rooms, Seagar's Prime Steaks & Seafood, and the Gulf-Front Sandbar. Its couples page links to a romance package.
+- **[Hotel Effie](https://www.hoteleffie.com/)** is at the Sandestin resort area in Miramar Beach. It lists Spa Lilliana, the Ovide dining room, and Ara Rooftop Pool & Lounge, which the hotel calls the only rooftop pool on Florida's Emerald Coast.
 
 ### 30A
 
-Stay here if you want a slower, walkable beach town feel. Visit South Walton describes 26 miles of beaches and 16 beach neighborhoods, from Miramar Beach east through Grayton Beach, WaterColor, Seaside, Alys Beach and Rosemary Beach to Inlet Beach.
+Stay here if you want a slower, walkable beach town feel. [Visit South Walton](https://www.visitsouthwalton.com/) describes 26 miles of beaches and 16 beach neighborhoods, from Miramar Beach east through Grayton Beach, WaterColor, Seaside, Alys Beach and Rosemary Beach to Inlet Beach.
 
-- **The Pearl Hotel** sits in Rosemary Beach at the eastern end of Scenic Highway 30A. It lists Spa Pearl and Havana Beach Bar & Grill, and describes itself as a Forbes Travel Guide Recommended and AAA Four-Diamond hotel.
+- **[The Pearl Hotel](https://www.thepearlrb.com/)** sits in Rosemary Beach at the eastern end of Scenic Highway 30A. It lists Spa Pearl and Havana Beach Bar & Grill, and describes itself as a Forbes Travel Guide Recommended and AAA Four-Diamond hotel.
 
 A quick way to choose: Destin beachfront for sand and sunsets, the harbor for nightlife, Sandestin for an all-in-one resort, and 30A for a quieter town to wander.
 
@@ -103,14 +103,14 @@ This plan assumes you arrive on a Thursday or Friday afternoon. Swap the days ar
 ### Night 1: arrive and catch the first sunset
 
 - Check in, change, and head straight to the beach for the last hour of daylight. You do not need a plan for the first evening.
-- If you are in Destin, Henderson Beach State Park is the classic sunset beach. VISIT FLORIDA describes it as a 208-acre park with more than a mile of white sand and "epic sunsets."
+- If you are in Destin, Henderson Beach State Park is the classic sunset beach. [VISIT FLORIDA](https://visitflorida.com/travel-ideas/articles/beach-guide-destin) describes it as a 208-acre park with more than a mile of white sand and "epic sunsets."
 - Keep dinner simple and close to your hotel. After a travel day, a short walk to the table beats a drive.
 
 ### Day 2: a slow morning, then the bay at sunset
 
 - Sleep in, then spend the morning on the beach before the midday heat.
 - Book a spa treatment for the early afternoon. Several of the resorts above have their own spas, so you may not need to leave the property.
-- **Sunset cruise.** Sandestin lists the SOL y LUNA Sunset & Dolphin Cruise from Baytowne Marina in Miramar Beach daily at 6:30 PM, lasting about 90 minutes. Times change with the season and the listing does not give a price, so confirm when you book.
+- **Sunset cruise.** Sandestin lists the [SOL y LUNA Sunset & Dolphin Cruise](https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise) from Baytowne Marina in Miramar Beach daily at 6:30 PM, lasting about 90 minutes. Times change with the season and the listing does not give a price, so confirm when you book.
 - Have dinner after the cruise. Baytowne Wharf is right beside the marina if you are in Sandestin.
 
 ### Day 3: explore, then your big dinner
@@ -136,7 +136,7 @@ Sunsets and dinners are the heart of a Destin romantic getaway, so plan them fir
 
 ## Beach flags and safety for couples
 
-The Gulf looks calm on most days, but conditions change quickly. Destin and the beaches east of it use the same warning flag colors. The official Destin-Fort Walton Beach tourism site and the South Walton Fire District list them as:
+The Gulf looks calm on most days, but conditions change quickly. Destin and the beaches east of it use the same warning flag colors. The official Destin-Fort Walton Beach tourism site and the [South Walton Fire District](https://www.swfd.org/beach-safety) list them as:
 
 | Flag | Meaning |
 | --- | --- |
@@ -151,7 +151,7 @@ A few rules that matter:
 - On red flag days, the Destin-Fort Walton Beach tourism site says to stay out of the water: "knee deep is too deep."
 - If you are caught in a rip current, do not swim against it. Swim parallel to the shore until you are out of it, then angle back in. If you cannot, float or tread water calmly.
 - Henderson Beach State Park has no lifeguards, according to VISIT FLORIDA, so swim at your own risk there.
-- The City of Destin does not allow pets, fires, fireworks, glass, littering or vehicles on its beaches, and items left on the beach overnight are removed. Leave the champagne bottle at the hotel and bring a can or a plastic cup instead.
+- [The City of Destin](https://www.cityofdestin.com/281/Beach-Information) does not allow pets, fires, fireworks, glass, littering or vehicles on its beaches, and items left on the beach overnight are removed. Leave the champagne bottle at the hotel and bring a can or a plastic cup instead.
 - Check the current flag before you go. The City of Destin points to the Destin Beach Safety Facebook page, and in South Walton the fire district posts surf conditions on its website.
 
 ## Add a private evening for two

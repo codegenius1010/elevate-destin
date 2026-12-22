@@ -36,7 +36,7 @@ related:
   - spas-in-destin
 ---
 
-The best things to do on 30A come down to picking a town or two and slowing down. Scenic Highway 30A runs along the Gulf through South Walton, east of Destin, and strings together a dozen small beach neighborhoods, each with its own look: Seaside's pastel cottages, Alys Beach's white stucco, Grayton Beach's old-Florida streets. Between them you get three state parks, rare coastal dune lakes and a paved bike path that ties it all together. Here is how we would split a day or a weekend, town by town, from the point of view of people who live a short drive west in Destin.
+The best things to do on 30A come down to picking a town or two and slowing down. Scenic Highway 30A runs along the Gulf through South Walton, east of Destin, and strings together a dozen small beach neighborhoods, each with its own look: Seaside's pastel cottages, [Alys Beach](https://alysbeach.com/)'s white stucco, Grayton Beach's old-Florida streets. Between them you get three state parks, rare coastal dune lakes and a paved bike path that ties it all together. Here is how we would split a day or a weekend, town by town, from the point of view of people who live a short drive west in Destin.
 
 One note before you go: hours, parking rates and events change. Everything below comes from Visit South Walton, the towns' own sites and state sources as of December 17, 2026. Check the business or park the day you go.
 
@@ -98,7 +98,7 @@ For food and drink, the Santa Rosa Beach listing includes Idyll Hounds Brewing C
 
 **The coastal dune lakes.** Walton County has 15 named coastal dune lakes, according to Visit South Walton, and the same kind of lake is found in only a handful of places worldwide, such as Madagascar, Australia, New Zealand and Oregon. Each lake has an "outfall," an intermittent channel to the Gulf that lets fresh and salt water mix. You can see them up close at Grayton Beach and Topsail Hill Preserve state parks, which give direct access to the lakes, and from Western Lake in WaterColor.
 
-**The three state parks.** Florida's coastal access guide lists three parks that protect these lakes: Grayton Beach State Park (2,228 acres), Deer Lake State Park (1,995 acres) and Topsail Hill Preserve State Park (1,640 acres). Expect beaches, big dunes, nature trails and fishing. State parks charge an entry fee, so check current fees and hours at floridastateparks.org before you go.
+**The three state parks.** [Florida's coastal access guide](https://floridadep.gov/rcp/coastal-access-guide/content/walton-county) lists three parks that protect these lakes: Grayton Beach State Park (2,228 acres), Deer Lake State Park (1,995 acres) and Topsail Hill Preserve State Park (1,640 acres). Expect beaches, big dunes, nature trails and fishing. State parks charge an entry fee, so check current fees and hours at floridastateparks.org before you go.
 
 **Point Washington State Forest.** Inland, the forest covers 15,000 acres with more than 27 miles of trails, including the 30A Trail, which connects to the Eastern Lake Trail.
 
@@ -106,7 +106,7 @@ For food and drink, the Santa Rosa Beach listing includes Idyll Hounds Brewing C
 
 ## How to plan a 30A day trip from Destin
 
-**Parking.** This is the part that catches visitors. Visit South Walton's parking guide notes that Rosemary Beach and Alys Beach have no public beach access, so plan your beach time elsewhere. Regional beach accesses such as Ed Walline (Gulf Place), Santa Clara (Seagrove), Gulfview Heights and the three Inlet Beach accesses offer free parking, with limited spaces. Paid lots are listed in WaterColor, Grayton Beach and Blue Mountain Beach, and Seaside has paid parking plus free 15-minute spots for quick stops.
+**Parking.** This is the part that catches visitors. [Visit South Walton's parking guide](https://www.visitsouthwalton.com/blog/guide-beach-parking-transportation/) notes that Rosemary Beach and Alys Beach have no public beach access, so plan your beach time elsewhere. Regional beach accesses such as Ed Walline (Gulf Place), Santa Clara (Seagrove), Gulfview Heights and the three Inlet Beach accesses offer free parking, with limited spaces. Paid lots are listed in WaterColor, Grayton Beach and Blue Mountain Beach, and Seaside has paid parking plus free 15-minute spots for quick stops.
 
 **Shuttles.** The guide lists a free Walton County Beach Park and Ride and a free Seaside Shuttle, both running daily. Check current routes and times before you count on them.
 

@@ -45,9 +45,9 @@ Every rate here comes from the network or processor's own published pricing, as 
 
 When a customer taps a card at your register in Destin, several companies each take a piece.
 
-**Interchange.** This is the largest piece in most cases. Visa describes interchange as a transfer fee between financial institutions: the bank that serves you (the acquirer) pays it to the bank that issued your customer's card. Visa is explicit that merchants do not pay interchange directly. You pay a "merchant discount" to your own financial institution, and interchange is built into it.
+**Interchange.** This is the largest piece in most cases. [Visa describes interchange](https://www.visa.com/en-us/support/business/regulation-fees) as a transfer fee between financial institutions: the bank that serves you (the acquirer) pays it to the bank that issued your customer's card. Visa is explicit that merchants do not pay interchange directly. You pay a "merchant discount" to your own financial institution, and interchange is built into it.
 
-Interchange varies by card type and how the card is taken. Visa's published table, effective October 24, 2026, includes:
+Interchange varies by card type and how the card is taken. [Visa's published table](https://usa.visa.com/content/dam/VCOM/download/merchants/visa-usa-interchange-reimbursement-fees.pdf), effective October 24, 2026, includes:
 
 | Visa card and transaction type | Interchange rate (effective October 24, 2026) |
 | --- | --- |
@@ -58,7 +58,7 @@ Interchange varies by card type and how the card is taken. Visa's published tabl
 
 The spread is the point. On a $50 sale, the regulated debit rate works out to about 24 cents, before the small fraud-prevention adjustment Visa notes for some issuers. The non-qualified credit rate on the same sale is about $1.68.
 
-The low debit rate comes from the Federal Reserve's Regulation II, which limits interchange for large debit card issuers; certain small issuers are exempt.
+The low debit rate comes from the [Federal Reserve's Regulation II](https://www.federalreserve.gov/paymentsystems/regii-about.htm), which limits interchange for large debit card issuers; certain small issuers are exempt.
 
 **Network fees.** The card brands also charge their own fees, often labeled "assessments" or "network fees" on a statement. Your processor does not set them.
 
@@ -70,7 +70,7 @@ Processors package those layers in four common ways. Knowing which one you have 
 
 ### Flat-rate pricing
 
-You pay one published rate for a type of transaction, no matter which card the customer uses. This is how Square, Stripe and PayPal price their standard plans. As of December 2026:
+You pay one published rate for a type of transaction, no matter which card the customer uses. This is how [Square](https://squareup.com/us/en/pricing), [Stripe](https://stripe.com/pricing) and [PayPal](https://www.paypalobjects.com/marketing/ua/pdf/US/us-merchant-fees-23-november-2026.pdf) price their standard plans. As of December 2026:
 
 | Processor | In-person | Online | Keyed-in or card on file |
 | --- | --- | --- | --- |
@@ -106,8 +106,8 @@ Merchant statements are not standardized, but most include the same kinds of cha
 - **Interchange and network or assessment fees.** Shown separately on interchange-plus statements, bundled on flat-rate and tiered ones.
 - **Monthly or account fees.** Statement fees, gateway fees, software or POS subscriptions and minimum-volume fees.
 - **Equipment fees.** Terminal leases or rentals. Check the term and whether you can return the equipment.
-- **PCI fees.** PCI DSS is the card industry's baseline of technical and operational requirements for protecting card data, set by the PCI Security Standards Council and enforced through the card brands and acquirers. Some processors charge a PCI fee, or an extra one if you have not completed their compliance steps. Ask what it covers and how to avoid the extra one.
-- **Chargeback fees.** When a customer disputes a charge with their bank, the processor may charge you a fee on top of the reversed sale. Square says it does not charge chargeback fees. PayPal lists a $20 chargeback fee for card transactions not processed through a buyer's PayPal account. Stripe charges dispute fees that vary by region and returns its "dispute countered" fee if you win the dispute.
+- **PCI fees.** [PCI DSS](https://www.pcisecuritystandards.org/standards/pci-dss/) is the card industry's baseline of technical and operational requirements for protecting card data, set by the PCI Security Standards Council and enforced through the card brands and acquirers. Some processors charge a PCI fee, or an extra one if you have not completed their compliance steps. Ask what it covers and how to avoid the extra one.
+- **Chargeback fees.** When a customer disputes a charge with their bank, the processor may charge you a fee on top of the reversed sale. [Square says](https://squareup.com/help/us/en/article/5068-what-are-square-s-fees) it does not charge chargeback fees. PayPal lists a $20 chargeback fee for card transactions not processed through a buyer's PayPal account. Stripe charges [dispute fees](https://support.stripe.com/questions/understanding-dispute-fees) that vary by region and returns its "dispute countered" fee if you win the dispute.
 
 To find your real cost, add up every fee on the statement and divide by your total card sales for the month. That effective rate is the number to compare between processors, not the headline rate.
 
@@ -127,15 +127,15 @@ Most savings come from the markup and from how cards are taken, not from interch
 
 Can you pass the cost to customers? That depends on card network rules and state law.
 
-**Card network rules.** Visa's surcharging guidance says surcharges apply only to credit transactions in the U.S., and debit and prepaid cards cannot be surcharged. You must notify your acquirer 30 days before you start, disclose the surcharge at the point of entry and at the point of sale, and show the surcharge as its own line on the receipt. The surcharge cannot exceed your cost of acceptance, and Visa caps it at 3%. According to a law firm summary of the change, Visa lowered its cap from 4% to 3% effective April 15, 2023, while Mastercard's cap remained 4%. Check your processor's current guidance for each card brand you accept.
+**Card network rules.** [Visa's surcharging guidance](https://www.visa.cl/content/dam/VCOM/global/support-legal/documents/merchant-surcharging-considerations-and-requirements.pdf) says surcharges apply only to credit transactions in the U.S., and debit and prepaid cards cannot be surcharged. You must notify your acquirer 30 days before you start, disclose the surcharge at the point of entry and at the point of sale, and show the surcharge as its own line on the receipt. The surcharge cannot exceed your cost of acceptance, and Visa caps it at 3%. According to [a law firm summary of the change](https://www.afslaw.com/perspectives/alerts/visa-reduces-its-merchant-surcharge-cap-3-effective-april-15-2023-merchants), Visa lowered its cap from 4% to 3% effective April 15, 2023, while Mastercard's cap remained 4%. Check your processor's current guidance for each card brand you accept.
 
-**Florida's surcharge law.** Section 501.0117 of the Florida Statutes says a seller may not add a surcharge for paying by credit card, while it allows a discount for paying by cash or other means. In 2015, the U.S. Court of Appeals for the Eleventh Circuit held in *Dana's Railroad Supply v. Attorney General* that the surcharge ban was unconstitutional, and in 2017 the U.S. Supreme Court declined to review that decision.
+**Florida's surcharge law.** [Section 501.0117 of the Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2025/501.0117) says a seller may not add a surcharge for paying by credit card, while it allows a discount for paying by cash or other means. In 2015, the U.S. Court of Appeals for the Eleventh Circuit held in [*Dana's Railroad Supply v. Attorney General*](https://www.guptawessler.com/wp-content/uploads/2015/11/Danas-CA11-decision.pdf) that the surcharge ban was unconstitutional, and in 2017 the U.S. Supreme Court [declined to review that decision](https://www.scotusblog.com/cases/case-files/bondi-v-danas-railroad-supply/).
 
 The statute has not been repealed, though, and how it applies today is a legal question we can't answer for you. Talk to a Florida attorney and your processor before you add a surcharge. This is general information, not legal advice.
 
 **Cash discounts.** Florida's statute allows discounts for paying by cash or other means: a lower price for cash rather than an extra charge for cards. Disclose it clearly, and ask your processor about its rules for cash discount programs.
 
-**Restaurants: the operations charge law.** Starting July 1, 2026, Florida's section 509.214 treats credit card surcharges at public food service establishments as an "operations charge." Our reading is that restaurants must show the amount or percentage and its purpose on menus, contracts and ordering platforms, note it on the bill, and list it on its own line on the receipt. Read the statute itself and ask your attorney how it applies to your restaurant.
+**Restaurants: the operations charge law.** Starting July 1, 2026, Florida's [section 509.214](https://www.flsenate.gov/Laws/Statutes/2025/509.214) treats credit card surcharges at public food service establishments as an "operations charge." Our reading is that restaurants must show the amount or percentage and its purpose on menus, contracts and ordering platforms, note it on the bill, and list it on its own line on the receipt. Read the statute itself and ask your attorney how it applies to your restaurant.
 
 ## When a processing review pays off
 

@@ -63,13 +63,13 @@ The best things to do in Destin for couples are a sunset from a quiet beach, an 
 
 If you only do one romantic thing in Destin, make it a sunset on the sand. The trick is picking a beach where you are not shoulder to shoulder with a hundred other people.
 
-**Henderson Beach State Park** is our first choice. VISIT FLORIDA describes it as a 208-acre state park with more than a mile of white sand beach, six pavilions with grills and picnic tables, and a paved road open to bicycles. With dunes instead of condo towers behind you, it feels a long way from the strip. A few practical notes:
+**Henderson Beach State Park** is our first choice. [VISIT FLORIDA](https://visitflorida.com/travel-ideas/articles/beach-guide-destin) describes it as a 208-acre state park with more than a mile of white sand beach, six pavilions with grills and picnic tables, and a paved road open to bicycles. With dunes instead of condo towers behind you, it feels a long way from the strip. A few practical notes:
 
 - The park brochure lists hours of 8 a.m. until sunset, every day, and an entrance fee is required. The state park website also describes a day-use reservation system, so check the [Florida State Parks page](https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park) before you go.
 - The park's three-quarter-mile nature trail winds through the dunes and, in places, looks out over the Gulf. Walk it an hour before sunset, then head down to the water.
 - VISIT FLORIDA notes there are no lifeguards, so swim at your own risk and watch the beach flags.
 
-**City beach parks.** The City of Destin runs several smaller beach parks. Norriego Point Beach Park is about nine acres, with an overlook of the East Pass, restrooms and showers, and a small lot of 27 spaces. The Shore at Crystal Beach has a covered picnic area. Small lots fill fast in summer, so an evening visit is often easier than midday.
+**City beach parks.** [The City of Destin](https://www.cityofdestin.com/281/Beach-Information) runs several smaller beach parks. Norriego Point Beach Park is about nine acres, with an overlook of the East Pass, restrooms and showers, and a small lot of 27 spaces. The Shore at Crystal Beach has a covered picnic area. Small lots fill fast in summer, so an evening visit is often easier than midday.
 
 One rule on every Destin beach: the city lists pets, fires, fireworks, glass, littering and vehicles as not allowed. Plan your sunset picnic around that, and pack out what you bring.
 
@@ -77,47 +77,47 @@ One rule on every Destin beach: the city lists pets, fires, fireworks, glass, li
 
 Seeing the sky change color from the water is one of the most romantic things to do in Destin, and there is an option for every budget and dress code.
 
-**Sunset and dolphin cruise.** The SOL y LUNA, a 54-foot yacht, runs a Sunset & Dolphin Cruise from Baytowne Marina in Sandestin. The resort lists it at 6:30 PM, lasting about an hour and a half on Choctawhatchee Bay with a narrated look for dolphins. Times change with the season, so confirm before you book.
+**Sunset and dolphin cruise.** The [SOL y LUNA](https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise), a 54-foot yacht, runs a Sunset & Dolphin Cruise from Baytowne Marina in Sandestin. The resort lists it at 6:30 PM, lasting about an hour and a half on Choctawhatchee Bay with a narrated look for dolphins. Times change with the season, so confirm before you book.
 
-**Dinner cruise.** For a dressed-up evening, the SOLARIS is a custom-built 125-foot dining yacht with three decks of indoor and outdoor space. Sandestin says it runs dinner and dancing cruises weekly, year-round, with live music and a sky deck for stargazing. Prices and schedules are not listed on the resort pages, so check the booking page first.
+**Dinner cruise.** For a dressed-up evening, the [SOLARIS](https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise) is a custom-built 125-foot dining yacht with three decks of indoor and outdoor space. Sandestin says it runs dinner and dancing cruises weekly, year-round, with live music and a sky deck for stargazing. Prices and schedules are not listed on the resort pages, so check the booking page first.
 
 **From the Destin Harbor.** Many independent captains run sunset and dolphin cruises from the harbor, from big group boats to small private charters. If you want privacy, ask specifically for a private charter, and confirm the dock, the length of the trip, and whether you can bring your own drinks. Our [Destin sunset cruise guide](/blog/destin-sunset-cruise/) compares the types.
 
 ## Paddle the harbor, or kayak after dark
 
-If you would rather do the work yourselves, rent a kayak or paddleboard. Kitty Hawk Kites at HarborWalk Village lists kayak and stand-up paddleboard rentals at its Destin Harbor shop, so you can launch, paddle the harbor and be back in time for lunch on the boardwalk. Morning is usually the calmest water.
+If you would rather do the work yourselves, rent a kayak or paddleboard. [Kitty Hawk Kites](https://www.kittyhawk.com/locations/destin-kitty-hawk-kites) at HarborWalk Village lists kayak and stand-up paddleboard rentals at its Destin Harbor shop, so you can launch, paddle the harbor and be back in time for lunch on the boardwalk. Morning is usually the calmest water.
 
-For something more memorable, Get Up and Go Kayaking, which launches in Mary Esther, west of Destin, runs a guided Sunset Clear Kayak Tour and a night Glow Tour, each about an hour and a half, in clear kayaks with lights that show the water below. It is a good choice when one of you is a confident paddler and the other is not, since a guide sets the pace.
+For something more memorable, [Get Up and Go Kayaking](https://getupandgokayaking.com/locations/destin/), which launches in Mary Esther, west of Destin, runs a guided Sunset Clear Kayak Tour and a night Glow Tour, each about an hour and a half, in clear kayaks with lights that show the water below. It is a good choice when one of you is a confident paddler and the other is not, since a guide sets the pace.
 
 ## Spend a morning at Crab Island
 
 Crab Island is the most Destin thing you can do as a couple, and it is more fun than the name suggests. It is a submerged sandbar in Choctawhatchee Bay, on the north side of the Destin Bridge, just inside the East Pass. Most of it sits in roughly one to four feet of water, so you can stand, float and wander from boat to boat.
 
-- **You need a boat.** VISIT FLORIDA and DestinFlorida.com are both clear that you cannot swim there: the currents are too strong. Rent a pontoon, book a shuttle or captained tour, or paddle out only if you are both strong paddlers.
+- **You need a boat.** VISIT FLORIDA and [DestinFlorida.com](https://destinflorida.com/things-to-do/crab-island) are both clear that you cannot swim there: the currents are too strong. Rent a pontoon, book a shuttle or captained tour, or paddle out only if you are both strong paddlers.
 - **Go early, near high tide.** DestinFlorida.com says high tide brings clearer Gulf water and suggests the first couple of hours after it. Mornings are also calmer than the afternoon crowd.
 - **Bring your own drinks.** Alcohol is no longer sold at Crab Island, though you may bring your own. Leave the glass at home, bring cash for the food vendors, and keep a sober captain.
 
-If you would rather not drive a boat, Sandestin's SOL y LUNA runs a 4.5-hour Crab Island cruise with a narrated eco-tour, floats and water toys.
+If you would rather not drive a boat, Sandestin's SOL y LUNA runs a [4.5-hour Crab Island cruise](https://www.sandestin.com/crab-island-and-dinner-cruises) with a narrated eco-tour, floats and water toys.
 
 ## Walk the dunes at Topsail Hill
 
-For a quiet morning away from the crowds, drive east to Topsail Hill Preserve State Park, on Scenic Highway 30A in Santa Rosa Beach. The park brochure describes 1,640 acres of beach, rare coastal dune lakes and old-growth longleaf pine, with the 2.5-mile Morris Lake Nature Trail running along a dune lake. A tram runs from the day-use lot to the beach, or you can walk or bike the trail down. It opens at 8 a.m., closes at sunset, and charges an entrance fee.
+For a quiet morning away from the crowds, drive east to [Topsail Hill Preserve State Park](https://www.floridastateparks.org/parks-and-trails/topsail-hill-preserve-state-park), on Scenic Highway 30A in Santa Rosa Beach. The park brochure describes 1,640 acres of beach, rare coastal dune lakes and old-growth longleaf pine, with the 2.5-mile Morris Lake Nature Trail running along a dune lake. A tram runs from the day-use lot to the beach, or you can walk or bike the trail down. It opens at 8 a.m., closes at sunset, and charges an entrance fee.
 
 ## Spend an evening at Baytowne Wharf or HarborWalk Village
 
 Destin's two waterfront villages are made for a walk-around date.
 
-**The Village of Baytowne Wharf** sits inside Sandestin Golf and Beach Resort in Miramar Beach, with specialty stores, restaurants, galleries and nightlife around a lagoon. If you are visiting between January and April, look for Bubbly Baytowne: Sandestin lists it on selected Thursdays as a free sip-and-shop evening for guests 21 and over.
+**[The Village of Baytowne Wharf](https://www.sandestin.com/baytowne-wharf)** sits inside Sandestin Golf and Beach Resort in Miramar Beach, with specialty stores, restaurants, galleries and nightlife around a lagoon. If you are visiting between January and April, look for Bubbly Baytowne: Sandestin lists it on selected Thursdays as a free sip-and-shop evening for guests 21 and over.
 
 **HarborWalk Village** sits on the Destin Harbor, with more than 60 merchants and waterfront dining, plus live music and fireworks around big holidays. Event nights change from year to year, so check the calendar for your dates.
 
 ## Dinner with a view
 
-A long dinner is still the backbone of a good date. For the view, Beach Walk Café at the Henderson Park Inn calls itself the only fine dining directly on the Gulf, and The Edge and Marina Cafe look out over the Destin Harbor. For a full resort evening, Hilton Sandestin Beach pairs Seagar's Prime Steaks & Seafood with its Serenity by the Sea Spa, so there is no driving between the two. Book ahead in spring and summer, and see our [romantic restaurants guide](/blog/romantic-restaurants-in-destin/) for more tables and how to get one.
+A long dinner is still the backbone of a good date. For the view, [Beach Walk Café](https://www.hendersonparkinn.com/dine/beachwalk-cafe/) at the Henderson Park Inn calls itself the only fine dining directly on the Gulf, and [The Edge](https://edgeseafood.com) and [Marina Cafe](https://www.marinacafe.com/) look out over the Destin Harbor. For a full resort evening, [Hilton Sandestin Beach](https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat) pairs Seagar's Prime Steaks & Seafood with its Serenity by the Sea Spa, so there is no driving between the two. Book ahead in spring and summer, and see our [romantic restaurants guide](/blog/romantic-restaurants-in-destin/) for more tables and how to get one.
 
 ## When it rains
 
-Summer storms usually pass within the hour, but a full rainy evening needs a plan. Catch a movie at the IMAX theater at Destin Commons, play a round at one of The Track's two 18-hole mini golf courses once the weather clears (its tracks close when wet), or turn it into a night in. Our [rainy day guide](/blog/things-to-do-in-destin-when-it-rains/) has more.
+Summer storms usually pass within the hour, but a full rainy evening needs a plan. Catch a movie at the IMAX theater at [Destin Commons](https://destincommons.com/enjoy-entertainment/experiences/), play a round at one of [The Track's](https://funatthetrack.com/pages/destin-location) two 18-hole mini golf courses once the weather clears (its tracks close when wet), or turn it into a night in. Our [rainy day guide](/blog/things-to-do-in-destin-when-it-rains/) has more.
 
 ## A one-day plan for couples in Destin
 

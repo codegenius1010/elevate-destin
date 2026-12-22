@@ -113,8 +113,27 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1968,
+		"externalLinks": [
+			"https://30awinefestival.com/",
+			"https://alysbeach.com/events/",
+			"https://alysbeachcrafted.com/",
+			"https://digitalgraffiti.com/",
+			"https://rosemarybeach.com/?p=16995",
+			"https://rosemarybeach.com/events/tree-lighting-ceremony-2/",
+			"https://runsignup.com/Race/Info/FL/RosemaryBeach/30A10K",
+			"https://runsignup.com/Race/Info/FL/Seaside/SeasideSchoolHalfMarathonand5K",
+			"https://seasidefl.com/events/",
+			"https://seasidefl.com/news/a-toast-to-33/",
+			"https://seasidefl.com/news/celebrate-the-magic-of-the-holidays/",
+			"https://seasidefl.com/news/your-guide-to-seasides-2026-fourth-of-july-activities/",
+			"https://www.culturalartsalliance.com/30a-songwriters-festival/",
+			"https://www.culturalartsalliance.com/event-details/39th-annual-artsquest-fine-arts-festival",
+			"https://www.culturalartsalliance.com/signature-events",
+			"https://www.dcwaf.org/harvest-festival/",
+			"https://www.rosemarybeach.com/events/",
+			"https://www.watercolorresort.com/mountainfilm.html"
+		],
+		"wordCount": 1973,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -214,8 +233,16 @@ export default [
 			"/blog/missed-call-text-back/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1909,
+		"externalLinks": [
+			"https://smith.ai/",
+			"https://support.goto.com/connect/help/set-up-and-use-ai-receptionist",
+			"https://www.cooley.com/news/insight/2024/2024-02-15-fcc-ai-generated-robocalls-illegal-under-the-tcpa",
+			"https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0934/Sections/0934.03.html",
+			"https://www.orrick.com/insights/2024/02/Did-the-FCC-Really-Ban-AI-Generated-Voice-Calls-No-But-Restrictions-Apply",
+			"https://www.verizon.com/support/call-forwarding-faqs/",
+			"https://www.zoom.com/en/products/voip-phone/features/ai-receptionist/"
+		],
+		"wordCount": 1913,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -324,8 +351,21 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1973,
+		"externalLinks": [
+			"https://flyvps.com/",
+			"https://myfwc.com/boating/regulations/",
+			"https://www.ajsdestin.com/",
+			"https://www.baytownewharf.com/where_to_go.php?type=41",
+			"https://www.flsenate.gov/Laws/Statutes/2025/0316.1936",
+			"https://www.harryts.com/",
+			"https://www.marinacafe.com/",
+			"https://www.nps.gov/guis/learn/news/crab-island-cua.htm",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/",
+			"https://www.thebachboat.com/",
+			"https://www.visitflorida.com/travel-ideas/articles/crab-island-off-destin-beach/",
+			"https://www.weather.gov/safety/hurricane-plan"
+		],
+		"wordCount": 1974,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -441,8 +481,18 @@ export default [
 			"/date-nights/",
 			"/events/"
 		],
-		"externalLinks": [],
-		"wordCount": 1807,
+		"externalLinks": [
+			"https://destinfishingrodeo.org/?p=45",
+			"https://myfwc.com/fishing/saltwater/recreational/",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.destinfwb.com/explore/beaches/beach-flags-and-safety/",
+			"https://www.destinseafoodfest.com/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.sandestin.com/things-to-do/events/emerald-coast-blue-marlin-classic",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/",
+			"https://www.weather.gov/safety/hurricane"
+		],
+		"wordCount": 1810,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -553,7 +603,17 @@ export default [
 			"/date-nights/fire-and-ice/"
 		],
 		"externalLinks": [
-			"https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders"
+			"https://getblys.com/us/locations/couples-massage-destin-fl/",
+			"https://mqa-internet.doh.state.fl.us/MQASearchServices/HealthCareProviders",
+			"https://myeleos.net/services/massages/couples-massage/",
+			"https://omrelaxationspa.com/",
+			"https://thepearlrb.com/experience/spa",
+			"https://www.emeraldcoastmassage.net/",
+			"https://www.flsenate.gov/Laws/Statutes/2025/480.0465",
+			"https://www.hendersonbeachresort.com/spa",
+			"https://www.hoteleffie.com/spa-lilliana",
+			"https://www.serenitybytheseaspa.com/romantic-spa-day/",
+			"https://www.surfsidespa.com/"
 		],
 		"wordCount": 1924,
 		"readingMinutes": 8,
@@ -670,8 +730,18 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1998,
+		"externalLinks": [
+			"https://crabisland.com/getting-to-crab-island/",
+			"https://myfwc.com/boating/regulations/",
+			"https://myfwc.com/boating/regulations/liveries/",
+			"https://myfwc.com/boating/safety-education/temporary-certificate/",
+			"https://myokaloosa.gov/node/358",
+			"https://tidesandcurrents.noaa.gov/benchmarks/8729511.html",
+			"https://www.nps.gov/guis/learn/news/crab-island-cua.htm",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/",
+			"https://www.visitflorida.com/travel-ideas/articles/crab-island-off-destin-beach/"
+		],
+		"wordCount": 2000,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -778,8 +848,24 @@ export default [
 			"/events/",
 			"/partners/"
 		],
-		"externalLinks": [],
-		"wordCount": 1975,
+		"externalLinks": [
+			"https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+			"https://squareup.com/us/en/pricing",
+			"https://stripe.com/pricing",
+			"https://support.stripe.com/questions/understanding-dispute-fees",
+			"https://usa.visa.com/content/dam/VCOM/download/merchants/visa-usa-interchange-reimbursement-fees.pdf",
+			"https://www.afslaw.com/perspectives/alerts/visa-reduces-its-merchant-surcharge-cap-3-effective-april-15-2023-merchants",
+			"https://www.federalreserve.gov/paymentsystems/regii-about.htm",
+			"https://www.flsenate.gov/Laws/Statutes/2025/501.0117",
+			"https://www.flsenate.gov/Laws/Statutes/2025/509.214",
+			"https://www.guptawessler.com/wp-content/uploads/2015/11/Danas-CA11-decision.pdf",
+			"https://www.paypalobjects.com/marketing/ua/pdf/US/us-merchant-fees-23-november-2026.pdf",
+			"https://www.pcisecuritystandards.org/standards/pci-dss/",
+			"https://www.scotusblog.com/cases/case-files/bondi-v-danas-railroad-supply/",
+			"https://www.visa.cl/content/dam/VCOM/global/support-legal/documents/merchant-surcharging-considerations-and-requirements.pdf",
+			"https://www.visa.com/en-us/support/business/regulation-fees"
+		],
+		"wordCount": 1980,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -892,9 +978,25 @@ export default [
 			"/date-nights/"
 		],
 		"externalLinks": [
-			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park"
+			"https://baysouthwalton.com",
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://edgeseafood.com",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://www.emeraldgrande.com/harborwalk-village/",
+			"https://www.escapology.com/destin-fl/",
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park",
+			"https://www.hendersonparkinn.com/dine/beachwalk-cafe/",
+			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat",
+			"https://www.kittyhawk.com/locations/destin-kitty-hawk-kites",
+			"https://www.marinacafe.com/",
+			"https://www.mattiekellyartscenter.org/",
+			"https://www.sandestin.com/dine/cote-de-vinci",
+			"https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise",
+			"https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise",
+			"https://www.seagars.com/"
 		],
-		"wordCount": 1307,
+		"wordCount": 1309,
 		"readingMinutes": 6,
 		"h1Count": 0
 	},
@@ -950,7 +1052,7 @@ export default [
 			"unique-date-night-ideas"
 		],
 		"factCheckedAt": "2026-12-22",
-		"excerpt": "The best date night in Panama City Beach starts at sunset. Walk out on the Russell-Fields City Pier, or grab a table at Schooners, which fires a cannon every night when the sun goes down. Then have dinner on the Grand Lagoon or in Historic St. Andrews. After that, the PCB Wheel at Pier Park, a sunse",
+		"excerpt": "The best date night in Panama City Beach starts at sunset. Walk out on the Russell-Fields City Pier, or grab a table at Schooners , which fires a cannon every night when the sun goes down. Then have dinner on the Grand Lagoon or in Historic St. Andrews . After that, the PCB Wheel at Pier Park, a sun",
 		"toc": [
 			{
 				"id": "panama-city-beach-date-night-ideas-at-a-glance",
@@ -1013,8 +1115,24 @@ export default [
 			"/blog/unique-date-night-ideas/",
 			"/date-nights/"
 		],
-		"externalLinks": [],
-		"wordCount": 1193,
+		"externalLinks": [
+			"https://destinationpanamacity.com/neighborhoods/st-andrews-panama-city/",
+			"https://historicstandrews.com/",
+			"https://pcb.thegrandmarlin.com/",
+			"https://saltwater-grill-pcb.squarespace.com",
+			"https://schooners.com",
+			"https://www.baycountyfl.gov/300/MB-Miller-County-Pier",
+			"https://www.captanderson.com/",
+			"https://www.imax.com/es/theatres/grand-pier-park-16-imax",
+			"https://www.islandtimesailing.com/",
+			"https://www.panamacityescape.com/escape-rooms/",
+			"https://www.pccenterforthearts.com/",
+			"https://www.shellislandshuttle.com/",
+			"https://www.uncleerniesbayfrontgrill.com/",
+			"https://www.visitpanamacitybeach.com/faqs/",
+			"https://www.wonderworksonline.com/panama-city-beach/"
+		],
+		"wordCount": 1197,
 		"readingMinutes": 5,
 		"h1Count": 0
 	},
@@ -1076,7 +1194,7 @@ export default [
 			"unique-date-night-ideas"
 		],
 		"factCheckedAt": "2026-12-22",
-		"excerpt": "The best date night in Pensacola pairs a sunset on Pensacola Beach with dinner downtown on Palafox Street. After that, add a show at the 1925 Saenger Theatre, a glow-in-the-dark kayak on the sound, or the monthly Gallery Night. Pensacola has two very different date settings, linked by the bridges ov",
+		"excerpt": "The best date night in Pensacola pairs a sunset on Pensacola Beach with dinner downtown on Palafox Street. After that, add a show at the 1925 Saenger Theatre , a glow-in-the-dark kayak on the sound, or the monthly Gallery Night. Pensacola has two very different date settings, linked by the bridges o",
 		"toc": [
 			{
 				"id": "pensacola-date-night-ideas-at-a-glance",
@@ -1135,9 +1253,29 @@ export default [
 			"/date-nights/"
 		],
 		"externalLinks": [
-			"https://www.gallerynightpensacola.org/"
+			"https://downtownpensacola.com/businesses/global-grill",
+			"https://escapeonpalafox.com/",
+			"https://fdot.gov/info/PensacolaBay",
+			"https://glowpaddle.com/rentals/",
+			"https://myescambia.com/pensacolabeachpass",
+			"https://pensacola.thegrandmarlin.com/",
+			"https://pensacolabeachboardwalk.com/boardwalk/about.html",
+			"https://pensacolaopera.com/about/",
+			"https://pensacolasymphony.com/",
+			"https://visitpensacolabeach.com/",
+			"https://www.gallerynightpensacola.org/",
+			"https://www.jacksonsrestaurant.com/",
+			"https://www.navalaviationmuseum.org/museum-faqs/",
+			"https://www.nps.gov/guis/planyourvisit/fort-pickens-area.htm",
+			"https://www.pensacolalighthouse.org/",
+			"https://www.pensacolalittletheatre.com/",
+			"https://www.pensacolasaenger.com/page/history",
+			"https://www.restaurantiron.com/",
+			"https://www.sevillequarter.com/",
+			"https://www.visitpensacola.com/beaches/national-seashore/",
+			"https://www.visitpensacolabeach.com/things-to-do-gulf-pier/"
 		],
-		"wordCount": 1254,
+		"wordCount": 1260,
 		"readingMinutes": 5,
 		"h1Count": 0
 	},
@@ -1261,8 +1399,26 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 2111,
+		"externalLinks": [
+			"https://baytownewharf.com/",
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://seasidefl.com/events",
+			"https://thevillagedoor.com/",
+			"https://www.ajsdestin.com/",
+			"https://www.budandalleys.com/",
+			"https://www.coyoteuglysaloon.com/destin/",
+			"https://www.emeraldgrande.com/harborwalk-village/",
+			"https://www.escapology.com/destin-fl/",
+			"https://www.hoteleffie.com/dining/",
+			"https://www.magicdestin.com/",
+			"https://www.mattiekellyartscenter.org/",
+			"https://www.rockdestin.com/",
+			"https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+			"https://www.southernstardolphincruise.com/"
+		],
+		"wordCount": 2114,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1380,8 +1536,17 @@ export default [
 			"/date-nights/",
 			"/date-nights/fire-and-ice/"
 		],
-		"externalLinks": [],
-		"wordCount": 1990,
+		"externalLinks": [
+			"https://buccaneerpiratecruise.com/",
+			"https://buccaneerpiratecruise.com/sunset-dolphin-cruise/",
+			"https://southernstardolphincruise.com/cruises/sunset/",
+			"https://sunquestcruises.com/",
+			"https://sunventurecruises.com/dolphin-cruises",
+			"https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html",
+			"https://www.sandestin.com/crab-island-and-dinner-cruises",
+			"https://www.timeanddate.com/sun/usa/destin"
+		],
+		"wordCount": 1992,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1495,8 +1660,20 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1845,
+		"externalLinks": [
+			"https://destincommons.com/enjoy-entertainment/happenings/",
+			"https://reefrangers.myfwc.com/lionfish-festival",
+			"https://www.cityofdestin.com/103/CommunityFamily-Events",
+			"https://www.dcwaf.org/",
+			"https://www.destinfishingrodeo.org/",
+			"https://www.destinfwb.com/explore/events/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.destinseafoodfest.com/",
+			"https://www.sandestin.com/things-to-do/events/40th-annual-sandestin-wine-festival",
+			"https://www.sandestin.com/things-to-do/events/baytowne-on-ice-ice-skating",
+			"https://www.sandestin.com/things-to-do/events/emerald-coast-blue-marlin-classic"
+		],
+		"wordCount": 1851,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -1618,8 +1795,21 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1984,
+		"externalLinks": [
+			"https://afarmamentmuseum.com/",
+			"https://myfwc.com/license/recreational/saltwater-fishing/",
+			"https://myokaloosa.gov/node/376",
+			"https://seasidefl.com/event/seaside-farmers-market/2026-12-12/",
+			"https://seasidefl.com/event/sounds-of-seaside-8/2026-12-02/",
+			"https://seasidefl.com/stay/seasides-green-spaces",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.destinfwb.com/blog/why-you-need-to-visit-norriego-point/",
+			"https://www.destinfwb.com/classes/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.gatorbeach.com/",
+			"https://www.visitsouthwalton.com/listing/timpoochee-trail"
+		],
+		"wordCount": 1990,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1721,8 +1911,17 @@ export default [
 			"/blog/local-seo-for-small-business/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1978,
+		"externalLinks": [
+			"https://support.google.com/business/answer/13597551?hl=en",
+			"https://support.google.com/business/answer/13762416?hl=en",
+			"https://support.google.com/business/answer/14114287?hl=en",
+			"https://support.google.com/business/answer/3038177?hl=en",
+			"https://support.google.com/business/answer/4569145?hl=en",
+			"https://support.google.com/business/answer/7107242?hl=en",
+			"https://www.seroundtable.com/google-business-profile-restrictions-double-41594.html",
+			"https://www.seroundtable.com/google-business-profiles-appeal-evidence-uploads-41641.html"
+		],
+		"wordCount": 1982,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1836,8 +2035,16 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1985,
+		"externalLinks": [
+			"https://www.cityofdestin.com/563/Parking",
+			"https://www.emeraldgrande.com/emerald-grande/blog/the-ultimate-guide-to-parking-at-harborwalk-village",
+			"https://www.emeraldgrande.com/emerald-grande/blog/theres-no-better-place-to-celebrate-americas-250th-birthday-than-the-destin-harbor",
+			"https://www.emeraldgrande.com/harborwalk-village",
+			"https://www.emeraldgrande.com/harborwalk-village-restaurants",
+			"https://www.emeraldgrande.com/harborwalk-village/shopping",
+			"https://www.emeraldgrande.com/harborwalk-village/water-activities"
+		],
+		"wordCount": 1988,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1935,8 +2142,18 @@ export default [
 			"/blog/local-seo-for-small-business/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1958,
+		"externalLinks": [
+			"https://business.google.com/us/business-profile/",
+			"https://clutch.co/web-designers/pricing",
+			"https://porkbun.com/products/domains",
+			"https://stripe.com/pricing",
+			"https://wordpress.com/pricing/",
+			"https://www.ada.gov/resources/web-guidance/",
+			"https://www.hostinger.com/website-builder",
+			"https://www.shopify.com/pricing",
+			"https://www.squarespace.com/pricing"
+		],
+		"wordCount": 1960,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -1972,7 +2189,7 @@ export default [
 			"small-business-marketing-ideas"
 		],
 		"factCheckedAt": "2026-12-17",
-		"excerpt": "How much does SEO cost? For most businesses that hire help, it is a monthly bill somewhere in the low thousands of dollars, but the honest answer is a wide range. Ahrefs, which polled 439 SEO providers, puts the average monthly retainer at $2,917 and found that local SEO averaged $1,557 a month. Clu",
+		"excerpt": "How much does SEO cost? For most businesses that hire help, it is a monthly bill somewhere in the low thousands of dollars, but the honest answer is a wide range. Ahrefs , which polled 439 SEO providers, puts the average monthly retainer at $2,917 and found that local SEO averaged $1,557 a month. Cl",
 		"toc": [
 			{
 				"id": "seo-pricing-at-a-glance",
@@ -2043,8 +2260,14 @@ export default [
 			"/blog/local-seo-for-small-business/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 2004,
+		"externalLinks": [
+			"https://ahrefs.com/blog/seo-pricing/",
+			"https://clutch.co/seo-firms/pricing",
+			"https://developers.google.com/search/docs/essentials/spam-policies",
+			"https://developers.google.com/search/docs/fundamentals/do-i-need-seo",
+			"https://support.google.com/webmasters/answer/9128668"
+		],
+		"wordCount": 2007,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2167,9 +2390,27 @@ export default [
 			"/blog/credit-card-processing-fees-for-small-business/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1953,
-		"readingMinutes": 8,
+		"externalLinks": [
+			"https://docs.stripe.com/disputes",
+			"https://docs.stripe.com/payment-links",
+			"https://docs.stripe.com/payouts",
+			"https://help.venmo.com/hc/en-us/articles/1500003204302",
+			"https://squareup.com/help/us/en/article/3808",
+			"https://squareup.com/help/us/en/article/3882-payment-disputes-walkthrough",
+			"https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+			"https://squareup.com/us/en/payments/tap-to-pay-android",
+			"https://stripe.com/pricing",
+			"https://stripe.com/us/resources/more/how-to-accept-credit-cards-as-a-small-business",
+			"https://stripe.com/us/resources/more/payment-processor-vs-payment-facilitator-how-they-are-different-and-how-to-choose-one",
+			"https://support.stripe.com/questions/signing-up-for-stripe-as-a-sole-proprietor-without-employer-id-number",
+			"https://www.apple.com/business/tap-to-pay-on-iphone/",
+			"https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+			"https://www.paypal.com/us/brc/article/funds-availability",
+			"https://www.pcisecuritystandards.org/merchants/",
+			"https://www.pcisecuritystandards.org/standards/pci-dss/"
+		],
+		"wordCount": 1956,
+		"readingMinutes": 9,
 		"h1Count": 0
 	},
 	{
@@ -2277,8 +2518,18 @@ export default [
 			"/blog/missed-call-text-back/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1988,
+		"externalLinks": [
+			"https://support.google.com/business/answer/14114287",
+			"https://support.google.com/business/answer/16816815",
+			"https://support.google.com/business/answer/3474050",
+			"https://support.google.com/business/answer/3474122",
+			"https://support.google.com/contributionpolicy/answer/7400114",
+			"https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers",
+			"https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+			"https://www.govinfo.gov/content/pkg/FR-2024-03-05/html/2024-04587.htm",
+			"https://www.govinfo.gov/content/pkg/FR-2024-08-22/html/2024-18519.htm"
+		],
+		"wordCount": 1989,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2395,8 +2646,28 @@ export default [
 			"/business/",
 			"/podcast/become-a-guest/"
 		],
-		"externalLinks": [],
-		"wordCount": 1979,
+		"externalLinks": [
+			"https://developers.google.com/my-business/content/qanda/change-log",
+			"https://support.google.com/business/answer/13161234",
+			"https://support.google.com/business/answer/14919062",
+			"https://support.google.com/business/answer/15300196",
+			"https://support.google.com/business/answer/3038177",
+			"https://support.google.com/business/answer/3039617",
+			"https://support.google.com/business/answer/3474050",
+			"https://support.google.com/business/answer/4569145",
+			"https://support.google.com/business/answer/6103862",
+			"https://support.google.com/business/answer/6303076",
+			"https://support.google.com/business/answer/7091",
+			"https://support.google.com/business/answer/7107242",
+			"https://support.google.com/business/answer/7249669",
+			"https://support.google.com/business/answer/7342169",
+			"https://support.google.com/business/answer/9049526",
+			"https://support.google.com/business/answer/9157481",
+			"https://support.google.com/business/answer/9455399",
+			"https://support.google.com/business/answer/9918094",
+			"https://www.seroundtable.com/google-maps-qa-feature-ask-40594.html"
+		],
+		"wordCount": 1981,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2492,8 +2763,14 @@ export default [
 			"/blog/local-seo-for-small-business/",
 			"/business/"
 		],
-		"externalLinks": [],
-		"wordCount": 1904,
+		"externalLinks": [
+			"https://support.google.com/business/answer/3474050",
+			"https://support.google.com/business/answer/4596773",
+			"https://support.google.com/contributionpolicy/answer/7400114",
+			"https://www.ftc.gov/business-guidance/resources/consumer-review-fairness-act-what-businesses-need-know",
+			"https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers"
+		],
+		"wordCount": 1906,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -2596,8 +2873,18 @@ export default [
 			"/podcast/",
 			"/podcast/become-a-guest/"
 		],
-		"externalLinks": [],
-		"wordCount": 1864,
+		"externalLinks": [
+			"https://developers.google.com/search/docs/appearance/structured-data/local-business",
+			"https://developers.google.com/search/docs/essentials/spam-policies",
+			"https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+			"https://support.google.com/business/answer/3038177",
+			"https://support.google.com/business/answer/3474122",
+			"https://support.google.com/business/answer/7091",
+			"https://support.google.com/business/answer/9918094",
+			"https://support.google.com/contributionpolicy/answer/7400114",
+			"https://support.google.com/webmasters/answer/7576553"
+		],
+		"wordCount": 1865,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -2704,8 +2991,19 @@ export default [
 			"/events/",
 			"/partners/"
 		],
-		"externalLinks": [],
-		"wordCount": 1997,
+		"externalLinks": [
+			"https://developers.google.com/search/docs/appearance/structured-data/local-business",
+			"https://restaurant.org/research-and-media/media/press-releases/persistent-cost-increases-and-enduring-demand-will-shape-the-restaurant-industry-in-2026/",
+			"https://schema.org/Restaurant",
+			"https://support.google.com/business/answer/6218037?hl=en",
+			"https://support.google.com/business/answer/9049526?hl=en",
+			"https://support.google.com/business/answer/9455840?hl=en",
+			"https://support.google.com/business/answer/9918094?hl=en",
+			"https://support.google.com/contributionpolicy/answer/7400114?hl=en",
+			"https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
+			"https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials"
+		],
+		"wordCount": 2000,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2806,8 +3104,16 @@ export default [
 			"/business/",
 			"/partners/"
 		],
-		"externalLinks": [],
-		"wordCount": 1947,
+		"externalLinks": [
+			"https://api.ctia.org/wp-content/uploads/2023/05/230523-CTIA-Messaging-Principles-and-Best-Practices-FINAL.pdf",
+			"https://docs.fcc.gov/public/attachments/DOC-424844A1.pdf",
+			"https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature",
+			"https://www.campaignregistry.com/",
+			"https://www.govinfo.gov/content/pkg/FR-2024-03-05/html/2024-04587.htm",
+			"https://www.twilio.com/docs/messaging/compliance/a2p-10dlc",
+			"https://www.verizon.com/support/call-forwarding-faqs/"
+		],
+		"wordCount": 1951,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -2909,7 +3215,12 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://seasidefl.com/event/seaside-new-years-eve-celebration",
+			"https://www.destinfwb.com/event/new-years-eve/50936/",
+			"https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
+			"https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/"
+		],
 		"wordCount": 1624,
 		"readingMinutes": 7,
 		"h1Count": 0
@@ -3014,7 +3325,21 @@ export default [
 			"/date-nights/fire-and-ice/",
 			"/events/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://visitflorida.com/travel-ideas/articles/beach-guide-destin",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.destinfwb.com/plan-your-trip/where-to-stay/",
+			"https://www.emeraldgrande.com/emerald-grande",
+			"https://www.hendersonbeachresort.com/",
+			"https://www.hendersonparkinn.com/",
+			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat",
+			"https://www.hoteleffie.com/",
+			"https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise",
+			"https://www.swfd.org/beach-safety",
+			"https://www.thepearlrb.com/",
+			"https://www.visitsouthwalton.com/",
+			"https://www.weather.gov/safety/hurricane"
+		],
 		"wordCount": 1978,
 		"readingMinutes": 9,
 		"h1Count": 0
@@ -3068,7 +3393,7 @@ export default [
 			"valentines-day-in-destin"
 		],
 		"factCheckedAt": "2026-12-17",
-		"excerpt": "The romantic restaurants in Destin, FL that couples plan around fall into two camps: tables with a view of the water at sunset, and dining rooms built for a long, slow dinner. On the view side, Beach Walk Café sits on the sand at the Henderson Park Inn, and The Edge and Marina Cafe look out over the",
+		"excerpt": "The romantic restaurants in Destin, FL that couples plan around fall into two camps: tables with a view of the water at sunset, and dining rooms built for a long, slow dinner. On the view side, Beach Walk Café sits on the sand at the Henderson Park Inn , and The Edge and Marina Cafe look out over th",
 		"toc": [
 			{
 				"id": "romantic-restaurants-in-destin-fl-at-a-glance",
@@ -3131,8 +3456,25 @@ export default [
 			"/date-nights/fire-and-ice/",
 			"/date-nights/signature-evening/"
 		],
-		"externalLinks": [],
-		"wordCount": 1984,
+		"externalLinks": [
+			"https://baysouthwalton.com",
+			"https://bitterrootdestin.com",
+			"https://budandalleys.com/",
+			"https://commelfo.com/",
+			"https://cotedevinci.com",
+			"https://destinfwb.com/listing/marina-cafe/293",
+			"https://edgeseafood.com",
+			"https://www.cafethirtya.com/",
+			"https://www.hendersonparkinn.com/",
+			"https://www.hendersonparkinn.com/dine/beachwalk-cafe/",
+			"https://www.hoteleffie.com/dining/ovide",
+			"https://www.marinacafe.com/",
+			"https://www.sandestin.com/dine/cote-de-vinci",
+			"https://www.seagars.com/",
+			"https://www.thelouisianalagniappe.com/",
+			"https://www.watercolorresort.com/dining/fish-out-of-water"
+		],
+		"wordCount": 1985,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -3245,7 +3587,19 @@ export default [
 			"/partners/",
 			"/podcast/become-a-guest/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://business.google.com/us/business-profile/",
+			"https://floridasbdc.org/",
+			"https://sbdc.uwf.edu/location/fort-walton-beach/",
+			"https://sbdc.uwf.edu/services/consulting/",
+			"https://support.google.com/google-ads/answer/2375420",
+			"https://www.destinchamber.com/",
+			"https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers",
+			"https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking",
+			"https://www.fwbchamber.org/",
+			"https://www.sba.gov/business-guide/manage-your-business/marketing-sales",
+			"https://www.sba.gov/local-assistance"
+		],
 		"wordCount": 1986,
 		"readingMinutes": 9,
 		"h1Count": 0
@@ -3358,8 +3712,22 @@ export default [
 			"/date-nights/",
 			"/events/"
 		],
-		"externalLinks": [],
-		"wordCount": 1963,
+		"externalLinks": [
+			"https://bestdestinmassage.com",
+			"https://floridasmassagetherapy.gov/",
+			"https://omrelaxationspa.com",
+			"https://thepearlrb.com/experience/spa",
+			"https://www.emeraldgrande.com/emerald-grande/spa",
+			"https://www.flsenate.gov/Laws/Statutes/2025/400.9935",
+			"https://www.flsenate.gov/Laws/Statutes/2025/480.043",
+			"https://www.hendersonbeachresort.com/spa",
+			"https://www.hoteleffie.com/spa-lilliana",
+			"https://www.serenitybytheseaspa.com",
+			"https://www.thespaatsilvershells.com",
+			"https://www.visitsouthwalton.com/listing/serenity-by-sea-spa",
+			"https://www.vivospa30a.com/"
+		],
+		"wordCount": 1967,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -3480,8 +3848,28 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1979,
+		"externalLinks": [
+			"https://mattiekellyartscenter.org/the-venue/",
+			"https://myfwc.com/boating/regulations/",
+			"https://myokaloosa.gov/node/358",
+			"https://www.ajsdestin.com/",
+			"https://www.dcwaf.org/",
+			"https://www.destinbrewery.com/",
+			"https://www.destinfishingrodeo.org/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.hiltonsandestinbeach.com/spa-fitness/serenity-by-the-sea",
+			"https://www.kellyplantationgolf.com/",
+			"https://www.nps.gov/guis/learn/news/crab-island-cua.htm",
+			"https://www.propsbrewery.com/",
+			"https://www.sandestin.com/crab-island-and-dinner-cruises",
+			"https://www.sandestin.com/golf",
+			"https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise",
+			"https://www.sandestin.com/things-to-do/events/40th-annual-sandestin-wine-festival",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/",
+			"https://www.southernstardolphincruise.com/",
+			"https://www.visitflorida.com/places-to-go/northwest/destin/"
+		],
+		"wordCount": 1983,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -3626,9 +4014,25 @@ export default [
 			"/events/"
 		],
 		"externalLinks": [
-			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park"
+			"https://destincommons.com/enjoy-entertainment/experiences/",
+			"https://destinflorida.com/things-to-do/crab-island",
+			"https://edgeseafood.com",
+			"https://funatthetrack.com/pages/destin-location",
+			"https://getupandgokayaking.com/locations/destin/",
+			"https://visitflorida.com/travel-ideas/articles/beach-guide-destin",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park",
+			"https://www.floridastateparks.org/parks-and-trails/topsail-hill-preserve-state-park",
+			"https://www.hendersonparkinn.com/dine/beachwalk-cafe/",
+			"https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat",
+			"https://www.kittyhawk.com/locations/destin-kitty-hawk-kites",
+			"https://www.marinacafe.com/",
+			"https://www.sandestin.com/baytowne-wharf",
+			"https://www.sandestin.com/crab-island-and-dinner-cruises",
+			"https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise",
+			"https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise"
 		],
-		"wordCount": 2020,
+		"wordCount": 2024,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -3738,8 +4142,20 @@ export default [
 			"/events/",
 			"/events/new-years-eve-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1818,
+		"externalLinks": [
+			"https://destincommons.com/enjoy-entertainment/happenings/",
+			"https://myfwc.com/fishing/saltwater/recreational/sheepshead/",
+			"https://rosemarybeach.com/events/",
+			"https://seasidefl.com/news/category/holidays/",
+			"https://www.cityofdestin.com/103/CommunityFamily-Events",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.ecvr.com/blog/top-ten-reasons-to-vacation-in-destin-in-the-winter",
+			"https://www.hendersonbeachresort.com/holidays-at-the-henderson/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.sandestin.com/things-to-do/events/baytowne-on-ice-ice-skating",
+			"https://www.sandestin.com/things-to-do/events/grinchmas"
+		],
+		"wordCount": 1825,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -3851,8 +4267,18 @@ export default [
 			"/date-nights/fire-and-ice/",
 			"/events/"
 		],
-		"externalLinks": [],
-		"wordCount": 1741,
+		"externalLinks": [
+			"https://myfwc.com/fishing/saltwater/recreational/sheepshead/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.sandestin.com/things-to-do/events/2027mardi-gras-parade",
+			"https://www.sandestin.com/things-to-do/events/38th-annual-sandestin-gumbo-festival",
+			"https://www.sandestin.com/things-to-do/events/baytowne-beads-bingo-bash",
+			"https://www.sandestin.com/things-to-do/events/feb-bubbly-baytowne",
+			"https://www.sandestin.com/things-to-do/events/valentines-day-solaris-dinner-cruise-adult-only-18",
+			"https://www.waltoncountysnowbirds.com/"
+		],
+		"wordCount": 1743,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -3959,7 +4385,13 @@ export default [
 			"/date-nights/fire-and-ice/",
 			"/events/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://myfwc.com/fishing/saltwater/recreational/sheepshead/",
+			"https://www.destinfwb.com/explore/land-adventures/indoor-activities/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.waltoncountysnowbirds.com/"
+		],
 		"wordCount": 1653,
 		"readingMinutes": 7,
 		"h1Count": 0
@@ -4075,8 +4507,22 @@ export default [
 			"/blog/things-to-do-in-destin-when-it-rains/",
 			"/events/"
 		],
-		"externalLinks": [],
-		"wordCount": 1860,
+		"externalLinks": [
+			"https://ecscience.org/admission-info",
+			"https://myfwc.com/fishing/saltwater/recreational/cobia/",
+			"https://myfwc.com/fishing/saltwater/recreational/sheepshead/",
+			"https://myfwc.com/fishing/saltwater/recreational/triggerfish/",
+			"https://myfwc.com/license/recreational/saltwater-fishing/",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.sandestin.com/things-to-do/events/40th-annual-sandestin-wine-festival",
+			"https://www.sandestin.com/things-to-do/events/bubbly-baytowne-6",
+			"https://www.sandestin.com/things-to-do/events/st-patricks-day-at-baytowne",
+			"https://www.sandestin.com/things-to-do/events/wednesday-concert-series-at-baytowne",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/"
+		],
+		"wordCount": 1865,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -4122,7 +4568,7 @@ export default [
 			"crab-island-destin"
 		],
 		"factCheckedAt": "2026-12-17",
-		"excerpt": "The best things to do in Destin in October are the ones built around the harbor and the Gulf: watching the daily weigh-ins at the month-long Destin Fishing Rodeo, spending long afternoons on a beach that is still warm enough for swimming, catching a fall arts festival, and joining the Halloween nigh",
+		"excerpt": "The best things to do in Destin in October are the ones built around the harbor and the Gulf: watching the daily weigh-ins at the month-long Destin Fishing Rodeo , spending long afternoons on a beach that is still warm enough for swimming, catching a fall arts festival, and joining the Halloween nig",
 		"toc": [
 			{
 				"id": "destin-in-october-weather-and-water",
@@ -4193,8 +4639,18 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1921,
+		"externalLinks": [
+			"https://destinfishingrodeo.org/?p=45",
+			"https://myfwc.com/fishing/saltwater/recreational/",
+			"https://www.cityofdestin.com/103/CommunityFamily-Events",
+			"https://www.destinfwb.com/blog/cant-miss-fall-events-in-destin-fort-walton-beach/",
+			"https://www.destinseafoodfest.com/",
+			"https://www.mkaf.org/",
+			"https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+			"https://www.sandestin.com/things-to-do/events/trick-or-treat-street-2",
+			"https://www.weather.gov/safety/hurricane"
+		],
+		"wordCount": 1925,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -4245,7 +4701,7 @@ export default [
 			"best-time-to-visit-destin"
 		],
 		"factCheckedAt": "2026-12-17",
-		"excerpt": "The best things to do in Destin when it rains are the ones that keep you dry without eating the whole day: the Gulfarium on Okaloosa Island, the Destin History & Fishing Museum, ocean-themed bowling at Uncle Buck's, an escape room, a brewery taproom, or a show at the Mattie Kelly Arts Center in Nice",
+		"excerpt": "The best things to do in Destin when it rains are the ones that keep you dry without eating the whole day: the Gulfarium on Okaloosa Island, the Destin History & Fishing Museum , ocean-themed bowling at Uncle Buck's , an escape room, a brewery taproom, or a show at the Mattie Kelly Arts Center in Ni",
 		"toc": [
 			{
 				"id": "rainy-day-destin-at-a-glance",
@@ -4319,8 +4775,22 @@ export default [
 			"/events/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1879,
+		"externalLinks": [
+			"https://afarmamentmuseum.com/plan-your-visit/",
+			"https://climatecenter.fsu.edu/topics/thunderstorms",
+			"https://fwb.org/447/Museums",
+			"https://www.destinbrewery.com/",
+			"https://www.destincommons.com/",
+			"https://www.destinfwb.com/explore/land-adventures/indoor-activities/",
+			"https://www.destinhistoryandfishingmuseum.org/",
+			"https://www.ecscience.org/",
+			"https://www.escapology.com/destin-fl/",
+			"https://www.mattiekellyartscenter.org/",
+			"https://www.unclebucksfishbowlandgrill.com/locations",
+			"https://www.weather.gov/mlb/fl_lightning_climo",
+			"https://www.weather.gov/safety/lightning-safety"
+		],
+		"wordCount": 1886,
 		"readingMinutes": 8,
 		"h1Count": 0
 	},
@@ -4367,7 +4837,7 @@ export default [
 			"spas-in-destin"
 		],
 		"factCheckedAt": "2026-12-17",
-		"excerpt": "The best things to do on 30A come down to picking a town or two and slowing down. Scenic Highway 30A runs along the Gulf through South Walton, east of Destin, and strings together a dozen small beach neighborhoods, each with its own look: Seaside's pastel cottages, Alys Beach's white stucco, Grayton",
+		"excerpt": "The best things to do on 30A come down to picking a town or two and slowing down. Scenic Highway 30A runs along the Gulf through South Walton, east of Destin, and strings together a dozen small beach neighborhoods, each with its own look: Seaside's pastel cottages, Alys Beach 's white stucco, Grayto",
 		"toc": [
 			{
 				"id": "30a-at-a-glance",
@@ -4435,8 +4905,12 @@ export default [
 			"/events/new-years-eve-2026/",
 			"/events/white-social-2026/"
 		],
-		"externalLinks": [],
-		"wordCount": 1987,
+		"externalLinks": [
+			"https://alysbeach.com/",
+			"https://floridadep.gov/rcp/coastal-access-guide/content/walton-county",
+			"https://www.visitsouthwalton.com/blog/guide-beach-parking-transportation/"
+		],
+		"wordCount": 1988,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -4540,7 +5014,11 @@ export default [
 			"/date-nights/fire-and-ice/",
 			"/events/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://ggia.berkeley.edu/practice/exciting_activities_for_couples",
+			"https://www.gottman.com/blog/777-rule-marriage/",
+			"https://www.gottman.com/blog/if-youre-too-busy-for-date-night-youre-too-busy/"
+		],
 		"wordCount": 1721,
 		"readingMinutes": 7,
 		"h1Count": 0
@@ -4663,7 +5141,15 @@ export default [
 			"/date-nights/signature-evening/",
 			"/events/"
 		],
-		"externalLinks": [],
+		"externalLinks": [
+			"https://hiltonsandestinbeach.com/serenity-by-the-sea",
+			"https://sunquestcruises.com/valentines-day-destin-florida/",
+			"https://www.cityofdestin.com/281/Beach-Information",
+			"https://www.emeraldgrande.com/emerald-grande/spa",
+			"https://www.marriott.com/en-us/hotels/vpsak-hotel-effie-sandestin-autograph-collection/spa",
+			"https://www.sandestin.com/blog/february-2026-sandestin-events-you-wont-want-to-miss",
+			"https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/"
+		],
 		"wordCount": 1942,
 		"readingMinutes": 8,
 		"h1Count": 0

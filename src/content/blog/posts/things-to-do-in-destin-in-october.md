@@ -35,7 +35,7 @@ related:
   - crab-island-destin
 ---
 
-The best things to do in Destin in October are the ones built around the harbor and the Gulf: watching the daily weigh-ins at the month-long Destin Fishing Rodeo, spending long afternoons on a beach that is still warm enough for swimming, catching a fall arts festival, and joining the Halloween nights at HarborWalk Village and Baytowne Wharf. October is also the driest month of the year in NOAA's records for the area, and the summer crowds are gone. Below is what the month looks like, what is on the calendar, and how to plan a trip around it, written as an evergreen guide you can use for October 2027.
+The best things to do in Destin in October are the ones built around the harbor and the Gulf: watching the daily weigh-ins at the month-long [Destin Fishing Rodeo](https://destinfishingrodeo.org/?p=45), spending long afternoons on a beach that is still warm enough for swimming, catching a fall arts festival, and joining the Halloween nights at HarborWalk Village and Baytowne Wharf. October is also the driest month of the year in NOAA's records for the area, and the summer crowds are gone. Below is what the month looks like, what is on the calendar, and how to plan a trip around it, written as an evergreen guide you can use for October 2027.
 
 One rule before you plan: event dates change from year to year. Where an organizer has posted a date, we give it. Where they have not, we tell you the usual pattern. Check the organizer's own page before you book around any single event.
 
@@ -43,7 +43,7 @@ One rule before you plan: event dates change from year to year. Where an organiz
 
 October is when Destin cools down from summer without losing the beach. NOAA's 1991-2020 climate normals for the Destin-Fort Walton Beach airport station (USW00053853) put the average October high at 80.9°F and the average low at 63.2°F. Rainfall averages 2.82 inches, the lowest of any month in the record.
 
-The Gulf stays warm. NOAA's Coastal Water Temperature Guide has no station in Destin itself, so we use the two nearest, which sit on either side of us:
+The Gulf stays warm. NOAA's [Coastal Water Temperature Guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html) has no station in Destin itself, so we use the two nearest, which sit on either side of us:
 
 | Month | Avg high (°F) | Avg low (°F) | Rain (in) | Water, Pensacola (°F) | Water, Panama City Beach (°F) |
 | --- | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ What that means in practice:
 
 - **Days are warm, evenings are cool.** Pack shorts and a light layer for dinner on the water.
 - **The water is still swimmable for most people,** in the mid to upper 70s on average, and it cools as the month goes on. Early October feels closer to September; late October feels closer to November.
-- **It is still hurricane season.** The National Weather Service says the Atlantic hurricane season runs from June 1 to November 30 each year. Book flexible or refundable rates where you can, and watch the forecast in the week before your trip.
+- **It is still hurricane season.** The [National Weather Service](https://www.weather.gov/safety/hurricane) says the Atlantic hurricane season runs from June 1 to November 30 each year. Book flexible or refundable rates where you can, and watch the forecast in the week before your trip.
 
 For the full year side by side, see our guide to the [best time to visit Destin](/blog/best-time-to-visit-destin/).
 
@@ -77,11 +77,11 @@ In 2027, October 1 falls on a Friday, so the rodeo opens on a weekend.
 
 October in Destin has a festival for almost every weekend, though not every organizer posts the next year's date early. Here is what we can confirm.
 
-**Destin Seafood Festival.** The Seafood Festival runs on the Destin Harbor Boardwalk and is always free to attend, according to the festival. The 2026 festival was September 25-27, with more than 75 vendors, music and seafood all weekend, plus a ticketed VIP tasting from local chefs. The 2027 date has not been posted yet. It usually lands on the last weekend of September or in early October, so if your trip is early in the month, check the festival's site before you book.
+**[Destin Seafood Festival](https://www.destinseafoodfest.com/).** The Seafood Festival runs on the Destin Harbor Boardwalk and is always free to attend, according to the festival. The 2026 festival was September 25-27, with more than 75 vendors, music and seafood all weekend, plus a ticketed VIP tasting from local chefs. The 2027 date has not been posted yet. It usually lands on the last weekend of September or in early October, so if your trip is early in the month, check the festival's site before you book.
 
-**Festival of the Arts.** The Mattie Kelly Arts Foundation describes its Festival of the Arts as an annual fall arts festival with visual artists exhibiting original work, art demonstrations, live music, food trucks, drinks, street performers and creative activities for kids. Recent editions have been in late October: the 2024 festival ran October 25-27 and was free and open to the public. Watch the foundation's site for the 2027 dates.
+**Festival of the Arts.** The [Mattie Kelly Arts Foundation](https://www.mkaf.org/) describes its Festival of the Arts as an annual fall arts festival with visual artists exhibiting original work, art demonstrations, live music, food trucks, drinks, street performers and creative activities for kids. Recent editions have been in late October: the 2024 festival ran October 25-27 and was free and open to the public. Watch the foundation's site for the 2027 dates.
 
-**City of Destin fall events.** The city's community events calendar listed a Fall Community Yard Sale on October 3, 2026, and a Fall Festival at the Destin Community Center later that month. If you live here or are staying a while, check the city's calendar for the 2027 dates.
+**[City of Destin](https://www.cityofdestin.com/103/CommunityFamily-Events) fall events.** The city's community events calendar listed a Fall Community Yard Sale on October 3, 2026, and a Fall Festival at the Destin Community Center later that month. If you live here or are staying a while, check the city's calendar for the 2027 dates.
 
 For the rest of the year's calendar, see our month-by-month guide to [events in Destin](/blog/events-in-destin/).
 
@@ -89,8 +89,8 @@ For the rest of the year's calendar, see our month-by-month guide to [events in 
 
 Halloween 2027 falls on a Sunday. Two venues have built Halloween traditions around the harbor and the bay:
 
-- **HarborWalk Village Halloween Spooktacular.** HarborWalk Village on the Destin Harbor has held a Halloween night in recent years. In 2024, its Spooktacular Nights Spook Street ran on Saturday, October 26, from 5 to 9 PM, with fireworks over the Destin Harbor. The official tourism site's fall roundup lists the Spooktacular on October 24, with afternoon activities from 3 to 6 PM and fireworks at 8. Look for this year's date on HarborWalk's channels.
-- **Trick or Treat Street at Baytowne Wharf.** Sandestin lists Trick or Treat Street at The Village of Baytowne Wharf on Saturday, October 31, 2026, from 6 to 8 PM. Kids trick-or-treat through the village streets and visit the merchants, with live music on the main stage and fireworks at 8 PM. Sandestin notes that events are subject to change, so check its events page for 2027.
+- **HarborWalk Village Halloween Spooktacular.** HarborWalk Village on the Destin Harbor has held a Halloween night in recent years. In 2024, its Spooktacular Nights Spook Street ran on Saturday, October 26, from 5 to 9 PM, with fireworks over the Destin Harbor. The [official tourism site](https://www.destinfwb.com/blog/cant-miss-fall-events-in-destin-fort-walton-beach/)'s fall roundup lists the Spooktacular on October 24, with afternoon activities from 3 to 6 PM and fireworks at 8. Look for this year's date on HarborWalk's channels.
+- **[Trick or Treat Street](https://www.sandestin.com/things-to-do/events/trick-or-treat-street-2) at Baytowne Wharf.** Sandestin lists Trick or Treat Street at The Village of Baytowne Wharf on Saturday, October 31, 2026, from 6 to 8 PM. Kids trick-or-treat through the village streets and visit the merchants, with live music on the main stage and fireworks at 8 PM. Sandestin notes that events are subject to change, so check its events page for 2027.
 
 Both are family-friendly and both draw a crowd. Arrive early, park once, and plan to stay for the fireworks.
 
@@ -106,7 +106,7 @@ A few things to keep in mind:
 
 ## Fishing in October: what to know before you go
 
-Outside the rodeo, October is a good month to get on the water. Book a charter from the Destin Harbor, fish from a pier, or cast from shore. Before you do, check the Florida Fish and Wildlife Conservation Commission's rules:
+Outside the rodeo, October is a good month to get on the water. Book a charter from the Destin Harbor, fish from a pier, or cast from shore. Before you do, check the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/fishing/saltwater/recreational/)'s rules:
 
 - **Licenses.** FWC says a saltwater fishing license is required to take marine fish, with exemptions. You do not need one if you are under 16, if you fish from a for-hire vessel with a valid charter license, or if you fish from a pier with a valid saltwater pier license. Florida residents 65 and older are exempt with proof of age and residency.
 - **Seasons and bag limits.** Limits and open seasons vary by species and change during the year. FWC's regulations apply in Florida state waters, and federal rules apply beyond them. FWC recommends the Fish Rules app to stay current.

@@ -43,9 +43,9 @@ Most setups have two parts: routing calls to a system that can see them, and sen
 **1. Call routing.** The texting platform has to know a call was missed. There are two common ways to get there:
 
 - **Use a platform number.** You publish a number from the texting or phone platform on your website, Google Business Profile and truck wraps, so every call runs through it.
-- **Forward unanswered calls.** You keep your current number and tell your carrier to forward only the calls you don't answer to the platform's number. On Verizon, for example, you dial *71 followed by the 10-digit number to forward calls you don't answer, and *73 turns forwarding off. Verizon also notes that without unlimited minutes, forwarded calls count against your plan. Other carriers use their own codes, so check with your carrier.
+- **Forward unanswered calls.** You keep your current number and tell your carrier to forward only the calls you don't answer to the platform's number. On [Verizon](https://www.verizon.com/support/call-forwarding-faqs/), for example, you dial *71 followed by the 10-digit number to forward calls you don't answer, and *73 turns forwarding off. Verizon also notes that without unlimited minutes, forwarded calls count against your plan. Other carriers use their own codes, so check with your carrier.
 
-**2. The trigger and the text.** The platform decides what counts as "missed." HighLevel, one widely used platform, documents that only calls that go unanswered past your incoming call timeout are treated as missed, and that contacts' communication preferences and Do Not Disturb settings are respected, so a contact on DND won't get the text. Other platforms handle busy signals and voicemail differently, so read your provider's documentation for the exact rules.
+**2. The trigger and the text.** The platform decides what counts as "missed." [HighLevel](https://help.gohighlevel.com/support/solutions/articles/48001239140-where-and-how-to-configure-the-missed-call-text-back-feature), one widely used platform, documents that only calls that go unanswered past your incoming call timeout are treated as missed, and that contacts' communication preferences and Do Not Disturb settings are respected, so a contact on DND won't get the text. Other platforms handle busy signals and voicemail differently, so read your provider's documentation for the exact rules.
 
 Most systems let you write separate messages for business hours and after hours, and they drop replies into a shared inbox or customer record so whoever is working can answer.
 
@@ -82,9 +82,9 @@ Missed call text back is still automated business texting, and two sets of rules
 
 ### TCPA consent basics
 
-The Telephone Consumer Protection Act (TCPA) is the federal law behind the FCC's robocall and robotext rules. In a 2024 order, the FCC said it "has long held that the restriction encompasses both voice calls and texts." The same order said consumers can revoke consent "by any reasonable means," that callers must honor those requests within a time "not to exceed ten business days of receipt," and that a single confirmation text sent within five minutes of an opt-out is presumed to be allowed. In September 2026 the FCC released a draft order to revise these revocation rules again and seek comment on further changes, so confirm the current rules with your provider or attorney.
+The Telephone Consumer Protection Act (TCPA) is the federal law behind the FCC's robocall and robotext rules. In [a 2024 order](https://www.govinfo.gov/content/pkg/FR-2024-03-05/html/2024-04587.htm), the FCC said it "has long held that the restriction encompasses both voice calls and texts." The same order said consumers can revoke consent "by any reasonable means," that callers must honor those requests within a time "not to exceed ten business days of receipt," and that a single confirmation text sent within five minutes of an opt-out is presumed to be allowed. In September 2026 the FCC released [a draft order](https://docs.fcc.gov/public/attachments/DOC-424844A1.pdf) to revise these revocation rules again and seek comment on further changes, so confirm the current rules with your provider or attorney.
 
-The wireless industry's own guidance matters too. CTIA's Messaging Principles and Best Practices (May 2023) sorts business texts into three types:
+The wireless industry's own guidance matters too. [CTIA's Messaging Principles and Best Practices](https://api.ctia.org/wp-content/uploads/2023/05/230523-CTIA-Messaging-Principles-and-Best-Practices-FINAL.pdf) (May 2023) sorts business texts into three types:
 
 | Type | What it is | Consent CTIA describes |
 | --- | --- | --- |
@@ -100,12 +100,12 @@ A missed-call text is a response to someone who just contacted you, which is clo
 
 ### A2P 10DLC registration
 
-A2P stands for application-to-person, and 10DLC means a standard 10-digit long code, the kind of local number most small businesses use. Twilio's documentation says anyone sending texts over a 10DLC number from an application to the U.S. must register for A2P 10DLC, and that its customers who send unregistered traffic pay additional carrier fees. Registration has two parts:
+A2P stands for application-to-person, and 10DLC means a standard 10-digit long code, the kind of local number most small businesses use. [Twilio's documentation](https://www.twilio.com/docs/messaging/compliance/a2p-10dlc) says anyone sending texts over a 10DLC number from an application to the U.S. must register for A2P 10DLC, and that its customers who send unregistered traffic pay additional carrier fees. Registration has two parts:
 
 - **Brand:** who is sending the messages. Twilio notes that Standard and Low-Volume Standard brands require a Tax ID.
 - **Campaign:** why and how you message people, including how customers opt in, opt out and get help. Each use case needs its own campaign.
 
-The Campaign Registry, the industry registry behind 10DLC, verifies brands and their messaging providers before they can send. Businesses cannot register with it directly. Your texting provider registers your brand and campaign for you, so ask about the process and timeline when you sign up. Twilio also notes that registered senders see lower message filtering and higher throughput, which means your texts are more likely to arrive.
+[The Campaign Registry](https://www.campaignregistry.com/), the industry registry behind 10DLC, verifies brands and their messaging providers before they can send. Businesses cannot register with it directly. Your texting provider registers your brand and campaign for you, so ask about the process and timeline when you sign up. Twilio also notes that registered senders see lower message filtering and higher throughput, which means your texts are more likely to arrive.
 
 ## Common mistakes to avoid
 

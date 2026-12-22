@@ -65,36 +65,36 @@ Every place here was checked against its own website or an official park or tour
 
 **A blanket on the beach.** Henderson Beach State Park has more than a mile of beach backed by dunes instead of towers. Its brochure lists hours of 8 a.m. until sunset with an entrance fee, and the park website describes a day-use reservation system, so check the [park page](https://www.floridastateparks.org/parks-and-trails/henderson-beach-state-park) before you go. Walk the three-quarter-mile dune trail first, then settle in on the sand. Destin's beaches don't allow glass, so pack drinks in cans or a thermos.
 
-**A sunset cruise.** Sandestin's SOL y LUNA runs a Sunset & Dolphin Cruise from Baytowne Marina, about an hour and a half on Choctawhatchee Bay. It is an easy first date: no planning, no driving, and something to talk about. For private charters and other boats, see our [Destin sunset cruise guide](/blog/destin-sunset-cruise/).
+**A sunset cruise.** Sandestin's [SOL y LUNA](https://www.sandestin.com/things-to-do/events/sunset-dolphin-cruise) runs a Sunset & Dolphin Cruise from Baytowne Marina, about an hour and a half on Choctawhatchee Bay. It is an easy first date: no planning, no driving, and something to talk about. For private charters and other boats, see our [Destin sunset cruise guide](/blog/destin-sunset-cruise/).
 
-**A rooftop drink.** SkyBar, the adults-only rooftop at The Edge on the Destin Harbor Boardwalk, invites you to "catch the sunset from the couches," with a fire pit after dark. Seating is first come, first served.
+**A rooftop drink.** SkyBar, the adults-only rooftop at [The Edge](https://edgeseafood.com) on the Destin Harbor Boardwalk, invites you to "catch the sunset from the couches," with a fire pit after dark. Seating is first come, first served.
 
 ## Dinner date ideas
 
 Dinner is still the backbone of most date nights. A few tables we would book:
 
-- **Beach Walk Café** at the Henderson Park Inn calls itself the only fine dining directly on the Gulf. Dinner runs nightly, and diners must be 13 or older.
-- **Marina Cafe** on the Destin Harbor has a candlelit dining room with harbor views. Reservations are recommended.
-- **Côte de Vinci** in Sandestin sits on Choctawhatchee Bay, and **Seagar's** at the Hilton Sandestin is a classic steakhouse with a dress code.
-- **The Bay** in Santa Rosa Beach hosts a Wednesday beach bonfire with live music, for something more relaxed.
+- **[Beach Walk Café](https://www.hendersonparkinn.com/dine/beachwalk-cafe/)** at the Henderson Park Inn calls itself the only fine dining directly on the Gulf. Dinner runs nightly, and diners must be 13 or older.
+- **[Marina Cafe](https://www.marinacafe.com/)** on the Destin Harbor has a candlelit dining room with harbor views. Reservations are recommended.
+- **[Côte de Vinci](https://www.sandestin.com/dine/cote-de-vinci)** in Sandestin sits on Choctawhatchee Bay, and **[Seagar's](https://www.seagars.com/)** at the Hilton Sandestin is a classic steakhouse with a dress code.
+- **[The Bay](https://baysouthwalton.com)** in Santa Rosa Beach hosts a Wednesday beach bonfire with live music, for something more relaxed.
 
 Book ahead from spring through summer and on holiday weekends. Our [romantic restaurants guide](/blog/romantic-restaurants-in-destin/) has more tables and how to get them.
 
 ## Active date ideas
 
-**Paddle the harbor.** Kitty Hawk Kites at HarborWalk Village rents kayaks and stand-up paddleboards. Go in the morning for calmer water, then have lunch on the boardwalk.
+**Paddle the harbor.** [Kitty Hawk Kites](https://www.kittyhawk.com/locations/destin-kitty-hawk-kites) at HarborWalk Village rents kayaks and stand-up paddleboards. Go in the morning for calmer water, then have lunch on the boardwalk.
 
-**Kayak after dark.** Get Up and Go Kayaking, which launches in Mary Esther west of Destin, runs a guided Sunset Clear Kayak Tour and a night Glow Tour, each about 90 minutes, with lights that show the water below. It is one of the more memorable things to do in Destin at night.
+**Kayak after dark.** [Get Up and Go Kayaking](https://getupandgokayaking.com/locations/destin/), which launches in Mary Esther west of Destin, runs a guided Sunset Clear Kayak Tour and a night Glow Tour, each about 90 minutes, with lights that show the water below. It is one of the more memorable things to do in Destin at night.
 
-**Mini golf.** The Track on Highway 98 has two 18-hole courses, Island and Mountain, plus go-karts. It is a good, low-pressure first date. Its tracks close when wet.
+**Mini golf.** [The Track](https://funatthetrack.com/pages/destin-location) on Highway 98 has two 18-hole courses, Island and Mountain, plus go-karts. It is a good, low-pressure first date. Its tracks close when wet.
 
 ## Rainy night date ideas
 
 Summer storms usually pass within the hour. When the rain settles in for the evening:
 
-- **Escapology** in Miramar Beach runs private 60-minute escape rooms. It suggests allowing 90 minutes for the whole visit. Book ahead, because everyone has the same idea on a wet night.
-- **A movie at Destin Commons**, whose official site points to its IMAX theater.
-- **A show at the Mattie Kelly Arts Center** in Niceville, about a half-hour drive, which hosts touring shows and the Northwest Florida Symphony Orchestra.
+- **[Escapology](https://www.escapology.com/destin-fl/)** in Miramar Beach runs private 60-minute escape rooms. It suggests allowing 90 minutes for the whole visit. Book ahead, because everyone has the same idea on a wet night.
+- **A movie at [Destin Commons](https://destincommons.com/enjoy-entertainment/experiences/)**, whose official site points to its IMAX theater.
+- **A show at the [Mattie Kelly Arts Center](https://www.mattiekellyartscenter.org/)** in Niceville, about a half-hour drive, which hosts touring shows and the Northwest Florida Symphony Orchestra.
 
 More indoor options are in our [rainy day guide](/blog/things-to-do-in-destin-when-it-rains/).
 
@@ -103,13 +103,13 @@ More indoor options are in our [rainy day guide](/blog/things-to-do-in-destin-wh
 - **Sunset at a city beach park.** Norriego Point, at the end of Holiday Isle, looks over the East Pass. The beach is free; parking is paid unless you have a Destin resident pass, and the lot is small.
 - **Bubbly Baytowne.** Sandestin lists this free sip-and-shop evening for guests 21 and over on selected Thursdays from January to April 2027.
 - **Wednesday concerts at Baytowne Wharf.** Sandestin lists spring concerts on Wednesdays from 7 to 9 PM through March and April 2027, out in the village.
-- **Fireworks at HarborWalk Village.** HarborWalk hosts fireworks around big holidays and on set nights in season. Check its calendar.
+- **Fireworks at [HarborWalk Village](https://www.emeraldgrande.com/harborwalk-village/).** HarborWalk hosts fireworks around big holidays and on set nights in season. Check its calendar.
 
 ## Private and special-occasion date ideas
 
-**A dinner cruise.** The SOLARIS is a three-deck dining yacht that runs dinner and dancing cruises from Baytowne Marina year-round. It suits an anniversary or a proposal.
+**A dinner cruise.** The [SOLARIS](https://www.sandestin.com/things-to-do/beach/solaris-dinner-cruise) is a three-deck dining yacht that runs dinner and dancing cruises from Baytowne Marina year-round. It suits an anniversary or a proposal.
 
-**A resort spa evening.** Hilton Sandestin Beach describes a couples treatment room with a fire at its Serenity by the Sea Spa. Pair it with dinner at Seagar's and you never move the car.
+**A resort spa evening.** [Hilton Sandestin Beach](https://www.hiltonsandestinbeach.com/romantic-resort-getaway/destin-couples-retreat) describes a couples treatment room with a fire at its Serenity by the Sea Spa. Pair it with dinner at Seagar's and you never move the car.
 
 **A private evening for two.** Most date spots in Destin are shared spaces. We built [Elevate Date Nights](/date-nights/) for the part of the night when you would rather be alone. It's our own private spa experience for two adults, at a private property in Destin, for one couple at a time: a hot tub, a cold plunge, a firepit and a spa shower. Experiences start at $299 per couple. We don't serve dinner, so it works well after a meal out. Reservations aren't open yet.
 

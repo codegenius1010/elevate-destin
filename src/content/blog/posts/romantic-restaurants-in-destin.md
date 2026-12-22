@@ -42,7 +42,7 @@ related:
   - valentines-day-in-destin
 ---
 
-The romantic restaurants in Destin, FL that couples plan around fall into two camps: tables with a view of the water at sunset, and dining rooms built for a long, slow dinner. On the view side, Beach Walk Café sits on the sand at the Henderson Park Inn, and The Edge and Marina Cafe look out over the Destin Harbor. For a dressed-up evening, Seagar's at the Hilton Sandestin and Ovide at Hotel Effie are a short drive east in Miramar Beach. Farther along, 30A adds Gulf-front tables in Seaside and bay-side seats in Santa Rosa Beach.
+The romantic restaurants in Destin, FL that couples plan around fall into two camps: tables with a view of the water at sunset, and dining rooms built for a long, slow dinner. On the view side, [Beach Walk Café](https://www.hendersonparkinn.com/dine/beachwalk-cafe/) sits on the sand at the [Henderson Park Inn](https://www.hendersonparkinn.com/), and [The Edge](https://edgeseafood.com) and [Marina Cafe](https://www.marinacafe.com/) look out over the Destin Harbor. For a dressed-up evening, [Seagar's](https://www.seagars.com/) at the Hilton Sandestin and [Ovide](https://www.hoteleffie.com/dining/ovide) at Hotel Effie are a short drive east in Miramar Beach. Farther along, 30A adds Gulf-front tables in Seaside and bay-side seats in Santa Rosa Beach.
 
 Below are our picks, grouped by the kind of night you want. Every restaurant here was checked against its own website or an official tourism listing on December 17, 2026. We describe each one the way it describes itself, then give you the planning details that make or break a date night: reservations, sunset timing, holiday nights and dress codes.
 
@@ -68,13 +68,13 @@ If the view is the point of the night, start here.
 
 **The Edge Seafood Restaurant & SkyBar, Destin Harbor.** The Edge is built directly over the water on the Destin Harbor Boardwalk, with covered outdoor seating and views from both levels. Upstairs, SkyBar is an adults-only rooftop bar where, in the restaurant's words, you can "catch the sunset from the couches," with a fire pit and underwater lights after dark. The menu is upscale-casual coastal food built around Florida seafood, plus steaks, chicken and duck. The main level takes reservations for brunch, lunch and dinner; SkyBar seating is first come, first served.
 
-**Louisiana Lagniappe, Destin.** Inside Sandpiper Cove on Gulf Shore Drive, Louisiana Lagniappe describes an "upscale waterfront dining experience" with Gulf seafood prepared "with a Creole flair," plus steaks. The site says attire is casual and lists the Destin restaurant as open daily at 4 PM, year round. Its site is older, so call ahead to confirm hours.
+**Louisiana Lagniappe, Destin.** Inside Sandpiper Cove on Gulf Shore Drive, [Louisiana Lagniappe](https://www.thelouisianalagniappe.com/) describes an "upscale waterfront dining experience" with Gulf seafood prepared "with a Creole flair," plus steaks. The site says attire is casual and lists the Destin restaurant as open daily at 4 PM, year round. Its site is older, so call ahead to confirm hours.
 
-**Bud & Alley's, Seaside.** On County Road 30-A in Seaside, Bud & Alley's is a Gulf-front restaurant with outdoor seating and a Roof Deck Bar overlooking the Gulf. The kitchen describes its food as Gulf-to-table. Reservations are taken online, and the restaurant itself recommends "booking in advance, especially for weekend evenings and our coveted sunset seating."
+**Bud & Alley's, Seaside.** On County Road 30-A in Seaside, [Bud & Alley's](https://budandalleys.com/) is a Gulf-front restaurant with outdoor seating and a Roof Deck Bar overlooking the Gulf. The kitchen describes its food as Gulf-to-table. Reservations are taken online, and the restaurant itself recommends "booking in advance, especially for weekend evenings and our coveted sunset seating."
 
-**The Bay, Santa Rosa Beach.** At the southern foot of the Highway 331 bridge, The Bay has inside tables and an outdoor deck overlooking Choctawhatchee Bay, with a stretch of white sand out front. The menu is Gulf Coast Southern cooking and local seafood, plus sushi. On Wednesday nights it hosts a beach bonfire with live music, which makes for a relaxed, low-key date. It uses a waitlist rather than reservations, so plan to arrive a little early.
+**The Bay, Santa Rosa Beach.** At the southern foot of the Highway 331 bridge, [The Bay](https://baysouthwalton.com) has inside tables and an outdoor deck overlooking Choctawhatchee Bay, with a stretch of white sand out front. The menu is Gulf Coast Southern cooking and local seafood, plus sushi. On Wednesday nights it hosts a beach bonfire with live music, which makes for a relaxed, low-key date. It uses a waitlist rather than reservations, so plan to arrive a little early.
 
-**Fish Out of Water, WaterColor.** At the WaterColor Inn on 30A, Fish Out of Water describes itself as one of the area's few large restaurants overlooking the Gulf, with an open-air kitchen, and names date nights among the occasions it suits. Hours are seasonal, so call before you go.
+**Fish Out of Water, WaterColor.** At the WaterColor Inn on 30A, [Fish Out of Water](https://www.watercolorresort.com/dining/fish-out-of-water) describes itself as one of the area's few large restaurants overlooking the Gulf, with an open-air kitchen, and names date nights among the occasions it suits. Hours are seasonal, so call before you go.
 
 ## Fine dining for a slower evening
 
@@ -84,19 +84,19 @@ These are the places for a longer dinner, a good bottle of wine and a reason to 
 
 **Ovide at Hotel Effie, Miramar Beach.** Ovide calls itself "an elegant, culinary adventure," with Southern-inspired Gulf Coast cooking focused on seasonal, sustainable ingredients. Dinner runs nightly, and a Pre-Sunset menu is offered from 5 to 6:30 PM, which is a natural fit for an early date. Reservations are through OpenTable or by phone.
 
-**Marina Cafe, Destin Harbor.** Marina Cafe bills itself as "Destin's most awarded restaurant," with "breathtaking harbor views from the candlelit dining room." The menu covers seafood, USDA prime steaks and pasta, and the official Destin-Fort Walton Beach tourism listing adds sushi and wood-fired pizza. The wine list runs to more than 100 wines. The restaurant says, "We always recommend reservations."
+**Marina Cafe, Destin Harbor.** Marina Cafe bills itself as "Destin's most awarded restaurant," with "breathtaking harbor views from the candlelit dining room." The menu covers seafood, USDA prime steaks and pasta, and the [official Destin-Fort Walton Beach tourism listing](https://destinfwb.com/listing/marina-cafe/293) adds sushi and wood-fired pizza. The wine list runs to more than 100 wines. The restaurant says, "We always recommend reservations."
 
-**Côte de Vinci, Miramar Beach.** Côte de Vinci is a newer waterfront fine dining restaurant inside Sandestin Golf and Beach Resort, on the site of the former Sunset Bay Café. It overlooks Choctawhatchee Bay and serves contemporary European dishes, with dinner nightly from 5 PM. The restaurant recommends making a reservation ahead of time.
+**Côte de Vinci, Miramar Beach.** [Côte de Vinci](https://cotedevinci.com) is a newer waterfront fine dining restaurant inside Sandestin Golf and Beach Resort, on the site of the former Sunset Bay Café. It overlooks Choctawhatchee Bay and serves contemporary European dishes, with dinner nightly from 5 PM. The restaurant recommends making a reservation ahead of time.
 
 ## Quieter, smaller spots
 
 Not every good date needs a view. These still feel like an occasion.
 
-**Commelfo, Miramar Beach.** On Emerald Coast Parkway in Miramar Beach, Commelfo describes itself as fine dining, serving "fresh food made proper way since 2022," with a menu built around steaks. It serves breakfast and lunch as well as dinner, takes reservations online, and lists special evenings on its site for holidays including New Year's Eve and Valentine's Day. Sandestin's listing notes that Commelfo and Côte de Vinci share the same owners.
+**Commelfo, Miramar Beach.** On Emerald Coast Parkway in Miramar Beach, [Commelfo](https://commelfo.com/) describes itself as fine dining, serving "fresh food made proper way since 2022," with a menu built around steaks. It serves breakfast and lunch as well as dinner, takes reservations online, and lists special evenings on its site for holidays including New Year's Eve and Valentine's Day. [Sandestin's listing](https://www.sandestin.com/dine/cote-de-vinci) notes that Commelfo and Côte de Vinci share the same owners.
 
-**Bitterroot, Destin.** Bitterroot is a farm-to-table restaurant and cocktail bar on Commons Drive West in Destin, with the tagline "Where Flavor Meets Elegance." It is open daily from 11 AM, takes online reservations, and recommends booking ahead.
+**Bitterroot, Destin.** [Bitterroot](https://bitterrootdestin.com) is a farm-to-table restaurant and cocktail bar on Commons Drive West in Destin, with the tagline "Where Flavor Meets Elegance." It is open daily from 11 AM, takes online reservations, and recommends booking ahead.
 
-**Café Thirty-A, Seagrove Beach.** About 1.5 miles east of Seaside on 30A, Café Thirty-A calls itself a "casual fine-dining restaurant" with a contemporary eclectic menu, fine wines and martinis. Dinner starts at 4:30 PM and reservations are required, through Resy or by phone. Its site has listed a closure in late November and December in the past, so check before planning a winter date.
+**Café Thirty-A, Seagrove Beach.** About 1.5 miles east of Seaside on 30A, [Café Thirty-A](https://www.cafethirtya.com/) calls itself a "casual fine-dining restaurant" with a contemporary eclectic menu, fine wines and martinis. Dinner starts at 4:30 PM and reservations are required, through Resy or by phone. Its site has listed a closure in late November and December in the past, so check before planning a winter date.
 
 ## Special-occasion tables
 
