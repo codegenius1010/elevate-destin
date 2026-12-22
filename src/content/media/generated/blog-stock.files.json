@@ -250,5 +250,137 @@
 		"public/media/blog/photos/bs-open-sign-960.webp",
 		"public/media/blog/photos/bs-open-sign-1440.webp",
 		"public/media/blog/bs-open-sign-og.jpg"
+	],
+	"bs-jetty-fishing-red-jacket": [
+		"public/media/blog/photos/bs-jetty-fishing-red-jacket-480.webp",
+		"public/media/blog/photos/bs-jetty-fishing-red-jacket-960.webp",
+		"public/media/blog/photos/bs-jetty-fishing-red-jacket-1440.webp",
+		"public/media/blog/bs-jetty-fishing-red-jacket-og.jpg"
+	],
+	"bs-gumbo-shrimp-bowl": [
+		"public/media/blog/photos/bs-gumbo-shrimp-bowl-480.webp",
+		"public/media/blog/photos/bs-gumbo-shrimp-bowl-960.webp",
+		"public/media/blog/photos/bs-gumbo-shrimp-bowl-1440.webp",
+		"public/media/blog/bs-gumbo-shrimp-bowl-og.jpg"
+	],
+	"bs-kids-digging-white-sand": [
+		"public/media/blog/photos/bs-kids-digging-white-sand-480.webp",
+		"public/media/blog/photos/bs-kids-digging-white-sand-960.webp",
+		"public/media/blog/photos/bs-kids-digging-white-sand-1440.webp",
+		"public/media/blog/bs-kids-digging-white-sand-og.jpg"
+	],
+	"bs-seafood-boil-oceanview": [
+		"public/media/blog/photos/bs-seafood-boil-oceanview-480.webp",
+		"public/media/blog/photos/bs-seafood-boil-oceanview-960.webp",
+		"public/media/blog/photos/bs-seafood-boil-oceanview-1440.webp",
+		"public/media/blog/bs-seafood-boil-oceanview-og.jpg"
+	],
+	"bs-holiday-lit-boat-dock": [
+		"public/media/blog/photos/bs-holiday-lit-boat-dock-480.webp",
+		"public/media/blog/photos/bs-holiday-lit-boat-dock-960.webp",
+		"public/media/blog/photos/bs-holiday-lit-boat-dock-1440.webp",
+		"public/media/blog/bs-holiday-lit-boat-dock-og.jpg"
+	],
+	"bs-ice-skating-string-lights": [
+		"public/media/blog/photos/bs-ice-skating-string-lights-480.webp",
+		"public/media/blog/photos/bs-ice-skating-string-lights-960.webp",
+		"public/media/blog/photos/bs-ice-skating-string-lights-1440.webp",
+		"public/media/blog/bs-ice-skating-string-lights-og.jpg"
+	],
+	"bs-bowling-couple-lanes": [
+		"public/media/blog/photos/bs-bowling-couple-lanes-480.webp",
+		"public/media/blog/photos/bs-bowling-couple-lanes-960.webp",
+		"public/media/blog/photos/bs-bowling-couple-lanes-1440.webp",
+		"public/media/blog/bs-bowling-couple-lanes-og.jpg"
+	],
+	"bs-lightning-gulf-night": [
+		"public/media/blog/photos/bs-lightning-gulf-night-480.webp",
+		"public/media/blog/photos/bs-lightning-gulf-night-960.webp",
+		"public/media/blog/photos/bs-lightning-gulf-night-1440.webp",
+		"public/media/blog/bs-lightning-gulf-night-og.jpg"
+	],
+	"bs-gulf-beach-october-quiet": [
+		"public/media/blog/photos/bs-gulf-beach-october-quiet-480.webp",
+		"public/media/blog/photos/bs-gulf-beach-october-quiet-960.webp",
+		"public/media/blog/photos/bs-gulf-beach-october-quiet-1440.webp",
+		"public/media/blog/bs-gulf-beach-october-quiet-og.jpg"
+	],
+	"bs-sailboat-golden-hour-sea": [
+		"public/media/blog/photos/bs-sailboat-golden-hour-sea-480.webp",
+		"public/media/blog/photos/bs-sailboat-golden-hour-sea-960.webp",
+		"public/media/blog/photos/bs-sailboat-golden-hour-sea-1440.webp",
+		"public/media/blog/bs-sailboat-golden-hour-sea-og.jpg"
+	],
+	"bs-dune-lake-gulf-aerial": [
+		"public/media/blog/photos/bs-dune-lake-gulf-aerial-480.webp",
+		"public/media/blog/photos/bs-dune-lake-gulf-aerial-960.webp",
+		"public/media/blog/photos/bs-dune-lake-gulf-aerial-1440.webp",
+		"public/media/blog/bs-dune-lake-gulf-aerial-og.jpg"
+	],
+	"bs-dolphins-leaping-teal": [
+		"public/media/blog/photos/bs-dolphins-leaping-teal-480.webp",
+		"public/media/blog/photos/bs-dolphins-leaping-teal-960.webp",
+		"public/media/blog/photos/bs-dolphins-leaping-teal-1440.webp",
+		"public/media/blog/bs-dolphins-leaping-teal-og.jpg"
+	],
+	"bs-kayaks-gulf-destin-aerial": [
+		"public/media/blog/photos/bs-kayaks-gulf-destin-aerial-480.webp",
+		"public/media/blog/photos/bs-kayaks-gulf-destin-aerial-960.webp",
+		"public/media/blog/photos/bs-kayaks-gulf-destin-aerial-1440.webp",
+		"public/media/blog/bs-kayaks-gulf-destin-aerial-og.jpg"
+	],
+	"bs-grayton-beach-coastline-aerial": [
+		"public/media/blog/photos/bs-grayton-beach-coastline-aerial-480.webp",
+		"public/media/blog/photos/bs-grayton-beach-coastline-aerial-960.webp",
+		"public/media/blog/photos/bs-grayton-beach-coastline-aerial-1440.webp",
+		"public/media/blog/bs-grayton-beach-coastline-aerial-og.jpg"
+	],
+	"bs-western-lake-outfall-grayton": [
+		"public/media/blog/photos/bs-western-lake-outfall-grayton-480.webp",
+		"public/media/blog/photos/bs-western-lake-outfall-grayton-960.webp",
+		"public/media/blog/photos/bs-western-lake-outfall-grayton-1440.webp",
+		"public/media/blog/bs-western-lake-outfall-grayton-og.jpg"
+	],
+	"bs-wine-glasses-rose-white-row": [
+		"public/media/blog/photos/bs-wine-glasses-rose-white-row-480.webp",
+		"public/media/blog/photos/bs-wine-glasses-rose-white-row-960.webp",
+		"public/media/blog/photos/bs-wine-glasses-rose-white-row-1440.webp",
+		"public/media/blog/bs-wine-glasses-rose-white-row-og.jpg"
+	],
+	"bs-paddleboard-couple-dusk": [
+		"public/media/blog/photos/bs-paddleboard-couple-dusk-480.webp",
+		"public/media/blog/photos/bs-paddleboard-couple-dusk-960.webp",
+		"public/media/blog/photos/bs-paddleboard-couple-dusk-1440.webp",
+		"public/media/blog/bs-paddleboard-couple-dusk-og.jpg"
+	],
+	"bs-pcb-resort-beach-aerial": [
+		"public/media/blog/photos/bs-pcb-resort-beach-aerial-480.webp",
+		"public/media/blog/photos/bs-pcb-resort-beach-aerial-960.webp",
+		"public/media/blog/photos/bs-pcb-resort-beach-aerial-1440.webp",
+		"public/media/blog/bs-pcb-resort-beach-aerial-og.jpg"
+	],
+	"bs-spa-room-plants-two-tables": [
+		"public/media/blog/photos/bs-spa-room-plants-two-tables-480.webp",
+		"public/media/blog/photos/bs-spa-room-plants-two-tables-960.webp",
+		"public/media/blog/photos/bs-spa-room-plants-two-tables-1440.webp",
+		"public/media/blog/bs-spa-room-plants-two-tables-og.jpg"
+	],
+	"bs-couples-room-towels-gray": [
+		"public/media/blog/photos/bs-couples-room-towels-gray-480.webp",
+		"public/media/blog/photos/bs-couples-room-towels-gray-960.webp",
+		"public/media/blog/photos/bs-couples-room-towels-gray-1440.webp",
+		"public/media/blog/bs-couples-room-towels-gray-og.jpg"
+	],
+	"bs-kayak-couple-orange": [
+		"public/media/blog/photos/bs-kayak-couple-orange-480.webp",
+		"public/media/blog/photos/bs-kayak-couple-orange-960.webp",
+		"public/media/blog/photos/bs-kayak-couple-orange-1440.webp",
+		"public/media/blog/bs-kayak-couple-orange-og.jpg"
+	],
+	"bs-pasta-making-couple-kitchen": [
+		"public/media/blog/photos/bs-pasta-making-couple-kitchen-480.webp",
+		"public/media/blog/photos/bs-pasta-making-couple-kitchen-960.webp",
+		"public/media/blog/photos/bs-pasta-making-couple-kitchen-1440.webp",
+		"public/media/blog/bs-pasta-making-couple-kitchen-og.jpg"
 	]
 }

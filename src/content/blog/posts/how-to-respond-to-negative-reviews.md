@@ -32,7 +32,7 @@ Here is how to respond to negative reviews in one sentence: reply soon, stay cal
 
 A defensive reply can do more damage than the review itself. Potential customers are judging how you behave when something goes wrong.
 
-Google's own guidance for business owners says helpful replies "can show that you're responsive to your customers," and it notes that the person who wrote the review is notified when you reply. Reviewers can also update their review after reading your reply. A calm, useful answer gives them a reason to.
+[Google's own guidance for business owners](https://support.google.com/business/answer/3474050) says helpful replies "can show that you're responsive to your customers," and it notes that the person who wrote the review is notified when you reply. Reviewers can also update their review after reading your reply. A calm, useful answer gives them a reason to.
 
 Before you can reply on Google at all, your Business Profile has to be verified. If yours is not, start with our guide on [how to optimize your Google Business Profile](/blog/how-to-optimize-google-business-profile/).
 
@@ -74,11 +74,11 @@ Do not name the employee, and do not argue the employee's side in public. Handle
 
 > Hi Chris, we take every review seriously, but we cannot find any record of a visit or order that matches this description. If we have missed something, please contact us at [email] so we can look into it. We would be glad to help.
 
-This reply is factual and polite. It does not accuse the person of lying. If the review breaks Google's policies, report it separately (next section). The FTC warns that a public reply should not knowingly make false accusations about a reviewer, so stick to what you can actually confirm.
+This reply is factual and polite. It does not accuse the person of lying. If the review breaks [Google's policies](https://support.google.com/contributionpolicy/answer/7400114), report it separately (next section). The FTC warns that a public reply should not knowingly make false accusations about a reviewer, so stick to what you can actually confirm.
 
 ## Can you remove a Google review?
 
-Sometimes, but not because you disagree with it. Google's help page is direct: "You can report any review, but only those that violate Google policies are eligible for removal," and "Do not report a review just because you disagree with it or dislike it."
+Sometimes, but not because you disagree with it. [Google's help page](https://support.google.com/business/answer/4596773) is direct: "You can report any review, but only those that violate Google policies are eligible for removal," and "Do not report a review just because you disagree with it or dislike it."
 
 Reviews that may qualify include:
 
@@ -102,9 +102,9 @@ While a report is pending, it still makes sense to post a calm reply. Readers wi
 
 - **Do not argue.** Even when you are right, a back-and-forth in public makes you look worse than the original complaint.
 - **Do not share customer details.** No names of family members, order numbers, account details, or anything from your records. Google says never share a reviewer's private information or make personal attacks.
-- **Do not offer incentives to change or remove a review.** Google's policies prohibit offering payment, discounts, or free goods or services in exchange for reviews, and treat offers tied to revising or removing a negative review as prohibited content. The FTC's Consumer Reviews and Testimonials Rule, in effect since October 21, 2024, also bans rewards that require a review to be positive. Fixing the problem is fine. Trading a refund for a deleted review is not.
+- **Do not offer incentives to change or remove a review.** Google's policies prohibit offering payment, discounts, or free goods or services in exchange for reviews, and treat offers tied to revising or removing a negative review as prohibited content. The FTC's [Consumer Reviews and Testimonials Rule](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers), in effect since October 21, 2024, also bans rewards that require a review to be positive. Fixing the problem is fine. Trading a refund for a deleted review is not.
 - **Do not threaten legal action to make a review go away.** The FTC's rule prohibits groundless legal threats and intimidation used to get a review removed or changed. If you think a review is defamatory, talk to an attorney privately; do not threaten in public. (We are not lawyers, and this is not legal advice.)
-- **Do not put gag clauses in your contracts.** The federal Consumer Review Fairness Act makes it illegal to use form-contract terms that bar customers from reviewing you or penalize them for doing it, according to the FTC.
+- **Do not put gag clauses in your contracts.** The federal [Consumer Review Fairness Act](https://www.ftc.gov/business-guidance/resources/consumer-review-fairness-act-what-businesses-need-know) makes it illegal to use form-contract terms that bar customers from reviewing you or penalize them for doing it, according to the FTC.
 - **Do not ask only happy customers for reviews.** Google's policies prohibit discouraging negative reviews or selectively asking for positive ones.
 
 ## The Emerald Coast angle: plan for peak season

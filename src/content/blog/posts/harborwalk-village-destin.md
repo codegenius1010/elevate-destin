@@ -32,7 +32,7 @@ related:
   - free-things-to-do-in-destin
 ---
 
-Destin HarborWalk Village is the busy waterfront strip on the Destin Harbor where most of the town’s dolphin cruises, fishing boats and harbor parties start. It is a 15-acre, pet-friendly outdoor village at 10 Harbor Boulevard, next to the Emerald Grande resort, with more than a dozen restaurants and cafes, a dozen-plus shops, a marina full of charter and cruise boats, and a stage that hosts fireworks nights and holiday celebrations. Walking the boardwalk costs nothing. You pay for parking, food and whatever you book. Below is what is there, how parking actually works, what we know about fireworks, and what to pair it with nearby.
+[Destin HarborWalk Village](https://www.emeraldgrande.com/harborwalk-village) is the busy waterfront strip on the Destin Harbor where most of the town’s dolphin cruises, fishing boats and harbor parties start. It is a 15-acre, pet-friendly outdoor village at 10 Harbor Boulevard, next to the Emerald Grande resort, with more than a dozen restaurants and cafes, a dozen-plus shops, a marina full of charter and cruise boats, and a stage that hosts fireworks nights and holiday celebrations. Walking the boardwalk costs nothing. You pay for parking, food and whatever you book. Below is what is there, how parking actually works, what we know about fireworks, and what to pair it with nearby.
 
 One note before you go: hours, boat schedules and event dates change with the season. Everything here comes from HarborWalk’s own pages, the official Destin-Fort Walton Beach tourism listing and the City of Destin, as of December 17, 2026. Check the venue or the operator before you plan a day around one detail.
 
@@ -57,17 +57,19 @@ The village sits on the Destin Harbor, the protected water between Destin and No
 
 **Walk the boardwalk.** The harbor-side walk is the main attraction for many people: boats, pelicans, street food and a view across to Norriego Point. Late afternoon into sunset is the nicest time to go, especially outside summer, when it is quieter.
 
+![The East Pass and the Destin skyline seen from across the water](media:bs-destin-inlet)
+
 **Catch a show on the Main Stage.** HarborWalk’s Main Stage sits in Pirates Alley, the lane where shops such as Bleu Tropics and Destin Nation Beach Gear are. HarborWalk lists live entertainment and live music among its regular draws.
 
 **Keep the kids busy.** The village has a Kid Zone, with a food truck area beside it, and HarborWalk lists ziplining and mini golf among its attractions. Several shops lean family-friendly too: Kitty Hawk Kites sells kites, toys and games, and Airbrush & Henna by Heir does airbrushed apparel and henna tattoos.
 
-**Shop.** HarborWalk lists 14 shops. A few, in its own words: The Village General Store for marina apparel, sunglasses and souvenirs; Aloha Surf Company for surf, paddleboard and kayak gear; Destin Jewelry Shop for leather bracelets, sterling silver and engraving; Life is Good for apparel and hats; Sunglass World for brands such as Costa, Oakley, Maui Jim and Ray-Ban; and A Christmas to Remember for personalized ornaments.
+**Shop.** HarborWalk lists [14 shops](https://www.emeraldgrande.com/harborwalk-village/shopping). A few, in its own words: The Village General Store for marina apparel, sunglasses and souvenirs; Aloha Surf Company for surf, paddleboard and kayak gear; Destin Jewelry Shop for leather bracelets, sterling silver and engraving; Life is Good for apparel and hats; Sunglass World for brands such as Costa, Oakley, Maui Jim and Ray-Ban; and A Christmas to Remember for personalized ornaments.
 
 For more nights out around town, our [Destin nightlife guide](/blog/destin-nightlife/) covers the harbor and beyond.
 
 ## Dining on the Destin Harbor
 
-HarborWalk’s dining page splits into sit-down restaurants and quick bites. These are the names and descriptions it lists; hours vary by season, so check before you go.
+[HarborWalk’s dining page](https://www.emeraldgrande.com/harborwalk-village-restaurants) splits into sit-down restaurants and quick bites. These are the names and descriptions it lists; hours vary by season, so check before you go.
 
 **Restaurants and bars**
 
@@ -90,7 +92,9 @@ Reserve ahead in summer and on holiday weekends.
 
 ## Charters and cruises from HarborWalk Marina
 
-HarborWalk calls its marina the home base for water sports, charter fishing, boat rentals and family cruises. These are the operators it lists. Prices and departure times are set by each company, so book with them directly.
+HarborWalk calls [its marina](https://www.emeraldgrande.com/harborwalk-village/water-activities) the home base for water sports, charter fishing, boat rentals and family cruises. These are the operators it lists. Prices and departure times are set by each company, so book with them directly.
+
+![A trolling rod on the back of a fishing boat heading offshore](media:bs-fishing-charter)
 
 | Operator | What HarborWalk lists |
 | --- | --- |
@@ -109,10 +113,12 @@ Book sunset and fireworks cruises early, and bring a layer on winter evenings on
 
 Fireworks are a big part of the HarborWalk story, and they are also where the information online gets messy. The official tourism listing describes "weekly fireworks," and HarborWalk has long run fireworks nights over the harbor in summer. Third-party calendars disagree on which nights and which weeks, so we are not printing a summer schedule. The 2027 dates have not been posted by HarborWalk yet. When they are, trust HarborWalk’s own channels over a reposted calendar.
 
+![Fireworks bursting over the water at night](media:bs-fireworks)
+
 What is confirmed for this season:
 
 - **New Year’s Eve, December 31, 2026.** The official Destin-Fort Walton Beach listing runs from 10 AM to midnight, with live entertainment, a fireworks show at 8 PM and a midnight fireworks display with HarborWalk’s ball drop over the Destin Harbor. Our [New Year’s Eve in Destin guide](/blog/new-years-eve-in-destin/) compares it with the other shows on the coast.
-- **Fourth of July.** For the 250th anniversary weekend in 2026, HarborWalk hosted free nights with fireworks over the harbor, and the City of Destin launched its own display on July 4. HarborWalk’s own write-up called the July 4 show the biggest fireworks show on the Emerald Coast, so expect a crowd.
+- **Fourth of July.** For the 250th anniversary weekend in 2026, HarborWalk hosted free nights with fireworks over the harbor, and the City of Destin launched its own display on July 4. [HarborWalk’s own write-up](https://www.emeraldgrande.com/emerald-grande/blog/theres-no-better-place-to-celebrate-americas-250th-birthday-than-the-destin-harbor) called the July 4 show the biggest fireworks show on the Emerald Coast, so expect a crowd.
 
 You can also watch from the water. Boogies Watersports and Adventures Abroad Sea Blaster both list fireworks cruises.
 
@@ -120,9 +126,9 @@ You can also watch from the water. Boogies Watersports and Adventures Abroad Sea
 
 There are two kinds of parking, and the difference matters.
 
-**HarborWalk’s own lots.** HarborWalk uses Premium Parking. According to HarborWalk’s parking guide, you park in any open public space on the property, pay by phone, and your license plate serves as your permit, so there is nothing to put on the dashboard. You can extend your time from your phone, no app download is required, and stays of 30 minutes or less do not need to go through the parking process at all. HarborWalk does not publish its rates on that page, so check the signs when you park.
+**HarborWalk’s own lots.** HarborWalk uses Premium Parking. According to [HarborWalk’s parking guide](https://www.emeraldgrande.com/emerald-grande/blog/the-ultimate-guide-to-parking-at-harborwalk-village), you park in any open public space on the property, pay by phone, and your license plate serves as your permit, so there is nothing to put on the dashboard. You can extend your time from your phone, no app download is required, and stays of 30 minutes or less do not need to go through the parking process at all. HarborWalk does not publish its rates on that page, so check the signs when you park.
 
-**City of Destin Harbor District lots.** The City runs pay-to-park lots nearby:
+**[City of Destin Harbor District lots](https://www.cityofdestin.com/563/Parking).** The City runs pay-to-park lots nearby:
 
 - **Zerbe Street lot,** at Zerbe Street and Sibert Avenue
 - **Marler Street lot,** at Marler Street and Highway 98

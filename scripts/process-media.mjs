@@ -54,7 +54,7 @@ for (const item of manifest.photos ?? []) {
 	const src = join(srcDir, item.source)
 	const roles = item.role ?? []
 	const meta = await sharp(src).metadata().catch(() => null)
-	if (!meta) { console.warn(`! missing source ${item.source}; skipping ${item.id}`); if (previous[item.id]) { out[item.id] = previous[item.id]; previous[item.id].files?.forEach((f) => keep.add(f)) } continue }
+	if (!meta) { console.warn(`! missing source ${item.source}; skipping ${item.id}`); if (previous[item.id]) { out[item.id] = previous[item.id]; (previousFiles[item.id] ?? []).forEach((f) => keep.add(join(root, f))) } continue }
 	// Apply EXIF orientation, then strip all metadata (sharp drops EXIF/GPS/XMP unless asked to keep it).
 	const base = sharp(src).rotate()
 	const { width, height } = await base.clone().toBuffer({ resolveWithObject: true }).then((r) => r.info)

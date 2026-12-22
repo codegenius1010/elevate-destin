@@ -25,7 +25,7 @@ related:
   - small-business-marketing-ideas
 ---
 
-How much does SEO cost? For most businesses that hire help, it is a monthly bill somewhere in the low thousands of dollars, but the honest answer is a wide range. Ahrefs, which polled 439 SEO providers, puts the average monthly retainer at $2,917 and found that local SEO averaged $1,557 a month. Clutch, a directory that collects verified client reviews of agencies, says SEO agencies typically charge $2,000 to $20,000 a month. Where you land depends on how competitive your market is, how much work your site needs, and how much content and outreach you are paying for.
+How much does SEO cost? For most businesses that hire help, it is a monthly bill somewhere in the low thousands of dollars, but the honest answer is a wide range. [Ahrefs](https://ahrefs.com/blog/seo-pricing/), which polled 439 SEO providers, puts the average monthly retainer at $2,917 and found that local SEO averaged $1,557 a month. [Clutch](https://clutch.co/seo-firms/pricing), a directory that collects verified client reviews of agencies, says SEO agencies typically charge $2,000 to $20,000 a month. Where you land depends on how competitive your market is, how much work your site needs, and how much content and outreach you are paying for.
 
 Below we explain the four ways SEO is priced, what pushes the price up or down, what a fair monthly scope should include, and the warning signs Google itself tells business owners to watch for. Every number here comes from a named source with its date. Prices move, so treat them as a guide for comparing quotes, not a quote.
 
@@ -66,7 +66,7 @@ Price follows effort, and effort follows a few things you can assess before you 
 - **Local versus national reach.** Local SEO focuses on Google Maps, your Google Business Profile and searches in your area. National SEO competes with every site in the country. In the Ahrefs survey, providers serving a worldwide market charged about 123% more on average than those working locally, a global figure rather than a US one.
 - **The condition of your site.** A slow, outdated or poorly built site needs fixing before new content can pay off. That cleanup is often a separate project. If your site needs a rebuild, our guide to [how much a website costs for a small business](/blog/how-much-does-a-website-cost-for-a-small-business/) covers that budget.
 - **Content volume.** Writing service pages, location pages and articles is labor. Four well-researched pages a month cost more than one.
-- **Links and mentions.** Earning links from local organizations, press and partners takes outreach time. Be careful here: Google's spam policies list buying or selling links for ranking purposes as link spam, so a cheap package of purchased links is a liability, not a bargain.
+- **Links and mentions.** Earning links from local organizations, press and partners takes outreach time. Be careful here: [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) list buying or selling links for ranking purposes as link spam, so a cheap package of purchased links is a liability, not a bargain.
 - **Experience.** Ahrefs found retainers rise with experience, from about $1,541 a month for providers with two years or less to about $3,648 for those with 5 to 10 years.
 
 ## Local SEO cost versus national SEO
@@ -99,7 +99,7 @@ Hiring makes sense when your time is worth more running the business, when your 
 
 ## Red flags: what Google says to avoid
 
-Google publishes a page for business owners called "Do you need an SEO?" on Google Search Central. It is blunt: "No one can guarantee a #1 ranking on Google." It also says that if a provider guarantees their changes will put you in first place, you should find someone else.
+Google publishes a page for business owners called ["Do you need an SEO?"](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) on Google Search Central. It is blunt: "No one can guarantee a #1 ranking on Google." It also says that if a provider guarantees their changes will put you in first place, you should find someone else.
 
 The same page tells you to be wary of:
 
@@ -124,7 +124,7 @@ We would add three practical ones: Who owns the content, accounts and reports if
 
 ## How to measure SEO results
 
-Measure what matters to your business, not just rankings. Google Search Console, a free tool from Google, shows how often your site appears in Google Search, which searches show it, and how often people click through. Pair that with what your customers do next: calls, form submissions, bookings and direction requests from your Google Business Profile.
+Measure what matters to your business, not just rankings. [Google Search Console](https://support.google.com/webmasters/answer/9128668), a free tool from Google, shows how often your site appears in Google Search, which searches show it, and how often people click through. Pair that with what your customers do next: calls, form submissions, bookings and direction requests from your Google Business Profile.
 
 Set a baseline before work starts, then compare month over month and against the same month last year, since many businesses, especially on the Gulf Coast, are seasonal. Clutch notes that SEO projects on its platform typically run 12 months, which is a fair horizon for judging a local campaign. A good provider will show you these numbers without being asked.
 

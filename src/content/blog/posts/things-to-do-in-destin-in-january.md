@@ -48,7 +48,7 @@ We pulled the numbers straight from NOAA instead of guessing. NOAA's official 19
 
 Those are averages, not promises. Some January days feel like spring, and a cold front can bring a gray, windy day with a raw wind off the water. Pack in layers: a light jacket for the afternoon, something warmer for the evening, and real shoes for the beach on breezy days.
 
-The Gulf is cool. NOAA's Coastal Water Temperature Guide does not list a station in Destin itself, but it shows January monthly averages of 56.9°F at Pensacola to the west and 59.5°F at Panama City Beach to the east. Destin sits between the two, so expect water in the upper 50s. That is wetsuit territory. Most January visitors enjoy the Gulf from the sand, and that is still a fine way to spend an afternoon.
+The Gulf is cool. NOAA's [Coastal Water Temperature Guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html) does not list a station in Destin itself, but it shows January monthly averages of 56.9°F at Pensacola to the west and 59.5°F at Panama City Beach to the east. Destin sits between the two, so expect water in the upper 50s. That is wetsuit territory. Most January visitors enjoy the Gulf from the sand, and that is still a fine way to spend an afternoon.
 
 ## January 2027 events around Destin
 
@@ -68,7 +68,9 @@ Plenty of smaller events usually happen in January too: wine dinners, trivia nig
 
 January is the heart of snowbird season, when winter residents spend the coldest months on the coast. They have built a social life of their own.
 
-The Walton County Snowbirds is one of the biggest clubs, with about 700 members a year. Its season runs from December through February, it offers online membership, and locals are welcome to join. Activities range from art classes to ukulele groups, golf, social events and trips. If you are staying a month or more, joining a club like this is the fastest way to fill your calendar and meet people.
+![Aerial view of Destin, its harbor and Norriego Point beside the Gulf of Mexico](media:bs-destin-harbor-pass)
+
+The [Walton County Snowbirds](https://www.waltoncountysnowbirds.com/) is one of the biggest clubs, with about 700 members a year. Its season runs from December through February, it offers online membership, and locals are welcome to join. Activities range from art classes to ukulele groups, golf, social events and trips. If you are staying a month or more, joining a club like this is the fastest way to fill your calendar and meet people.
 
 For the rest of us, snowbird season shapes the town in good ways. Restaurants stay open for a loyal winter crowd, golf courses stay busy, and the pace is slower and friendlier. Some local rental companies list monthly winter rentals for snowbirds, so ask about longer stays if you have the flexibility.
 
@@ -76,17 +78,19 @@ For the rest of us, snowbird season shapes the town in good ways. Restaurants st
 
 Destin is a fishing town, and January is still a fishing month, just a quieter one.
 
+![A man in a red jacket fishes from a concrete jetty as the sun sets over the sea](media:bs-jetty-fishing-red-jacket)
+
 - **Expect fewer boats.** Many charter captains pull their boats in January for maintenance, so book ahead and confirm your trip. The boats that do run often offer winter rates.
 - **Sheepshead are the January favorite.** Trips to the bays and nearshore reefs can produce sheepshead, and inshore anglers also find flounder, black drum and snapper. In Florida's Gulf waters, sheepshead are open year-round with a 12-inch minimum size and a daily bag limit of eight per person.
 - **Dress for the boat.** A 60-degree day feels much colder on the water with the wind running. Bring a windproof layer, a hat and gloves.
 
-Before you fish, check the Florida Fish and Wildlife Conservation Commission (FWC) rules for any species you plan to keep. Limits and seasons change, and some species are closed in winter.
+Before you fish, check the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/fishing/saltwater/recreational/sheepshead/) (FWC) rules for any species you plan to keep. Limits and seasons change, and some species are closed in winter.
 
-To learn the town's fishing story on a cold day, the Destin History and Fishing Museum is open Tuesday through Saturday, 10 AM to 4 PM.
+To learn the town's fishing story on a cold day, the [Destin History and Fishing Museum](https://www.destinhistoryandfishingmuseum.org/) is open Tuesday through Saturday, 10 AM to 4 PM.
 
 ## Indoor and rainy-day things to do in Destin in winter
 
-A cold front or a rainy afternoon does not have to end the day. The official Destin-Fort Walton Beach tourism site lists these indoor options:
+A cold front or a rainy afternoon does not have to end the day. The [official Destin-Fort Walton Beach tourism site](https://www.destinfwb.com/explore/land-adventures/indoor-activities/) lists these indoor options:
 
 | Indoor pick | What it is |
 | --- | --- |

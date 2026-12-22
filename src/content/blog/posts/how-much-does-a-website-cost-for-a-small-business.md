@@ -47,7 +47,7 @@ There are three main ways to get a site built, and each one moves money from you
 
 **Freelancers** vary more than any other option. A strong freelancer can deliver agency-quality work, and a weak one can leave you with a site nobody can maintain. We have not found a reliable published survey of freelance website prices, so we would not trust any single number. Get at least two or three written quotes for the same scope.
 
-**Agencies** cost the most per project. Clutch’s web design pricing page says most projects reviewed on its platform cost less than $10,000, and that shortlisted agencies typically charge $100 to $149 per hour, the rate it lists for the US, Canada and Australia. It also lists $25 to $49 per hour for agencies that build on platforms such as Wix, WordPress, Squarespace, Webflow or Shopify. Those figures come from Clutch’s agency database and reviews, not from a survey of every business, so treat them as a reference point, not a price list.
+**Agencies** cost the most per project. [Clutch’s web design pricing page](https://clutch.co/web-designers/pricing) says most projects reviewed on its platform cost less than $10,000, and that shortlisted agencies typically charge $100 to $149 per hour, the rate it lists for the US, Canada and Australia. It also lists $25 to $49 per hour for agencies that build on platforms such as Wix, WordPress, Squarespace, Webflow or Shopify. Those figures come from Clutch’s agency database and reviews, not from a survey of every business, so treat them as a reference point, not a price list.
 
 ## DIY website builder prices as of December 2026
 
@@ -62,7 +62,7 @@ These are the entry plans as listed on each vendor’s pricing page as of Decemb
 | Shopify | Basic | $29 annual, $39 monthly | Online card rate of 2.9% + 30 cents with Shopify’s own payments |
 | Hostinger | Premium website builder | $2.99 | Paid up front for 48 months ($143.52); renews at $10.99 per month |
 
-A few things stand out. Squarespace’s page was showing a discount on every plan when we checked, so read the renewal terms before you commit. Hostinger’s low monthly price requires paying four years up front, and the price more than triples at renewal. Low introductory pricing is normal across the industry; the renewal price is the one you will pay for most of your site’s life.
+A few things stand out. [Squarespace’s page](https://www.squarespace.com/pricing) was showing a discount on every plan when we checked, so read the renewal terms before you commit. [Hostinger’s](https://www.hostinger.com/website-builder) low monthly price requires paying four years up front, and the price more than triples at renewal. Low introductory pricing is normal across the industry; the renewal price is the one you will pay for most of your site’s life.
 
 We left Wix and GoDaddy out of the table because we could not load their current pricing pages when we checked. Both offer website builders, so include them in your comparison and read their pages directly.
 
@@ -72,11 +72,11 @@ Whether you build it yourself or hire it out, these line items decide the total.
 
 ### Domain name
 
-Your domain is your address, like yourbusiness.com. At Porkbun, a registrar, a .com costs $11.81 a year to register and the same to renew as of December 2026, and the page says WHOIS privacy is included free. Many builders include a free domain for the first year on annual plans, then charge their own renewal rate, so check what year two costs.
+Your domain is your address, like yourbusiness.com. At [Porkbun](https://porkbun.com/products/domains), a registrar, a .com costs $11.81 a year to register and the same to renew as of December 2026, and the page says WHOIS privacy is included free. Many builders include a free domain for the first year on annual plans, then charge their own renewal rate, so check what year two costs.
 
 ### Hosting and SSL
 
-Hosting is the server that keeps your site online. Builders such as Squarespace, Shopify and WordPress.com include it in the plan. If a freelancer or agency builds on self-hosted WordPress, you will pay for hosting separately. An SSL certificate (the padlock and "https") is a must for trust and for any form that collects information. Porkbun, for example, offers free Let’s Encrypt certificates for supported domains, and builders typically include SSL. You should rarely need to pay extra for a basic certificate.
+Hosting is the server that keeps your site online. Builders such as Squarespace, [Shopify](https://www.shopify.com/pricing) and [WordPress.com](https://wordpress.com/pricing/) include it in the plan. If a freelancer or agency builds on self-hosted WordPress, you will pay for hosting separately. An SSL certificate (the padlock and "https") is a must for trust and for any form that collects information. Porkbun, for example, offers free Let’s Encrypt certificates for supported domains, and builders typically include SSL. You should rarely need to pay extra for a basic certificate.
 
 ### Themes, plugins and apps
 
@@ -84,7 +84,7 @@ Templates on builders are usually included. On WordPress and Shopify, premium th
 
 ### Ecommerce and payment fees
 
-If you sell online, the website is only part of the cost. Stripe’s standard US rate is 2.9% plus 30 cents per successful domestic card transaction. Some builders add their own fee on top: Squarespace Basic lists a 2% transaction fee on online store sales, and Shopify charges a 2% fee on its Basic plan if you use a third-party payment provider instead of its own. On a store doing steady volume, these percentages can cost more over a year than the website plan itself.
+If you sell online, the website is only part of the cost. [Stripe’s standard US rate](https://stripe.com/pricing) is 2.9% plus 30 cents per successful domestic card transaction. Some builders add their own fee on top: Squarespace Basic lists a 2% transaction fee on online store sales, and Shopify charges a 2% fee on its Basic plan if you use a third-party payment provider instead of its own. On a store doing steady volume, these percentages can cost more over a year than the website plan itself.
 
 ### Copywriting and photography
 
@@ -92,11 +92,11 @@ Clear words and real photos of your work do more for conversions than design tri
 
 ### Accessibility
 
-The US Department of Justice’s guidance on web accessibility, published in March 2022, says the Americans with Disabilities Act applies to businesses open to the public, including the goods and services they offer on the web. That makes accessible design (readable contrast, image descriptions, keyboard-friendly forms) a real requirement, not an extra. Ask any builder how they test for it. This is general information, not legal advice.
+The US Department of Justice’s [guidance on web accessibility](https://www.ada.gov/resources/web-guidance/), published in March 2022, says the Americans with Disabilities Act applies to businesses open to the public, including the goods and services they offer on the web. That makes accessible design (readable contrast, image descriptions, keyboard-friendly forms) a real requirement, not an extra. Ask any builder how they test for it. This is general information, not legal advice.
 
 ### SEO and local search setup
 
-A site that nobody finds is an expensive brochure. Basic on-page SEO (page titles, descriptions, a page for each service, fast loading on phones) should be part of any professional build. For local businesses, your Google Business Profile matters just as much, and Google says creating one is free. Our guide to [local SEO for small business](/blog/local-seo-for-small-business/) covers what to set up after launch.
+A site that nobody finds is an expensive brochure. Basic on-page SEO (page titles, descriptions, a page for each service, fast loading on phones) should be part of any professional build. For local businesses, your Google Business Profile matters just as much, and [Google says](https://business.google.com/us/business-profile/) creating one is free. Our guide to [local SEO for small business](/blog/local-seo-for-small-business/) covers what to set up after launch.
 
 ## Hidden and ongoing costs to budget for
 

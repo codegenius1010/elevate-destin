@@ -49,39 +49,41 @@ Everything here was checked against each spa’s own site or an official listing
 
 **Resort spas** are where you go for the whole experience. A treatment often comes with time in a steam room, sauna, relaxation lounge or pool, so plan to arrive early and stay late. Some resort spas welcome the public, while others do not say clearly on their websites. If you are not staying at the resort, call and ask.
 
+![A bright spa treatment room with two massage tables, white linens and potted plants](media:bs-spa-room-plants-two-tables)
+
 **Day spas** are usually smaller and focused on the treatment itself. They tend to be easier to fit into a busy vacation day, and many are in plazas with easy parking.
 
-**Med spas** are a different category. They offer treatments that are medical, not just relaxing, so the questions you ask should be medical too. Florida law requires each licensed health care clinic to appoint a medical director or clinic director who agrees in writing to accept legal responsibility for the clinic’s activities, including verifying that its practitioners are licensed (section 400.9935, Florida Statutes). Before you book a med spa treatment, ask who the medical director is and who will perform your treatment.
+**Med spas** are a different category. They offer treatments that are medical, not just relaxing, so the questions you ask should be medical too. Florida law requires each licensed health care clinic to appoint a medical director or clinic director who agrees in writing to accept legal responsibility for the clinic’s activities, including verifying that its practitioners are licensed ([section 400.9935, Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2025/400.9935)). Before you book a med spa treatment, ask who the medical director is and who will perform your treatment.
 
 ## Check licenses before you book
 
-Florida licenses massage businesses and the people who work in them. State law says no massage establishment may operate without a license from the Department of Health (section 480.043, Florida Statutes). The Florida Board of Massage Therapy site links to the Department of Health’s free **Verify a License** search, where you can check a license before you book.
+Florida licenses massage businesses and the people who work in them. State law says no massage establishment may operate without a license from the Department of Health ([section 480.043, Florida Statutes](https://www.flsenate.gov/Laws/Statutes/2025/480.043)). The [Florida Board of Massage Therapy](https://floridasmassagetherapy.gov/) site links to the Department of Health’s free **Verify a License** search, where you can check a license before you book.
 
 It takes a minute and it is worth it, especially for a spa you found through an ad or a social media post.
 
 ## Spas in Destin
 
-**The Henderson Spa (Henderson Beach Resort).** At Henderson Beach Resort on Henderson Resort Way, The Henderson Spa describes “services inspired by nature” and “10,000 square feet of bliss,” including a Himalayan salt suite. Spa appointments include complimentary access to the resort’s adult or family pool for that day only. The spa is open daily from 9 AM to 5 PM, it is cashless (credit cards and room charges), and a credit card is required to hold a reservation.
+**The Henderson Spa (Henderson Beach Resort).** At Henderson Beach Resort on Henderson Resort Way, [The Henderson Spa](https://www.hendersonbeachresort.com/spa) describes “services inspired by nature” and “10,000 square feet of bliss,” including a Himalayan salt suite. Spa appointments include complimentary access to the resort’s adult or family pool for that day only. The spa is open daily from 9 AM to 5 PM, it is cashless (credit cards and room charges), and a credit card is required to hold a reservation.
 
-**The spa at Emerald Grande at HarborWalk Village.** On the Destin Harbor, Emerald Grande’s spa lists eucalyptus steam rooms, deluxe steam showers, a co-ed dry sauna, a lounge with water views, robes and sandals, and complimentary infused water, hot tea and snacks. Its posted hours are 9 AM to 5 PM. Arrive at least 15 minutes early: late arrivals get a shorter service, and arriving more than 15 minutes late counts as a no-show.
+**The spa at Emerald Grande at HarborWalk Village.** On the Destin Harbor, [Emerald Grande’s spa](https://www.emeraldgrande.com/emerald-grande/spa) lists eucalyptus steam rooms, deluxe steam showers, a co-ed dry sauna, a lounge with water views, robes and sandals, and complimentary infused water, hot tea and snacks. Its posted hours are 9 AM to 5 PM. Arrive at least 15 minutes early: late arrivals get a shorter service, and arriving more than 15 minutes late counts as a no-show.
 
-**The Spa at Silver Shells.** At 15000 Emerald Coast Parkway, The Spa at Silver Shells says it is open to the public. Its menu covers massage, facials, body treatments, acupuncture, waxing and spa packages, and it mentions a steam room, sauna, heated indoor and outdoor pool, and a jacuzzi. Posted hours are Monday through Saturday, 9 AM to 5 PM, with Sundays by appointment. The spa recommends arriving 30 minutes before your service.
+**The Spa at Silver Shells.** At 15000 Emerald Coast Parkway, [The Spa at Silver Shells](https://www.thespaatsilvershells.com) says it is open to the public. Its menu covers massage, facials, body treatments, acupuncture, waxing and spa packages, and it mentions a steam room, sauna, heated indoor and outdoor pool, and a jacuzzi. Posted hours are Monday through Saturday, 9 AM to 5 PM, with Sundays by appointment. The spa recommends arriving 30 minutes before your service.
 
-**Om Relaxation Spa.** A day spa in the Crystal Beach area of Destin, Om Relaxation Spa lists essential oil, hot stone, deep tissue and Himalayan salt stone massage, facials, body treatments, spa parties and medical massage, which it describes as “therapeutic work for injury recovery and chronic pain.” It books online or by phone, and its site invites calls for early or late requests.
+**Om Relaxation Spa.** A day spa in the Crystal Beach area of Destin, [Om Relaxation Spa](https://omrelaxationspa.com) lists essential oil, hot stone, deep tissue and Himalayan salt stone massage, facials, body treatments, spa parties and medical massage, which it describes as “therapeutic work for injury recovery and chronic pain.” It books online or by phone, and its site invites calls for early or late requests.
 
 ## Spas in Miramar Beach and Sandestin
 
-**Serenity by the Sea (Hilton Sandestin Beach Golf Resort & Spa).** Serenity by the Sea describes “14,500 square feet of relaxation” with 15 treatment rooms, plus salon and nail services. The Visit South Walton listing mentions separate men’s and women’s spa areas with whirlpools, saunas and steam rooms. Its site offers online booking.
+**Serenity by the Sea (Hilton Sandestin Beach Golf Resort & Spa).** [Serenity by the Sea](https://www.serenitybytheseaspa.com) describes “14,500 square feet of relaxation” with 15 treatment rooms, plus salon and nail services. The [Visit South Walton listing](https://www.visitsouthwalton.com/listing/serenity-by-sea-spa) mentions separate men’s and women’s spa areas with whirlpools, saunas and steam rooms. Its site offers online booking.
 
-**Spa Lilliana (Hotel Effie Sandestin).** At Hotel Effie on Grand Sandestin Boulevard, Spa Lilliana lists facials, scrubs, massages, manicures and pedicures, plus Hydrafacial and micro channeling treatments. It books online, by phone, or as a walk-in when there is availability. Guests must be 18 or older, and the spa asks you to arrive 30 minutes early with a valid photo ID.
+**Spa Lilliana (Hotel Effie Sandestin).** At Hotel Effie on Grand Sandestin Boulevard, [Spa Lilliana](https://www.hoteleffie.com/spa-lilliana) lists facials, scrubs, massages, manicures and pedicures, plus Hydrafacial and micro channeling treatments. It books online, by phone, or as a walk-in when there is availability. Guests must be 18 or older, and the spa asks you to arrive 30 minutes early with a valid photo ID.
 
-**Emerald Sanctuary Day Spa.** An independent day spa in Miramar Beach since 2006, Emerald Sanctuary has two locations: Miramar Plaza on US-98 and Summer Lake Plaza on Poinciana Boulevard. It lists massage and bodywork, skincare, couples treatments, spa packages, lash and brow services, and memberships. Posted hours are Monday through Saturday, 9 AM to 6 PM.
+**Emerald Sanctuary Day Spa.** An independent day spa in Miramar Beach since 2006, [Emerald Sanctuary](https://bestdestinmassage.com) has two locations: Miramar Plaza on US-98 and Summer Lake Plaza on Poinciana Boulevard. It lists massage and bodywork, skincare, couples treatments, spa packages, lash and brow services, and memberships. Posted hours are Monday through Saturday, 9 AM to 6 PM.
 
 ## Spas on 30A
 
-**Spa Pearl (The Pearl Hotel, Rosemary Beach).** A poolside spa on Main Street in Rosemary Beach, Spa Pearl describes “signature treatments utilizing the healing powers of the pearl gemstone.” It offers HydraFacial treatments, facials, body treatments, massages and waxing in four private treatment rooms, plus a dual room you book by phone. It is open daily from 9 AM to 5 PM (seasonal hours), for guests 18 and older. Appointments within 24 hours must be made by phone.
+**Spa Pearl (The Pearl Hotel, Rosemary Beach).** A poolside spa on Main Street in Rosemary Beach, [Spa Pearl](https://thepearlrb.com/experience/spa) describes “signature treatments utilizing the healing powers of the pearl gemstone.” It offers HydraFacial treatments, facials, body treatments, massages and waxing in four private treatment rooms, plus a dual room you book by phone. It is open daily from 9 AM to 5 PM (seasonal hours), for guests 18 and older. Appointments within 24 hours must be made by phone.
 
-**Vivo Spa 30A.** Vivo Spa has a Rosemary Beach spa, which it calls “a boutique retreat offering tailored services designed to rejuvenate and refresh,” and a second location at the Shops at the Hub in Watersound. Booking is online through its site.
+**Vivo Spa 30A.** [Vivo Spa](https://www.vivospa30a.com/) has a Rosemary Beach spa, which it calls “a boutique retreat offering tailored services designed to rejuvenate and refresh,” and a second location at the Shops at the Hub in Watersound. Booking is online through its site.
 
 ## Service charges, gratuity and cancellations
 
@@ -109,6 +111,8 @@ Cancellation rules are strict too. The Henderson Spa, Emerald Grande, Spa Lillia
 ## Couples treatments and a private spa night for two
 
 Most spas on this list offer some form of couples or side-by-side treatment, such as Spa Pearl’s dual room or Emerald Sanctuary’s couples treatments. We cover the options in detail in our [couples massage guide for Destin](/blog/couples-massage-destin/).
+
+![A couple relaxing side by side during a couples massage](media:bs-couples-massage)
 
 If what you want is time together rather than a treatment, that is what we are building with Elevate Date Nights: [a private, by-the-hour spa experience for couples](/date-nights/) at a private property in Destin. It includes a private hot tub under the open sky, a cold plunge, a spa shower, a massage chair, a firepit with s’mores, and plush robes and towels, with no one else around. We do not offer massage or other spa treatments. Date Nights is not booking yet, but you can join the priority list.
 

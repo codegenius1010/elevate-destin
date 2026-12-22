@@ -52,15 +52,17 @@ Every price and rule here comes from the operator’s own site as of December 20
 
 This is the most common sunset cruise in Destin: big boats, short trips, and departure times that move with the sunset.
 
-**Southern Star.** The Southern Star sails from HarborWalk Village (100 Harbor Boulevard, Suite A, marina level) on a 1.5-hour narrated Sunset Dolphin Cruise. As of December 2026 its site lists $39 for adults 15 and over, $29 for children 3 to 14 and $5 for infants 2 and under, and notes that peak prices may apply to popular summer cruise times. All ages are welcome, there is a full snack bar, and the boat carries up to 140 passengers. Departure times "vary based on sunset times." Check in at least 30 minutes early; the site lists HarborWalk parking at $10 per vehicle, $20 in peak season.
+![Two bottlenose dolphins leaping out of clear green water](media:bs-dolphins-leaping-teal)
 
-**SunVenture Cruises.** SunVenture runs a 1.5-hour sunset dolphin cruise from two docks: Heron Harbor in Destin (314 Harbor Boulevard) and Baytowne Marina in Sandestin (8330 Mike Hayes Drive, Miramar Beach). The two trips differ. The Sandestin cruise stays in Choctawhatchee Bay; the Destin cruise heads into the Gulf as well as the bay, depending on conditions. As of December 2026 its site lists the Sandestin cruise at $35 for adults 15 and over and $25 for children 3 to 14, and the Destin cruise at $30 and $22. Infants ride free but still need a ticket. You may bring your own snacks and drinks in a cooler, with no glass. The page does not spell out an alcohol policy, so ask before you pack one.
+**Southern Star.** The [Southern Star](https://southernstardolphincruise.com/cruises/sunset/) sails from HarborWalk Village (100 Harbor Boulevard, Suite A, marina level) on a 1.5-hour narrated Sunset Dolphin Cruise. As of December 2026 its site lists $39 for adults 15 and over, $29 for children 3 to 14 and $5 for infants 2 and under, and notes that peak prices may apply to popular summer cruise times. All ages are welcome, there is a full snack bar, and the boat carries up to 140 passengers. Departure times "vary based on sunset times." Check in at least 30 minutes early; the site lists HarborWalk parking at $10 per vehicle, $20 in peak season.
+
+**SunVenture Cruises.** [SunVenture](https://sunventurecruises.com/dolphin-cruises) runs a 1.5-hour sunset dolphin cruise from two docks: Heron Harbor in Destin (314 Harbor Boulevard) and Baytowne Marina in Sandestin (8330 Mike Hayes Drive, Miramar Beach). The two trips differ. The Sandestin cruise stays in Choctawhatchee Bay; the Destin cruise heads into the Gulf as well as the bay, depending on conditions. As of December 2026 its site lists the Sandestin cruise at $35 for adults 15 and over and $25 for children 3 to 14, and the Destin cruise at $30 and $22. Infants ride free but still need a ticket. You may bring your own snacks and drinks in a cooler, with no glass. The page does not spell out an alcohol policy, so ask before you pack one.
 
 ## Destin dinner cruises: SOLARIS from Baytowne Marina
 
-For a Destin dinner cruise, the SOLARIS is the main option. Sandestin describes it as a custom-built, 125-foot dining and entertainment yacht with three decks, docked at Baytowne Marina in Sandestin, and lists public sunset dinner and dancing cruises weekly, year-round.
+For a Destin dinner cruise, the SOLARIS is the main option. [Sandestin](https://www.sandestin.com/crab-island-and-dinner-cruises) describes it as a custom-built, 125-foot dining and entertainment yacht with three decks, docked at Baytowne Marina in Sandestin, and lists public sunset dinner and dancing cruises weekly, year-round.
 
-SunQuest Cruises, which runs the SOLARIS, lists these details as of December 2026:
+[SunQuest Cruises](https://sunquestcruises.com/), which runs the SOLARIS, lists these details as of December 2026:
 
 - **Length:** a three-hour cruise on the local waters off Sandestin.
 - **Dinner:** a three-course meal, with each entree served with a wedge salad and a seasonal dessert.
@@ -75,19 +77,23 @@ For most couples it is the most romantic option: dinner, a band and the bay at d
 
 ## Pirate cruises for families
 
-If your kids would rather fire a water cannon than watch the sky, look at a pirate cruise. The Buccaneer Pirate Cruise sails from the HarborWalk Village Marina (100 Harbor Boulevard, Suite A), about a quarter mile east of the Destin bridge, on trips of 1.5 to 2 hours. Its site lists tickets at $34 to $44 per person, with infant pricing available. The crew runs pirate training, sword fighting, water gun battles and a treasure hunt, with cannon fire. Beer, wine, cocktails and frozen drinks are sold on board, and the site asks adults to drink in moderation on what is a family cruise. Coolers and glass are not allowed.
+If your kids would rather fire a water cannon than watch the sky, look at a pirate cruise. The [Buccaneer Pirate Cruise](https://buccaneerpiratecruise.com/) sails from the HarborWalk Village Marina (100 Harbor Boulevard, Suite A), about a quarter mile east of the Destin bridge, on trips of 1.5 to 2 hours. Its site lists tickets at $34 to $44 per person, with infant pricing available. The crew runs pirate training, sword fighting, water gun battles and a treasure hunt, with cannon fire. Beer, wine, cocktails and frozen drinks are sold on board, and the site asks adults to drink in moderation on what is a family cruise. Coolers and glass are not allowed.
 
-The same company also lists a 1.5-hour Sunset Dolphin Cruise from HarborWalk on an 80-foot glass-bottom boat with a climate-controlled cabin, at $37 for adults 15 and over and $27 for children 3 to 14 as of December 2026.
+The same company also lists a [1.5-hour Sunset Dolphin Cruise](https://buccaneerpiratecruise.com/sunset-dolphin-cruise/) from HarborWalk on an 80-foot glass-bottom boat with a climate-controlled cabin, at $37 for adults 15 and over and $27 for children 3 to 14 as of December 2026.
 
 ## Sailing, catamarans and private charters
 
 **Sailing and small catamarans.** Several small operators run sunset sails out of the Destin Harbor, usually for a single small group with a captain. They are quieter than the big boats and suit a couple who wants the sunset to themselves. We could not confirm individual sailboats’ details on their own sites, so we do not name them; if you book one, ask the questions below.
 
+![A sailboat silhouetted against an orange sunset sky on open water](media:bs-sailboat-golden-hour-sea)
+
 **Private charters.** SunVenture’s two-deck SOL y LUNA and SOL y LUNA II each take up to 104 guests, and its sister yacht SOLARIS takes up to 149. As of December 2026 its site lists private charters from $1,900 between October and April and from $2,500 between May and September, at a fixed rate up to the boat’s capacity. Catering and bar service come through its sister companies. Charters leave from Baytowne Marina or Heron Harbor, and canceling a private charter forfeits the retainer. This is a group option, for rehearsal dinners, birthdays and company outings, rather than a date.
 
 ## Sunset times in Destin by season
 
-Sunset cruises are timed around the sunset, so the season changes your whole evening. These are 2026 sunset times for Destin from timeanddate.com, in local time; they shift by only a minute or two from year to year.
+Sunset cruises are timed around the sunset, so the season changes your whole evening. These are 2026 sunset times for Destin from [timeanddate.com](https://www.timeanddate.com/sun/usa/destin), in local time; they shift by only a minute or two from year to year.
+
+![Sunset behind a long bridge, with jet skis tied up at a dock](media:bs-bridge-sunset)
 
 | Season | Sunset in Destin |
 | --- | --- |
@@ -117,7 +123,7 @@ Ask anything the operator’s page does not answer:
 
 Dress for the deck: bring a layer for after sunset (a real jacket in winter), flat non-slip shoes, sunglasses and a hat that stays on in the wind. For the SOLARIS, the dress code is resort casual.
 
-If you get motion sickness, the CDC’s guidance for travelers on boats is practical:
+If you get motion sickness, the [CDC’s guidance](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/motion-sickness.html) for travelers on boats is practical:
 
 - Look at the horizon, and avoid reading or scrolling on your phone.
 - Choose a spot with less motion; avoid the bow (the front of the boat).

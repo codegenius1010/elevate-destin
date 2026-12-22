@@ -40,15 +40,17 @@ Crab Island in Destin is not an island. It is a submerged sandbar in Choctawhatc
 
 ## What Crab Island is and where it sits
 
-Visit Florida describes Crab Island as a submerged sandbar in Choctawhatchee Bay, about five minutes by boat from Destin Harbor, with water just 1 to 4 feet deep. At the shallowest spots, adults stand waist deep or less, and the water looks turquoise at high tide.
+[Visit Florida](https://www.visitflorida.com/travel-ideas/articles/crab-island-off-destin-beach/) describes Crab Island as a submerged sandbar in Choctawhatchee Bay, about five minutes by boat from Destin Harbor, with water just 1 to 4 feet deep. At the shallowest spots, adults stand waist deep or less, and the water looks turquoise at high tide.
 
 The sandbar lies just inside Destin Pass (East Pass), past the Destin Bridge if you are coming in from the Gulf. Boats running the Intracoastal Waterway pass right by it. There are no buildings, no beach and no road: everything happens from boats and in the water.
 
-The National Park Service calls Crab Island "a large submerged sandbar within Gulf Islands National Seashore," and commercial operators there need authorization from both the park service and Okaloosa County. Law enforcement on the water includes the Okaloosa County Sheriff's Office Marine Unit, the Florida Fish and Wildlife Conservation Commission (FWC), and the U.S. Coast Guard, which has a station near the sandbar.
+The [National Park Service](https://www.nps.gov/guis/learn/news/crab-island-cua.htm) calls Crab Island "a large submerged sandbar within Gulf Islands National Seashore," and commercial operators there need authorization from both the park service and Okaloosa County. Law enforcement on the water includes the [Okaloosa County Sheriff's Office Marine Unit](https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/), the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/boating/regulations/) (FWC), and the U.S. Coast Guard, which has a station near the sandbar.
 
 ## How to get to Crab Island
 
 There are three common ways to get to Crab Island, and one way that you should never try.
+
+![Aerial view over Destin toward the harbor, Norriego Point and the Gulf of Mexico](media:bs-destin-harbor-pass)
 
 | Option | How it works | Best for |
 | --- | --- | --- |
@@ -59,7 +61,7 @@ There are three common ways to get to Crab Island, and one way that you should n
 
 **Rent a boat.** Pontoons are the most popular rental. Visit Florida notes that they typically carry 10 to 12 people, and many Destin rental companies are a short ride from the sandbar. If you rent, the anchoring, the crowded pass and the rules below are on you.
 
-**Book a tour or a captain.** Guided Crab Island trips and captained pontoons let someone else handle the boat. CrabIsland.com makes a practical point: if you plan to drink, book a charter instead of a self-drive rental so you are not risking a boating under the influence charge. The park service requires a captain's license, and a Coast Guard Certificate of Inspection for boats carrying more than six passengers, from transport operators at Crab Island, so ask any operator what licenses and permits they hold.
+**Book a tour or a captain.** Guided Crab Island trips and captained pontoons let someone else handle the boat. [CrabIsland.com](https://crabisland.com/getting-to-crab-island/) makes a practical point: if you plan to drink, book a charter instead of a self-drive rental so you are not risking a boating under the influence charge. The park service requires a captain's license, and a Coast Guard Certificate of Inspection for boats carrying more than six passengers, from transport operators at Crab Island, so ask any operator what licenses and permits they hold.
 
 **Take a shuttle.** Some operators run drop-off service to the sandbar. The park service requires transport operators at Crab Island to hold its commercial use authorization, so ask whether the shuttle is authorized and when the last pickup is.
 
@@ -71,7 +73,7 @@ We do not run boat tours and are not recommending any one company. Check an oper
 
 Crab Island rules come from several layers at once: Okaloosa County, the National Park Service, Florida boating law, and federal law on the water. Here is what we could confirm from official and tourism sources.
 
-**Alcohol.** Alcohol is no longer sold at Crab Island. Tourism sites such as Visit Florida and CrabIsland.com say adults may bring their own, but Okaloosa County regulates alcohol at Crab Island through Ordinance 18-19 (which also covers anchoring and mooring floating structures), and local rules can change. Check the county's current rules before you pack a cooler.
+**Alcohol.** Alcohol is no longer sold at Crab Island. Tourism sites such as Visit Florida and CrabIsland.com say adults may bring their own, but Okaloosa County regulates alcohol at Crab Island through Ordinance 18-19 (which also covers anchoring and mooring floating structures), and local rules can change. Check [the county's current rules](https://myokaloosa.gov/node/358) before you pack a cooler.
 
 **Boating under the influence.** Florida law still applies on the sandbar. FWC says a boat operator is presumed under the influence at a blood or breath alcohol level of .08 or higher, and an operator under 21 is in violation at .02. Pick a sober driver before you leave the dock, or hire a captain.
 
@@ -83,9 +85,9 @@ Crab Island rules come from several layers at once: Okaloosa County, the Nationa
 
 **Rules for renters.** If you rent a motorized boat in Florida:
 
-- You must be at least 18. A livery may not rent a motorized vessel to anyone younger.
+- You must be at least 18. A [livery](https://myfwc.com/boating/regulations/liveries/) may not rent a motorized vessel to anyone younger.
 - Anyone born on or after January 1, 1988, who operates a boat of 10 horsepower or more needs a Boating Safety Education ID card or an accepted alternative.
-- Visitors can use FWC's Temporary Certificate. It is an online exam of 25 questions (you need 19 correct), and the certificate is valid for 90 days.
+- Visitors can use [FWC's Temporary Certificate](https://myfwc.com/boating/safety-education/temporary-certificate/). It is an online exam of 25 questions (you need 19 correct), and the certificate is valid for 90 days.
 - Everyone who rents, and every person who might drive, must receive pre-rental and pre-ride instruction, and both the renter and the instructor sign the form.
 
 Take the online exam before your trip so it does not eat into your day.
@@ -96,7 +98,7 @@ Take the online exam before your trip so it does not eat into your day.
 
 The Crab Island tide changes the whole experience. High tide brings the clearest, brightest water, and Visit Florida's guide highlights it as the prettiest time to be there. At low tide, the water over the sandbar gets even shallower.
 
-Check the official NOAA tide predictions for the **Destin, East Pass** station (station 8729511) before you book a time slot, and line your trip up with a rising or high tide when you can. Tides shift every day, so do not rely on a time a friend told you last year.
+Check the official [NOAA tide predictions](https://tidesandcurrents.noaa.gov/benchmarks/8729511.html) for the **Destin, East Pass** station (station 8729511) before you book a time slot, and line your trip up with a rising or high tide when you can. Tides shift every day, so do not rely on a time a friend told you last year.
 
 When it comes to crowds, CrabIsland.com says the sandbar is busiest when school is out, and visiting during the school year avoids the biggest crowds. In practice:
 
@@ -108,6 +110,8 @@ Visit Florida also notes that the outer edge of the anchored boats tends to be q
 ## Crab Island on the Fourth of July
 
 The Fourth of July is the day many people picture when they think of Crab Island, and it is also the day to plan most carefully. Destin's City Council voted in June 2026 to extend its fireworks contract, and in past years the Destin Harbor fireworks have been visible from Crab Island.
+
+![Fireworks bursting over the water at night](media:bs-fireworks)
 
 If you go on a holiday:
 
@@ -137,6 +141,8 @@ If the crowd is not your style, the Destin-FWB tourism office suggests quieter a
 ## Make it a full day in Destin
 
 Crab Island is a daytime plan. For a group trip, our [bachelorette party guide](/blog/bachelorette-party-destin/) covers how groups do Destin, and our list of [things to do in Destin for adults](/blog/things-to-do-in-destin-for-adults/) has ideas for the rest of the weekend.
+
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
 
 Locals and newcomers who want to meet people beyond the sandbar can see what is coming up on our [events page](/events/). Our gatherings, like [The White Social](/events/white-social-2026/), are about good people and better connections, with no boat required.
 

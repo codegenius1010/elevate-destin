@@ -53,7 +53,7 @@ The clearest Valentine’s plan on the calendar so far is aboard SOLARIS, the 12
 - **Saturday, February 13:** family-friendly.
 - **Sunday, February 14:** adults only, 18 and older.
 
-With sunset at 5:33 PM on the 14th, the first part of the cruise runs through golden hour. SunQuest’s Valentine’s page describes the evening as a three-hour cruise with a three-course, chef-prepared meal and live entertainment. It lists a VIP adult ticket (21+) with an open bar at $175 per guest, an adult ticket at $110 per guest, and a window table upgrade at $75 per table. Prices and seating can change, so confirm them when you book, and book early: Valentine’s cruises are a fixed number of seats on three nights.
+With sunset at 5:33 PM on the 14th, the first part of the cruise runs through golden hour. [SunQuest’s Valentine’s page](https://sunquestcruises.com/valentines-day-destin-florida/) describes the evening as a three-hour cruise with a three-course, chef-prepared meal and live entertainment. It lists a VIP adult ticket (21+) with an open bar at $175 per guest, an adult ticket at $110 per guest, and a window table upgrade at $75 per table. Prices and seating can change, so confirm them when you book, and book early: Valentine’s cruises are a fixed number of seats on three nights.
 
 If the adults-only Sunday sailing is the one you want, that is the one to reserve first.
 
@@ -69,18 +69,20 @@ Valentine’s dinner in Destin is the part most couples leave too late. In 2027 
 
 Ask friends and locals where they like to celebrate, and book the one you agree on first.
 
-In 2026, Hotel Effie Sandestin hosted a five-course Valentine’s Day dinner at Ovide, which Sandestin described as designed for couples, friends and family alike. Check for 2027 dates before you plan around it.
+In 2026, Hotel Effie Sandestin hosted a five-course Valentine’s Day dinner at Ovide, which [Sandestin described](https://www.sandestin.com/blog/february-2026-sandestin-events-you-wont-want-to-miss) as designed for couples, friends and family alike. Check for 2027 dates before you plan around it.
 
 ## A sunset beach picnic, and the beach rules that apply
 
 A picnic on the sand at sunset is the most Destin way to spend Valentine’s Day, and it costs almost nothing. February evenings are cool, so bring a blanket and a layer, and arrive about an hour before sunset.
 
-The City of Destin runs several beach parks with restrooms and showers. The Shore at Crystal Beach Park has a covered picnic area, and Tarpon Beach has covered pavilions. June White Decker Beach Park has the most parking of the city’s parks, with more than 70 spaces.
+![A couple sharing a sunset picnic on a blanket by the water](media:bs-beach-picnic)
+
+[The City of Destin](https://www.cityofdestin.com/281/Beach-Information) runs several beach parks with restrooms and showers. The Shore at Crystal Beach Park has a covered picnic area, and Tarpon Beach has covered pavilions. June White Decker Beach Park has the most parking of the city’s parks, with more than 70 spaces.
 
 Know the rules before you pack the basket:
 
 - **No glass.** The City of Destin lists glass among the things not allowed on its beaches. Pack plastic or cans.
-- **No alcohol in beach parks.** The Okaloosa County Sheriff’s Office says glass containers and alcoholic beverages are prohibited in all county and City of Destin beach parks.
+- **No alcohol in beach parks.** The [Okaloosa County Sheriff’s Office](https://www.sheriff-okaloosa.org/divisions/marine-and-beach-patrol/) says glass containers and alcoholic beverages are prohibited in all county and City of Destin beach parks.
 - **No fires, fireworks or pets.** That rules out a bonfire and sparklers. A battery lantern works.
 - **Leave no trace.** The city asks visitors to take home everything they bring.
 - **Nothing left overnight.** Under Okaloosa County Ordinance 08-06, personal property cannot stay on the beach unattended between midnight and 7:30 AM.
@@ -91,9 +93,9 @@ Rules can differ by beach, especially at state parks, so check the rules for the
 
 A spa afternoon pairs well with a dinner reservation, and Valentine’s weekend is when spa calendars fill. Three resort spas in the Destin area to start with:
 
-- **Serenity by the Sea** at the Hilton Sandestin Beach Golf Resort & Spa in Miramar Beach suggests a couples massage or side-by-side pedicures, and advises scheduling services ahead of time.
-- **Spa Lilliana** at Hotel Effie Sandestin lists couples massages among its services. Appointments are required and can be made online.
-- **The Spa at Emerald Grande** is the full-service spa at Emerald Grande on the Destin Harbor. Call to ask what couples options it offers for Valentine’s weekend.
+- **[Serenity by the Sea](https://hiltonsandestinbeach.com/serenity-by-the-sea)** at the Hilton Sandestin Beach Golf Resort & Spa in Miramar Beach suggests a couples massage or side-by-side pedicures, and advises scheduling services ahead of time.
+- **[Spa Lilliana](https://www.marriott.com/en-us/hotels/vpsak-hotel-effie-sandestin-autograph-collection/spa)** at Hotel Effie Sandestin lists couples massages among its services. Appointments are required and can be made online.
+- **[The Spa at Emerald Grande](https://www.emeraldgrande.com/emerald-grande/spa)** is the full-service spa at Emerald Grande on the Destin Harbor. Call to ask what couples options it offers for Valentine’s weekend.
 
 Ask each spa about Valentine’s specials and whether you can book a side-by-side room, then book as early as you can.
 
@@ -121,6 +123,8 @@ For more year-round ideas, see our guide to [things to do in Destin for couples]
 ## February weather in Destin
 
 February is cool and quiet on the Emerald Coast. NOAA’s 1991-2020 normals for Pensacola Regional Airport, about an hour west of Destin, show an average February high of about 66°F and an average low of about 47°F, with about 4.8 inches of rain for the month.
+
+![A couple in sweaters walking hand in hand on a quiet beach](media:bs-winter-beach-walk)
 
 What that means for your plans:
 

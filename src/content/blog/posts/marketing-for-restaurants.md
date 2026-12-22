@@ -46,21 +46,21 @@ That split changes where your effort goes:
 
 Visitors find you through search and maps. Locals find you through habit, word of mouth and the messages you send them. A good plan feeds both.
 
-Spending pressure is real, too. The National Restaurant Association's 2026 State of the Restaurant Industry report says more than 7 in 10 consumers would use restaurants more often if they had more disposable income, and it notes that operators plan to invest in digital ordering and payments, loyalty programs and targeted marketing. In other words, guests still want to eat out, but they are choosing more carefully, which makes being easy to find and easy to choose worth more.
+Spending pressure is real, too. The National Restaurant Association's [2026 State of the Restaurant Industry report](https://restaurant.org/research-and-media/media/press-releases/persistent-cost-increases-and-enduring-demand-will-shape-the-restaurant-industry-in-2026/) says more than 7 in 10 consumers would use restaurants more often if they had more disposable income, and it notes that operators plan to invest in digital ordering and payments, loyalty programs and targeted marketing. In other words, guests still want to eat out, but they are choosing more carefully, which makes being easy to find and easy to choose worth more.
 
 ## Start with your Google Business Profile
 
 For a restaurant, the Google Business Profile is often the first thing a visitor sees. Our full [Google Business Profile checklist](/blog/how-to-optimize-google-business-profile/) covers the basics; here is what matters specifically for restaurants.
 
-**Menu.** Google's help center says food and drink businesses can list menu items, with descriptions and prices, grouped into sections such as appetizers, main courses and desserts, using the Edit menu option. Changes can take a day or two to appear on Search and Maps. You can also upload a photo or PDF of your menu, and Google offers an experimental tool that turns a menu photo into structured menu items. Review whatever it generates before you publish it. Google may also pull menu data from your website, so the menu on your site and the one on your profile need to match.
+**Menu.** [Google's help center](https://support.google.com/business/answer/9455840?hl=en) says food and drink businesses can list menu items, with descriptions and prices, grouped into sections such as appetizers, main courses and desserts, using the Edit menu option. Changes can take a day or two to appear on Search and Maps. You can also upload a photo or PDF of your menu, and Google offers an experimental tool that turns a menu photo into structured menu items. Review whatever it generates before you publish it. Google may also pull menu data from your website, so the menu on your site and the one on your profile need to match.
 
 **Menu link.** Add the URL of your menu page in the contact section of your profile. If Google finds more than one menu source, you can choose which one appears publicly.
 
 **Photos.** Customers can add menu photos to your profile, and older ones can go stale. Google lets owners upload their own menu photos and flag outdated or inaccurate customer photos for removal. After every menu change, check the photos and replace anything that shows old dishes or old prices.
 
-**Attributes.** Attributes are the yes-or-no details like outdoor seating or Wi-Fi, and Google says they show up on your profile on Search, Maps and other Google platforms. You set them under Edit profile, then More. Some attributes are filled in from customer input and some depend on your category, so check them every few months. For a beach town, the ones visitors care about (outdoor seating, kid-friendly, reservations) deserve a look.
+**Attributes.** Attributes are the yes-or-no details like outdoor seating or Wi-Fi, and [Google says](https://support.google.com/business/answer/9049526?hl=en) they show up on your profile on Search, Maps and other Google platforms. You set them under Edit profile, then More. Some attributes are filled in from customer input and some depend on your category, so check them every few months. For a beach town, the ones visitors care about (outdoor seating, kid-friendly, reservations) deserve a look.
 
-**Reservation and ordering links.** Google lets you add links so customers can make a reservation or place a food order, with up to 10 links per category, and you can mark one as "Business preferred" so it shows first. Third-party ordering and reservation providers can also appear automatically. You can hide a third-party ordering or booking provider from your profile if you do not want guests sent there. If you take reservations through one system, make that the preferred link so visitors are not choosing between three.
+**Reservation and ordering links.** Google lets you [add links](https://support.google.com/business/answer/6218037?hl=en) so customers can make a reservation or place a food order, with up to 10 links per category, and you can mark one as "Business preferred" so it shows first. Third-party ordering and reservation providers can also appear automatically. You can hide a third-party ordering or booking provider from your profile if you do not want guests sent there. If you take reservations through one system, make that the preferred link so visitors are not choosing between three.
 
 ## SEO for restaurants: your website still matters
 
@@ -70,7 +70,7 @@ Your website is where a careful planner or group organizer goes to confirm you a
 
 **Put your menu in HTML, not only a PDF.** A PDF menu is awkward on a phone and easy to forget to update. A menu written as text on a web page is easier for guests, screen readers and search engines to read, and gives Google a clean source to match against your profile. Keep a PDF for printing if you like.
 
-**Structured data.** Structured data is code that tells search engines what your page is about. Schema.org defines a Restaurant type, a kind of FoodEstablishment, with properties such as `servesCuisine`, `hasMenu` and `acceptsReservations` (which can be a yes or no, or a booking URL). Google Search Central's local business documentation recommends properties for food establishments including `servesCuisine`, `menu` (the full URL of your menu), `priceRange` and `openingHoursSpecification`, and its examples use JSON-LD. One honest caveat: Google says it does not guarantee that features using structured data will show up in search results. Markup helps Google read your page; it is not a shortcut to the top.
+**Structured data.** Structured data is code that tells search engines what your page is about. Schema.org defines a [Restaurant type](https://schema.org/Restaurant), a kind of FoodEstablishment, with properties such as `servesCuisine`, `hasMenu` and `acceptsReservations` (which can be a yes or no, or a booking URL). [Google Search Central's local business documentation](https://developers.google.com/search/docs/appearance/structured-data/local-business) recommends properties for food establishments including `servesCuisine`, `menu` (the full URL of your menu), `priceRange` and `openingHoursSpecification`, and its examples use JSON-LD. One honest caveat: Google says it does not guarantee that features using structured data will show up in search results. Markup helps Google read your page; it is not a shortcut to the top.
 
 **Pages for what people search.** If you host private events or cater, give each its own page with real details.
 
@@ -78,7 +78,7 @@ Your website is where a careful planner or group organizer goes to confirm you a
 
 Reviews often decide between two places on the same street. Ask every guest, make it easy, and reply to every review.
 
-There are firm rules here. Google's contribution policy says businesses may not offer incentives such as payment, discounts or free food in exchange for reviews, and may not discourage negative reviews or selectively ask only happy guests. The Federal Trade Commission's rule on consumer reviews, announced in 2024, bans fake reviews, bans incentives conditioned on a review expressing a particular sentiment, and bans using threats or intimidation to suppress negative reviews.
+There are firm rules here. [Google's contribution policy](https://support.google.com/contributionpolicy/answer/7400114?hl=en) says businesses may not offer incentives such as payment, discounts or free food in exchange for reviews, and may not discourage negative reviews or selectively ask only happy guests. [The Federal Trade Commission's rule on consumer reviews](https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials), announced in 2024, bans fake reviews, bans incentives conditioned on a review expressing a particular sentiment, and bans using threats or intimidation to suppress negative reviews.
 
 So no "free dessert for a five-star review" and no asking only the table that raved. A QR code on the check presenter or a follow-up email to every guest who booked online works, as long as everyone gets the same ask. Our guide on [how to get more Google reviews](/blog/how-to-get-more-google-reviews/) has more ways to ask.
 
@@ -103,7 +103,7 @@ Partnerships put you in front of visitors and locals at once.
 
 **Neighbor partnerships.** Rental managers, wedding planners and boutique hotels all get asked "where should we eat?" Give them a card with your menu link so the answer is easy.
 
-**Email and text lists.** Your list is the one channel you own. Collect contacts with clear permission: a sign-up at the host stand, a checkbox on your reservation or ordering form, or a QR code on the table. Under the federal CAN-SPAM Act, every marketing email needs a clear way to opt out and a valid physical postal address, subject lines cannot be deceptive, and you must honor opt-out requests within 10 business days. Texting has its own consent rules, which we cover in our guide to [missed call text back](/blog/missed-call-text-back/). Get clear consent before you send marketing texts, and make stopping them easy.
+**Email and text lists.** Your list is the one channel you own. Collect contacts with clear permission: a sign-up at the host stand, a checkbox on your reservation or ordering form, or a QR code on the table. Under the federal [CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), every marketing email needs a clear way to opt out and a valid physical postal address, subject lines cannot be deceptive, and you must honor opt-out requests within 10 business days. Texting has its own consent rules, which we cover in our guide to [missed call text back](/blog/missed-call-text-back/). Get clear consent before you send marketing texts, and make stopping them easy.
 
 ## Off-season: locals' nights that fill slow tables
 
@@ -120,7 +120,7 @@ Never tie a discount to reviews.
 
 Pick a few numbers and check them monthly.
 
-- **Google Business Profile performance.** Google reports calls from your profile, direction requests, website clicks, menu clicks, bookings completed through a booking provider, messages, profile views, and the search terms people used to find you. Search terms update monthly.
+- **Google Business Profile performance.** [Google reports](https://support.google.com/business/answer/9918094?hl=en) calls from your profile, direction requests, website clicks, menu clicks, bookings completed through a booking provider, messages, profile views, and the search terms people used to find you. Search terms update monthly.
 - **Website.** Track visits to your menu page and clicks on your reservation and ordering buttons.
 - **Reviews.** Count new reviews per month and your reply rate.
 - **Your list.** Watch sign-ups, open rates and how many people redeem an offer you sent only to the list.

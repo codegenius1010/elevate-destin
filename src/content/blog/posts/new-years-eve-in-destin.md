@@ -50,7 +50,9 @@ The pattern is useful. If you have young kids, the 8 PM and 9 PM shows are made 
 
 ## HarborWalk Village: New Year’s Eve on the Destin Harbor
 
-For New Year’s Eve in Destin proper, HarborWalk Village is the main event. The official tourism listing for December 31, 2026 runs from 10 AM to midnight, with a fireworks show at 8 PM and a midnight fireworks display with HarborWalk’s ball drop over the Destin Harbor. HarborWalk is at 10 Harbor Boulevard, on the Destin Harbor.
+For New Year’s Eve in Destin proper, HarborWalk Village is the main event. The [official tourism listing](https://www.destinfwb.com/event/new-years-eve/50936/) for December 31, 2026 runs from 10 AM to midnight, with a fireworks show at 8 PM and a midnight fireworks display with HarborWalk’s ball drop over the Destin Harbor. HarborWalk is at 10 Harbor Boulevard, on the Destin Harbor.
+
+![Aerial view of HarborWalk Village and the Emerald Grand on the Destin harbor](media:bs-harborwalk)
 
 In past years the evening celebration has been free and open to all guests, with live bands between the fireworks. The 2026 listing does not state a price, so treat restaurant and bar cover charges as a separate question for each spot on the boardwalk.
 
@@ -58,7 +60,7 @@ HarborWalk has also hosted a daytime "Noon Year’s Eve" for kids in past years.
 
 ## Baytowne Wharf: two shows over the lagoon in Sandestin
 
-The Baytowne NYE Countdown at The Village of Baytowne Wharf in Miramar Beach is the most clearly scheduled night on the coast this year. Sandestin’s event page lists it as free, from 6 PM on December 31, 2026 to 1 AM on January 1, 2027:
+The [Baytowne NYE Countdown](https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown) at The Village of Baytowne Wharf in Miramar Beach is the most clearly scheduled night on the coast this year. Sandestin’s event page lists it as free, from 6 PM on December 31, 2026 to 1 AM on January 1, 2027:
 
 - **6 to 8 PM:** a family celebration with face painting, kids’ activities, and a DJ on the Baytowne LIVE Stage.
 - **7 PM to 1 AM:** the band The Party Feels on the Events Plaza Stage.
@@ -71,11 +73,13 @@ Baytowne is also where you board the SOLARIS yacht for a New Year’s Eve dinner
 
 ## Seaside and 30A: an early night with Gulf fireworks
 
-If New Year’s Eve on 30A is the plan, Seaside’s celebration is the anchor, and it is built for families. The official Seaside page lists the New Year’s Eve Celebration in Central Square:
+If New Year’s Eve on 30A is the plan, Seaside’s celebration is the anchor, and it is built for families. The [official Seaside page](https://seasidefl.com/event/seaside-new-years-eve-celebration) lists the New Year’s Eve Celebration in Central Square:
 
 - Family-friendly activities start at 4 PM, with arts and crafts, face painting, and balloons by the Seaside Post Office.
 - Monsters of Yacht plays yacht rock at the Seaside Amphitheater from 5:30 PM.
 - Fireworks over the Gulf start at 9 PM, and the event wraps up then.
+
+![Aerial view of Seaside on 30A, with blue beach umbrellas and the emerald Gulf](media:bs-seaside-30a)
 
 A 9 PM finish is the point. Kids see a real fireworks show, and everyone is home well before midnight. Adults who want to keep going have options along 30A and in Sandestin: local event roundups list New Year’s Eve dinners and parties at places such as Havana Beach Bar & Grill at The Pearl in Rosemary Beach and Hotel Effie Sandestin. Menus, seatings and prices change every year, so call the restaurant before you plan around one.
 
@@ -85,7 +89,7 @@ A 9 PM finish is the point. Kids see a real fireworks show, and everyone is home
 
 The Boardwalk also hosts the Pelican Plunge on New Year’s Day, a fundraiser where people take a plunge into the Gulf, with proceeds going to the Emerald Coast Foundation’s children’s programs. January 1, 2026 was its 10th year. Check for this year’s date and registration before you show up in a swimsuit.
 
-**Pier Park, Panama City Beach.** Farther east along the coast, Visit Panama City Beach lists its New Year’s Eve Beach Ball Drop for December 31, 2026. The Kids FUN Zone and Pier Park activities start at 4 PM. At 8 PM, 15,000 beach balls drop at Aaron Bessant Park and on Pier Park Drive, with fireworks. At midnight, the ball descends from Celebration Tower and fireworks launch from the end of Russell-Fields Pier. It is the biggest crowd on this list, so build in time for the drive and parking.
+**Pier Park, Panama City Beach.** Farther east along the coast, [Visit Panama City Beach](https://www.visitpanamacitybeach.com/events/holiday-events/new-years-eve/) lists its New Year’s Eve Beach Ball Drop for December 31, 2026. The Kids FUN Zone and Pier Park activities start at 4 PM. At 8 PM, 15,000 beach balls drop at Aaron Bessant Park and on Pier Park Drive, with fireworks. At midnight, the ball descends from Celebration Tower and fireworks launch from the end of Russell-Fields Pier. It is the biggest crowd on this list, so build in time for the drive and parking.
 
 ## How to plan New Year’s Eve in Destin
 

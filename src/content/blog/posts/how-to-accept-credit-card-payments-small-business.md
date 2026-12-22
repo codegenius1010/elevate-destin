@@ -46,7 +46,7 @@ Everything here comes from the card industry's and each provider's own published
 
 Every card payment needs a merchant account somewhere behind it. The question is whether it is yours or shared.
 
-**Payment facilitators** (often called "payfacs") are services like Square, Stripe and PayPal. Stripe describes the model plainly: a payfac "effectively 'rents out' merchant account functionality under its larger master merchant account." You sign up as a sub-merchant, the payfac handles underwriting, risk and compliance, and onboarding is simplified so you can start quickly. Pricing is usually a flat percentage plus a few cents per transaction.
+**Payment facilitators** (often called "payfacs") are services like Square, Stripe and PayPal. [Stripe describes the model](https://stripe.com/us/resources/more/payment-processor-vs-payment-facilitator-how-they-are-different-and-how-to-choose-one) plainly: a payfac "effectively 'rents out' merchant account functionality under its larger master merchant account." You sign up as a sub-merchant, the payfac handles underwriting, risk and compliance, and onboarding is simplified so you can start quickly. Pricing is usually a flat percentage plus a few cents per transaction.
 
 **A dedicated merchant account** is set up for your business alone, through a processor or bank. Stripe notes that this path involves detailed applications and credit checks that can take weeks, and that the pricing structure is often more complex. In exchange, you get more direct control, and Stripe says a dedicated merchant account "is generally more cost-effective at scale."
 
@@ -65,14 +65,14 @@ A practical rule: start with a payment facilitator if you are new or small. Once
 - **Mobile card reader.** The usual card reader for small business owners on the go: a small reader that pairs with your phone or tablet. Stripe, for example, lists its Reader M2 from $59.
 - **Tap to Pay on your phone.** No extra hardware at all.
 
-Tap to Pay deserves a closer look because it removes the hardware question entirely. Apple says Tap to Pay on iPhone lets businesses "accept in-person, contactless payments with just an iPhone," including contactless cards, Apple Pay and other digital wallets, with "no extra terminals or hardware" needed. It requires an iPhone XS or later and a supported payment app; Apple lists Square, Shopify, Venmo and PayPal Zettle among them. On Android, Square says most devices running Android 9 or later with NFC will work with its free Point of Sale app.
+Tap to Pay deserves a closer look because it removes the hardware question entirely. Apple says [Tap to Pay on iPhone](https://www.apple.com/business/tap-to-pay-on-iphone/) lets businesses "accept in-person, contactless payments with just an iPhone," including contactless cards, Apple Pay and other digital wallets, with "no extra terminals or hardware" needed. It requires an iPhone XS or later and a supported payment app; Apple lists Square, Shopify, Venmo and PayPal Zettle among them. On Android, [Square says](https://squareup.com/us/en/payments/tap-to-pay-android) most devices running Android 9 or later with NFC will work with its free Point of Sale app.
 
-One caution for every in-person setup: dip or tap chip cards rather than swiping them. Square's dispute guide warns that banks resolve disputes over swiped chip card payments in the customer's favor.
+One caution for every in-person setup: dip or tap chip cards rather than swiping them. [Square's dispute guide](https://squareup.com/help/us/en/article/3882-payment-disputes-walkthrough) warns that banks resolve disputes over swiped chip card payments in the customer's favor.
 
 ## Online checkout, invoices, payment links and recurring billing
 
-- **Online checkout.** If you sell on a website, your site builder or a payment gateway adds a checkout page. Stripe's guide lists integrating a payment gateway as a core step for online sellers.
-- **Payment links.** Stripe's Payment Links create a hosted payment page without writing code. You can share the link by email, text or social media, show it as a QR code, or add a buy button to your website.
+- **Online checkout.** If you sell on a website, your site builder or a payment gateway adds a checkout page. [Stripe's guide](https://stripe.com/us/resources/more/how-to-accept-credit-cards-as-a-small-business) lists integrating a payment gateway as a core step for online sellers.
+- **Payment links.** Stripe's [Payment Links](https://docs.stripe.com/payment-links) create a hosted payment page without writing code. You can share the link by email, text or social media, show it as a QR code, or add a buy button to your website.
 - **Invoices.** Invoices bill a specific customer for one job. Stripe's invoicing supports partial payments and payment plans, and it can turn a quote into an invoice.
 - **Recurring billing.** For memberships, maintenance plans and retainers, Stripe supports subscriptions through payment links and recurring invoices, and it can automatically charge a card on file.
 
@@ -80,7 +80,7 @@ Square also offers invoices and online payments, and other providers have simila
 
 ## What it costs, briefly
 
-Payment facilitators publish flat rates. A few examples from their own pages: Square's free plan charges 2.6% + 15¢ for in-person payments and 3.3% + 30¢ online, Stripe charges 2.9% + 30¢ for domestic online cards, and a Venmo business profile pays 1.9% + 10¢ on payments from other Venmo accounts. Keyed-in and online payments usually cost more than tapped or dipped ones.
+Payment facilitators publish flat rates. A few examples from their own pages: [Square's free plan](https://squareup.com/help/us/en/article/5068-what-are-square-s-fees) charges 2.6% + 15¢ for in-person payments and 3.3% + 30¢ online, [Stripe](https://stripe.com/pricing) charges 2.9% + 30¢ for domestic online cards, and a [Venmo business profile](https://help.venmo.com/hc/en-us/articles/1500003204302) pays 1.9% + 10¢ on payments from other Venmo accounts. Keyed-in and online payments usually cost more than tapped or dipped ones.
 
 The full picture (interchange, pricing models, statement fees and Florida surcharge rules) is in our guide to [credit card processing fees for small business](/blog/credit-card-processing-fees-for-small-business/).
 
@@ -89,18 +89,18 @@ The full picture (interchange, pricing models, statement fees and Florida surcha
 Whichever provider you pick, the application asks for roughly the same things.
 
 1. **Your business details.** Legal name, business type, address, what you sell and how you sell it.
-2. **A tax ID.** Corporations and LLCs typically use an EIN. Applying for an EIN is free through the IRS, which warns, "You never have to pay a fee for an EIN." The IRS also says to form your LLC or corporation with your state first, or the EIN application may be delayed. Sole proprietors may not need one: Stripe lets a sole proprietor use a Social Security number instead.
-3. **A business bank account.** This is where your payouts go. Square, for example, requires a verified bank account or debit card before your first transfer.
+2. **A tax ID.** Corporations and LLCs typically use an EIN. Applying for an EIN is free through [the IRS](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number), which warns, "You never have to pay a fee for an EIN." The IRS also says to form your LLC or corporation with your state first, or the EIN application may be delayed. Sole proprietors may not need one: [Stripe lets](https://support.stripe.com/questions/signing-up-for-stripe-as-a-sole-proprietor-without-employer-id-number) a sole proprietor use a Social Security number instead.
+3. **A business bank account.** This is where your payouts go. [Square](https://squareup.com/help/us/en/article/3808), for example, requires a verified bank account or debit card before your first transfer.
 4. **Underwriting.** The provider reviews your business before or soon after you start. Stripe's guide lists credit history, industry type and sales volume among the factors that affect approval for a merchant account. Payment facilitators keep their review lighter at signup but keep monitoring your account.
 
 ## PCI DSS basics
 
-The Payment Card Industry Data Security Standard (PCI DSS) is set by the PCI Security Standards Council. It provides "a baseline of technical and operational requirements designed to protect payment account data," and it applies to merchants and anyone else that handles cardholder data.
+The Payment Card Industry Data Security Standard (PCI DSS) is set by the [PCI Security Standards Council](https://www.pcisecuritystandards.org/standards/pci-dss/). It provides "a baseline of technical and operational requirements designed to protect payment account data," and it applies to merchants and anyone else that handles cardholder data.
 
 What small businesses should know:
 
 - **Your acquirer or card brand decides what you must validate.** The Council says merchants should contact their acquirer (merchant bank) or payment brand. Many small merchants validate with a Self-Assessment Questionnaire (SAQ), and there are several versions for different setups.
-- **Let the provider touch the card data.** Hosted checkout pages, payment links and approved readers keep card numbers off your systems, which shrinks your part of the job. The Council notes that a PCI-listed point-to-point encryption (P2PE) solution can significantly reduce the number of requirements, though it does not remove PCI DSS entirely.
+- **Let the provider touch the card data.** Hosted checkout pages, payment links and approved readers keep card numbers off your systems, which shrinks your part of the job. [The Council notes](https://www.pcisecuritystandards.org/merchants/) that a PCI-listed point-to-point encryption (P2PE) solution can significantly reduce the number of requirements, though it does not remove PCI DSS entirely.
 - **Cover the basics.** The Council's small-merchant tips include changing vendor default passwords, never sharing passwords, allowing remote access only when needed and with multi-factor authentication, and training staff.
 
 ## Deposits and payout timing
@@ -108,14 +108,14 @@ What small businesses should know:
 Getting approved is one thing. Knowing when the money hits your bank is what matters for payroll and suppliers, especially for Emerald Coast businesses that earn most of the year's revenue in the summer.
 
 - **Square:** Payments taken before 5 PM PT / 8 PM ET arrive the next business day; later payments arrive by the second business day. Instant transfers cost 1.95% per transfer, and new sellers start with one instant transfer per day of up to $2,000.
-- **Stripe:** Daily, weekly, monthly or manual payout schedules are available. Stripe says your first payout is typically scheduled to complete within 7 to 14 days of your first live payment, and new users are not immediately eligible for Instant Payouts.
-- **PayPal:** New sellers can see funds held, which PayPal says are "usually held for up to 21 days" while you build a selling history. Verifying your identity and a record of good sales shorten that.
+- **Stripe:** Daily, weekly, monthly or manual payout schedules are available. [Stripe says](https://docs.stripe.com/payouts) your first payout is typically scheduled to complete within 7 to 14 days of your first live payment, and new users are not immediately eligible for Instant Payouts.
+- **PayPal:** New sellers can see funds held, which [PayPal says](https://www.paypal.com/us/brc/article/funds-availability) are "usually held for up to 21 days" while you build a selling history. Verifying your identity and a record of good sales shorten that.
 
 Plan your first month around the slowest of these, not the fastest.
 
 ## Chargebacks: what happens when a customer disputes
 
-A dispute, or chargeback, happens when a cardholder questions a payment with the bank that issued their card. Stripe explains that the card network immediately reverses the payment, and Stripe then debits your balance for the amount plus a dispute fee. Square places an immediate hold on the disputed funds and gives you seven days to submit your information; it does not charge a dispute fee, but if you lose, the processing fees are not refunded.
+A dispute, or chargeback, happens when a cardholder questions a payment with the bank that issued their card. [Stripe explains](https://docs.stripe.com/disputes) that the card network immediately reverses the payment, and Stripe then debits your balance for the amount plus a dispute fee. Square places an immediate hold on the disputed funds and gives you seven days to submit your information; it does not charge a dispute fee, but if you lose, the processing fees are not refunded.
 
 To keep disputes rare:
 

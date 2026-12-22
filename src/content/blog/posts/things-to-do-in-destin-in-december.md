@@ -56,24 +56,26 @@ We use NOAA's numbers instead of guessing. NOAA's official 1991-2020 climate nor
 
 That means sweater-and-sunglasses weather. Afternoons are pleasant for a beach walk or lunch outside, and evenings call for a jacket, especially out on the harbor for a boat parade.
 
-The Gulf is cool. NOAA's coastal water temperature guide lists December monthly averages of 60.2°F at Pensacola and 63.2°F at Panama City Beach, the stations on either side of Destin. That is too cold for most swimmers, so plan on walking the beach rather than swimming at it.
+The Gulf is cool. NOAA's [coastal water temperature guide](https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html) lists December monthly averages of 60.2°F at Pensacola and 63.2°F at Panama City Beach, the stations on either side of Destin. That is too cold for most swimmers, so plan on walking the beach rather than swimming at it.
 
 ## Christmas events in Destin: the boat parade, the city parade and a holiday village
 
 Destin's own holiday calendar is short, local and mostly free.
 
-**Holiday on the Harbor Lighted Boat Parade.** This is the signature Destin Christmas event: decorated, lit-up boats cruising the Destin Harbor after dark. It is hosted by the Destin History and Fishing Museum. The 40th annual parade was postponed and now has a new date of **December 20, 2026 at 6 PM**, according to the museum. In 2025 the parade was visible along the harbor from Harbor Docks down to the Emerald Grande, it was free for everyone, and HarborWalk sponsored the fireworks. It is usually held on a Sunday evening in mid-December, so watch the museum's site for the 2027 date.
+![Two people in yellow Adirondack chairs watch a boat covered in holiday lights at night](media:bs-holiday-lit-boat-dock)
 
-**City of Destin holiday events.** The city lists these on its community events page:
+**Holiday on the Harbor Lighted Boat Parade.** This is the signature Destin Christmas event: decorated, lit-up boats cruising the Destin Harbor after dark. It is hosted by the [Destin History and Fishing Museum](https://www.destinhistoryandfishingmuseum.org/). The 40th annual parade was postponed and now has a new date of **December 20, 2026 at 6 PM**, according to the museum. In 2025 the parade was visible along the harbor from Harbor Docks down to the Emerald Grande, it was free for everyone, and HarborWalk sponsored the fireworks. It is usually held on a Sunday evening in mid-December, so watch the museum's site for the 2027 date.
+
+**[City of Destin](https://www.cityofdestin.com/103/CommunityFamily-Events) holiday events.** The city lists these on its community events page:
 
 - **Christmas Tree Lighting** at the Destin Community Center. In 2026 it was December 3. It is usually early December.
 - **Christmas Parade** along Highway 98 from the beach to Stahlman Avenue. The 42nd annual parade was December 12, 2026. It is usually a Saturday in mid-December.
 - **Holly Jolly Holiday Market on the Harbor** at Captain Royal Melvin Heritage Park. In 2026 it was December 13.
 - **Outdoor Decorating Contest**, citywide, December 7-18 in 2026. A good excuse for an evening drive to see the lights.
 
-**Holidays at the Henderson.** For Christmas lights in Destin itself, The Henderson resort turns its Piazza into a holiday village from **December 1, 2026 through January 1, 2027**, Thursdays through Sundays from 4 to 8 PM. The resort describes six life-size cottages (including Santa's Workshop and a bake shop), a Wonderlight Walk under a 100-foot arched walkway of lights, and the Tinseltown Train, which is free. Visits with Santa are free too. Breakfast with Santa requires a reservation.
+**[Holidays at the Henderson](https://www.hendersonbeachresort.com/holidays-at-the-henderson/).** For Christmas lights in Destin itself, The Henderson resort turns its Piazza into a holiday village from **December 1, 2026 through January 1, 2027**, Thursdays through Sundays from 4 to 8 PM. The resort describes six life-size cottages (including Santa's Workshop and a bake shop), a Wonderlight Walk under a 100-foot arched walkway of lights, and the Tinseltown Train, which is free. Visits with Santa are free too. Breakfast with Santa requires a reservation.
 
-**Destin Commons.** The open-air center runs its 23 Days of Holiday Cheer from December 1 to 23, 2026, with pictures with Santa at Bass Pro Shops through December 24, a movie night showing *Elf* on December 18 at 5:30 PM, and a farmers market on December 19.
+**[Destin Commons](https://destincommons.com/enjoy-entertainment/happenings/).** The open-air center runs its 23 Days of Holiday Cheer from December 1 to 23, 2026, with pictures with Santa at Bass Pro Shops through December 24, a movie night showing *Elf* on December 18 at 5:30 PM, and a farmers market on December 19.
 
 For the rest of the year's festivals, see our month-by-month guide to [events in Destin](/blog/events-in-destin/).
 
@@ -81,8 +83,10 @@ For the rest of the year's festivals, see our month-by-month guide to [events in
 
 The Village of Baytowne Wharf in Miramar Beach is the closest thing the area has to a winter village.
 
-- **Baytowne On Ice.** An outdoor ice rink runs from November 1, 2026 to February 7, 2027. Sandestin lists it at $15 for a 90-minute skate plus $3 for skate rental. Hours vary daily, so check the rink calendar on the page. Skaters must be at least 3, and children under 6 need an adult with them.
-- **Grinchmas.** On two Fridays, December 11 and 18 in 2026, the Grinch visits the Village with a free photo from 5 to 7 PM, followed by a screening of *The Grinch* on a big screen.
+![A couple ice skates hand in hand on an outdoor rink under string lights at night](media:bs-ice-skating-string-lights)
+
+- **[Baytowne On Ice](https://www.sandestin.com/things-to-do/events/baytowne-on-ice-ice-skating).** An outdoor ice rink runs from November 1, 2026 to February 7, 2027. Sandestin lists it at $15 for a 90-minute skate plus $3 for skate rental. Hours vary daily, so check the rink calendar on the page. Skaters must be at least 3, and children under 6 need an adult with them.
+- **[Grinchmas](https://www.sandestin.com/things-to-do/events/grinchmas).** On two Fridays, December 11 and 18 in 2026, the Grinch visits the Village with a free photo from 5 to 7 PM, followed by a screening of *The Grinch* on a big screen.
 - **Holiday dining at the resort.** Sandestin's calendar lists Festivus at The Beach House on December 23 and Christmas Dinner at Ovide in Hotel Effie on December 25, 2026, from 11 AM to 8 PM.
 
 Baytowne also hosts one of the coast's biggest New Year's Eve countdowns, which we cover in the New Year's Eve section below.
@@ -91,13 +95,13 @@ Baytowne also hosts one of the coast's biggest New Year's Eve countdowns, which 
 
 The 30A towns start the season before December does, so plan a late-November trip if a tree lighting is the goal.
 
-**Seaside.** Seaside's Turn on the Town and Holiday Parade was Saturday, November 28, 2026, from 3 to 8 PM, with a parade along 30A and the lighting of the town at the Seaside Amphitheater. In 2025 it was the Saturday after Thanksgiving too, which is the usual timing. In December, Seaside offers:
+**[Seaside](https://seasidefl.com/news/category/holidays/).** Seaside's Turn on the Town and Holiday Parade was Saturday, November 28, 2026, from 3 to 8 PM, with a parade along 30A and the lighting of the town at the Seaside Amphitheater. In 2025 it was the Saturday after Thanksgiving too, which is the usual timing. In December, Seaside offers:
 
 - **The SEASIDE Holiday Market** in Central Square, held December 5 (9 AM to 4 PM) and December 6 (10 AM to 4 PM) in 2026. It is usually the first weekend of December.
 - **Photos with Santa** every evening from 4 to 6 PM, December 12-23, 2026.
 - **Miracle at The Daytrader**, a holiday pop-up at the town's tiki bar, open daily from 11 AM to 9 PM through the season, first come, first served.
 
-**Rosemary Beach.** Rosemary Beach has held its tree lighting in South Barrett Square on the evening after Thanksgiving, with carolers, Santa's arrival and a carriage ride around town. Its December 2026 calendar includes Santa and S'mores in South Barrett Square on December 19 from noon to 3 PM and a Christmas Eve Candlelight Service on the Western Green at 5:30 PM on December 24.
+**[Rosemary Beach](https://rosemarybeach.com/events/).** Rosemary Beach has held its tree lighting in South Barrett Square on the evening after Thanksgiving, with carolers, Santa's arrival and a carriage ride around town. Its December 2026 calendar includes Santa and S'mores in South Barrett Square on December 19 from noon to 3 PM and a Christmas Eve Candlelight Service on the Western Green at 5:30 PM on December 24.
 
 Seaside and Rosemary Beach post their holiday calendars on their own sites, so check there for next year's dates.
 
@@ -105,7 +109,7 @@ Seaside and Rosemary Beach post their holiday calendars on their own sites, so c
 
 Destin is a fishing town all year, and December is a good month for anglers who do not mind a jacket.
 
-Sheepshead are a good fish to know about in winter because they never close. Under the Florida Fish and Wildlife Conservation Commission (FWC) rules for Gulf state waters, sheepshead are open year-round, with a 12-inch minimum total length and a daily bag limit of eight per person. A vessel limit of 50 applies only in March and April.
+Sheepshead are a good fish to know about in winter because they never close. Under the [Florida Fish and Wildlife Conservation Commission](https://myfwc.com/fishing/saltwater/recreational/sheepshead/) (FWC) rules for Gulf state waters, sheepshead are open year-round, with a 12-inch minimum total length and a daily bag limit of eight per person. A vessel limit of 50 applies only in March and April.
 
 Before you cast:
 
@@ -116,7 +120,7 @@ If you book a charter, ask what is biting that week. Winter is quieter on the do
 
 ## Off-season deals and holiday dining reservations
 
-December sits in Destin's quiet season. Local rental company ECVR notes that winter brings less crowded beaches, discounted deep-sea fishing trips and golf at a fraction of summer rates, and that condo and resort rental prices are lowest in January and February. The weeks around Christmas and New Year's are holiday weeks, so compare prices for your exact dates before you assume a deal.
+December sits in Destin's quiet season. Local rental company [ECVR](https://www.ecvr.com/blog/top-ten-reasons-to-vacation-in-destin-in-the-winter) notes that winter brings less crowded beaches, discounted deep-sea fishing trips and golf at a fraction of summer rates, and that condo and resort rental prices are lowest in January and February. The weeks around Christmas and New Year's are holiday weeks, so compare prices for your exact dates before you assume a deal.
 
 Dining is the one place to plan ahead. In winter you can often walk into a harbor restaurant on a weeknight. Holiday nights are different:
 
@@ -128,6 +132,8 @@ Dining is the one place to plan ahead. In winter you can often walk into a harbo
 ## New Year's Eve in Destin
 
 December ends with fireworks on the harbor, at Baytowne Wharf and on 30A. Rosemary Beach, for example, lists a 9 PM fireworks celebration on the Western Green on December 31, 2026. Most venues have an early family show and a midnight show. We cover every option, with times, in our guide to [New Year's Eve in Destin](/blog/new-years-eve-in-destin/).
+
+![Fireworks burst over the water at night](media:bs-fireworks)
 
 We are closing out our first year with a private [New Year's Eve house party](/events/new-years-eve-2026/) for the Elevate Destin community. It is invitation-only, not a ticketed public event. If you are new to the area and want to meet people at smaller gatherings, our [upcoming events](/events/) page is where we post what is next.
 
