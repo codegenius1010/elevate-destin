@@ -27,7 +27,7 @@ If `bookingMode` or any package is set to `live` while a gate is open, `npm run 
 
 ### Partners and systems
 - [ ] `paymentProcessingConfiguredTested`: processor live and webhooks verified end to end; refunds, credits, and damage authorizations tested
-- [ ] `boudoirNightDurationAndAddOnTiming`: Boudoir length decided; Keepsake and Extra Hour timing resolved
+- [ ] `boudoirNightDurationAndAddOnTiming`: Keepsake and Extra Hour timing resolved
 
 ## Build and integration work (not started; needs platform decisions)
 
@@ -43,7 +43,6 @@ If `bookingMode` or any package is set to `live` while a gate is open, `npm run 
 ## Content readiness
 
 - [ ] Approved property photography (see `DATE_NIGHT_MEDIA_GUIDE.md`)
-- [ ] Second Skin Boudoir URL and approved wording
 - [ ] Final terms published, replacing the "draft" wording
 - [ ] Decide on the "$250 photography value" line
 - [ ] FAQ reviewed against the final terms
@@ -51,10 +50,9 @@ If `bookingMode` or any package is set to `live` while a gate is open, `npm run 
 ## Going live, step by step
 
 1. Confirm all gates, then set the cold-plunge and LED candle fireplace amenities to `approved: true` (once true).
-2. Set Boudoir Night's `durationMinutes`.
-3. Set `bookingMode: 'waitlist'` (optional, to invite priority-list couples first), then `'live'`, and package `status: 'live'`.
-4. Run `npm run check`, and run a full test booking with a real card in the processor's live mode, then refund it.
-5. **Get explicit owner authorization before deploying.**
+2. Set `bookingMode: 'waitlist'` (optional, to invite priority-list couples first), then `'live'`, and package `status: 'live'`.
+3. Run `npm run check`, and run a full test booking with a real card in the processor's live mode, then refund it.
+4. **Get explicit owner authorization before deploying.**
 
 ## Campaign dates
 

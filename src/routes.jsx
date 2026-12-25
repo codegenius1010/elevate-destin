@@ -245,7 +245,7 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 		const val = m[1] === 'valentines' && dnCampaign('valentines')
 		if (val) {
 			const c = crumbs(DN, { label: "Valentine's", href: path })
-			return page(ValentinesPage, { campaign: val, crumbs: c }, { ...dnMeta, title: "Valentine's Day in Destin for Couples | Elevate Date Nights", description: "Plan a private Valentine's evening for two in Destin: the Valentine's Signature Evening and Boudoir Night collections.", crumbs: c })
+			return page(ValentinesPage, { campaign: val, crumbs: c }, { ...dnMeta, title: "Valentine's Day in Destin for Couples | Elevate Date Nights", description: "Plan a private Valentine's evening for two in Destin: the Valentine's Signature Evening.", crumbs: c })
 		}
 	}
 

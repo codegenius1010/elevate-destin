@@ -65,7 +65,7 @@ export function PackageCard({ pkg, headingLevel: H = 'h3' }) {
 			</p>
 			<p className="dn-package__duration"><Clock size={15} aria-hidden="true" /> {pkg.durationMinutes ? `${pkg.durationMinutes} minutes` : 'Evening itinerary being finalized'}</p>
 			<p className="dn-package__summary">{pkg.summary}</p>
-			<ul className="dn-list">{(pkg.collections ? ['Couples boudoir session with Second Skin Boudoir', 'Signature Evening inclusions', 'One Boudoir Night per day'] : pkg.includeLabels).map((i) => <li key={i}><Check size={15} aria-hidden="true" />{i}</li>)}</ul>
+			<ul className="dn-list">{pkg.includeLabels.map((i) => <li key={i}><Check size={15} aria-hidden="true" />{i}</li>)}</ul>
 			<div className="dn-package__actions">
 				<DnButton href={cta.href} variant={pkg.recommended ? 'gold' : 'outline'} track={cta.event} trackPackage={pkg.id}>{cta.label}</DnButton>
 				<a className="dn-link" href={pkgHref(pkg)}>Details<span className="sr-only"> about {pkg.name}</span></a>
@@ -150,7 +150,7 @@ export default function DateNightsLanding({ packages, giftCardsPublished }) {
 						<p className="dn-eyebrow">Experiences</p>
 						<h2 id="packages-title">Choose <em>your evening.</em></h2>
 						<p className="dn-lede">All prices are per couple, for two adults 21 and older.</p>
-						<div className="dn-packages">{packages.map((p) => <PackageCard key={p.id} pkg={p} />)}</div>
+						<div className={`dn-packages${packages.length === 2 ? ' dn-packages--two' : ''}`}>{packages.map((p) => <PackageCard key={p.id} pkg={p} />)}</div>
 					</div>
 				</section>
 
@@ -230,7 +230,6 @@ export function PackagePage({ pkg, others, crumbs }) {
 	const dn = useDN()
 	usePageView(EVENTS.DN_PACKAGE_VIEW, { package: pkg.id })
 	const cta = packageCta(dn, pkg)
-	const partner = dn.settings.photographyPartner
 	const addOns = dn.addOns.filter((a) => a.eligible.includes(pkg.id) && !(a.provides && pkg.includes.includes(a.provides)) && !(a.requiresPhotography && !pkg.includes.includes('couples-photography')))
 	return (
 		<Layout stickyJoin={false}>
@@ -250,36 +249,10 @@ export function PackagePage({ pkg, others, crumbs }) {
 							{pkg.description.map((p) => <p key={p.slice(0, 20)}>{p}</p>)}
 							{!pkg.collections && <><h3>Included</h3><ul className="dn-list">{pkg.includeLabels.map((i) => <li key={i}><Check size={15} aria-hidden="true" />{i}</li>)}</ul></>}
 							{pkg.photoValue?.approved && <p className="dn-fine">The photo session is a {money(pkg.photoValue.amount)} value.</p>}
-							{pkg.photoSession && partner.url && <p className="dn-fine">Photos by our photography partner, <a href={partner.url} target="_blank" rel="noopener noreferrer" data-track={EVENTS.SECOND_SKIN_REFERRAL} data-track-location={pkg.id}>{partner.name}<span className="sr-only"> (opens in a new tab)</span></a>.</p>}
 							{pkg.dietaryInfo && <p className="dn-fine">You can share dietary requirements and food allergies when you book.</p>}
 						</div>
 					</div>
 				</section>
-
-				{pkg.collections && (
-					<section className="dn-section dn-section--deep" aria-labelledby="collections-title">
-						<div className="wrap">
-							<p className="dn-eyebrow">Collections</p>
-							<h2 id="collections-title">Choose <em>your collection.</em></h2>
-							<div className="dn-packages">
-								{pkg.collections.map((c) => (
-									<article key={c.id} className={`dn-package${c.recommended ? ' dn-package--featured' : ''}`}>
-										{c.recommended && <p className="dn-package__flag">Recommended</p>}
-										<h3 className="dn-package__name">{c.name}</h3>
-										<p className="dn-package__price"><strong>{money(c.price)}</strong> <span>per couple</span></p>
-										<ul className="dn-list">{c.items.map((i) => <li key={i}><Check size={15} aria-hidden="true" />{i}</li>)}</ul>
-										<div className="dn-package__actions"><DnButton href={`/date-nights/book/?package=${pkg.id}#priority`} variant={c.recommended ? 'gold' : 'outline'} track="date_night_priority_click" trackPackage={`${pkg.id}:${c.id}`}>Join the Priority List</DnButton></div>
-									</article>
-								))}
-							</div>
-							<div className="dn-note">
-								<p><strong>How the evening flows.</strong> Your photography session comes first, then the evening slows down for the rest of your Signature Evening. We are finalizing the exact itinerary and timing, and we'll share it before reservations open.</p>
-								<p><strong>Consent and privacy.</strong> {pkg.consent} Your images are delivered privately by Second Skin Boudoir and are never shown on this website.</p>
-								{partner.url && <p><a className="dn-link" href={partner.couplesUrl ?? partner.url} target="_blank" rel="noopener noreferrer" data-track={EVENTS.SECOND_SKIN_REFERRAL} data-track-location={pkg.id}>Learn about couples boudoir photography with {partner.name}<span className="sr-only"> (opens in a new tab)</span></a></p>}
-							</div>
-						</div>
-					</section>
-				)}
 
 				{addOns.length > 0 && (
 					<section className="dn-section" aria-labelledby="addons-title">

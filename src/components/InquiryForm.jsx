@@ -78,7 +78,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 			const v = params.get(param)
 			const f = fields.find((x) => x.name === field)
 			if (!v || !f) continue
-			// Accept an option's value or one of its aliases (e.g. ?package=boudoir for boudoir-night).
+			// Accept an option's value or one of its aliases.
 			const match = f.options ? f.options.find((o) => o.value === v || o.aliases?.includes(v))?.value : v
 			if (match) updates[field] = match
 		}

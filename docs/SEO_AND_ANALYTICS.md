@@ -64,7 +64,6 @@ Defined in `src/lib/analytics.js`. Most fire through `data-track` attributes on 
 | `date_night_view`, `date_night_package_view` | Date Nights page views |
 | `date_night_priority_click` | A "Join the Priority List" button is clicked (`package` shows which) |
 | `date_night_priority_start`, `date_night_priority_signup` | Priority form started / successfully delivered. Parameters: `form`, `package`, `occasion` and UTMs only; never names, emails, or phone numbers. |
-| `second_skin_referral` | Outbound click to Second Skin Boudoir (once its URL is set) |
 | `date_night_booking_start`, `…_booking_complete`, `…_add_on_purchase`, `…_gift_card_purchase`, `…_valentines_conversion`, `…_founding_conversion` | **Reserved for live booking.** Completion and purchase events must be sent server-side, from the verified payment webhook, never from the browser. |
 
 ## UTM conventions

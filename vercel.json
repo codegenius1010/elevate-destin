@@ -7,6 +7,8 @@
       "destination": "https://www.elevatedestin.com/:path*",
       "permanent": true
     },
+    { "source": "/date-nights/boudoir", "destination": "/date-nights/signature-evening/", "permanent": false },
+    { "source": "/date-nights/boudoir/", "destination": "/date-nights/signature-evening/", "permanent": false },
     { "source": "/white-social", "destination": "/events/white-social-2026/", "permanent": true },
     { "source": "/white-social/", "destination": "/events/white-social-2026/", "permanent": true },
     { "source": "/white-social/index.html", "destination": "/events/white-social-2026/", "permanent": true }
