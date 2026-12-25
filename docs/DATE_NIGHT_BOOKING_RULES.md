@@ -13,26 +13,24 @@ The rules are implemented in `server/date-nights/` and covered by `tests/booking
 
 | Day | 3:00 PM | 5:15 PM | 7:30 PM (final) |
 | --- | --- | --- | --- |
-| Friday | Fire & Ice | Fire & Ice | Signature Evening or Boudoir Night |
-| Saturday | Fire & Ice | Fire & Ice | Signature Evening or Boudoir Night |
-| Thursday (off) | | Fire & Ice | Signature Evening or Boudoir Night |
+| Friday | Fire & Ice | Fire & Ice | Signature Evening |
+| Saturday | Fire & Ice | Fire & Ice | Signature Evening |
+| Thursday (off) | | Fire & Ice | Signature Evening |
 
 Here is how a full Friday works out: 3:00–4:30, reset to 5:15; 5:15–6:45, reset to 7:30; then 7:30–10:00 Signature. Each date can be overridden with `calendar` entries that close or open a day or a slot.
 
-- Signature Evening and Boudoir Night: **final slot only** (`slotRule: 'final'`).
-- Boudoir Night: **one per day** (`maxPerDay: 1`).
-- Boudoir Night: **cannot be scheduled** while `durationMinutes` is `null`. The engine rejects it with `duration_unresolved`.
+- Signature Evening: **final slot only** (`slotRule: 'final'`).
+- Boudoir Night is archived (`archive/boudoir-night/`). The engine still supports its rules: `maxPerDay`, and refusing any package whose `durationMinutes` is `null`.
 
 ## Add-ons
 
 | Add-on | Price | Time | For | Requires |
 | --- | --- | --- | --- | --- |
-| Boudoir Mini Session | $299 | +30 min | Signature only | Photographer availability |
 | Keepsake Photography | $149 | +15 min | Fire & Ice only | Photographer availability |
 | Extra Hour | $150 | +60 min | Any | Schedule room |
 | Firepit Cinema | $100 | none | Per eligibility | Projector setup |
 | LED Candle Fireplace | $75 | none | Per eligibility | Installed |
-| Charcuterie and Strawberries | $95 | none | Fire & Ice only (included in Signature and Boudoir) | none |
+| Charcuterie and Strawberries | $95 | none | Fire & Ice only (included in Signature) | none |
 | Additional Photos | $25 each | after the session | Photo packages | none |
 | Full Gallery | $149 | after the session | Photo packages | none |
 

@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createHmac } from 'node:crypto'
 import { addOns, amenities, availabilityTemplate, campaigns, packages, dateNights } from '../src/content/date-nights.js'
+import { boudoirMini, boudoirNight } from '../archive/boudoir-night/catalog.js'
 import { zonedToUtc, toLocal } from '../server/date-nights/time.js'
 import { eligibleAddOns, planReservation, publicAvailability, slotsForDate, BookingError } from '../server/date-nights/rules.js'
 import { MemoryStore, createHold, applyPaymentEvent, verifyWebhookSignature, cancelReservation, cancellationOutcome, updateDamageHold, canReleaseArrivalInstructions, rescheduleReservation } from '../server/date-nights/booking.js'
@@ -14,6 +15,12 @@ const catalog = { packages, addOns, amenities }
 // Friday Jan 15 2027 and Saturday Jan 16 2027 are operating dates; Mar 12/13 2027 straddle the DST change.
 const calendar = { operatingDates: ['2027-01-15', '2027-01-16', '2027-03-13', '2027-03-06'], blackouts: [], closedSlots: [] }
 const ctx = { catalog, template: availabilityTemplate, calendar }
+// Boudoir Night is archived (not on the site); the engine rules it relies on stay covered.
+const archivedCtx = {
+	catalog: { packages: [...packages, boudoirNight], addOns: [...addOns, boudoirMini], amenities },
+	template: { ...availabilityTemplate, weekdays: { ...availabilityTemplate.weekdays, friday: { enabled: true, slots: [{ start: '19:30', packages: ['signature-evening', 'boudoir-night'], final: true }] } } },
+	calendar,
+}
 const guests = [{ name: 'A', email: 'a@example.com', over21: true }, { name: 'B', email: 'b@example.com', over21: true }]
 const NOW = Date.parse('2027-01-01T12:00:00Z')
 const code = (fn) => { try { fn(); return null } catch (e) { return e.code } }
@@ -44,7 +51,7 @@ test('Signature Evening only in the final slot; Fire & Ice in its slots', () => 
 })
 
 test('Boudoir Night cannot be scheduled while its duration is unresolved', () => {
-	assert.equal(code(() => planReservation(ctx, { packageId: 'boudoir-night', date: '2027-01-15', start: '19:30' })), 'duration_unresolved')
+	assert.equal(code(() => planReservation(archivedCtx, { packageId: 'boudoir-night', date: '2027-01-15', start: '19:30' })), 'duration_unresolved')
 })
 
 test('add-ons already included in a package are not offered', () => {
@@ -52,10 +59,8 @@ test('add-ons already included in a package are not offered', () => {
 	assert.ok(!sig.includes('led-candle-fireplace'))
 	assert.ok(!sig.includes('charcuterie'))
 	assert.ok(!sig.includes('keepsake-photography'))
-	assert.ok(sig.includes('boudoir-mini'))
 	const fi = eligibleAddOns(catalog, 'fire-and-ice').map((a) => a.id)
 	assert.ok(fi.includes('led-candle-fireplace'))
-	assert.ok(!fi.includes('boudoir-mini'))
 	assert.ok(!fi.includes('additional-photos')) // no photos without a photo session
 	assert.ok(eligibleAddOns(catalog, 'fire-and-ice', { selected: ['keepsake-photography'] }).some((a) => a.id === 'additional-photos'))
 	assert.equal(code(() => planReservation(ctx, { packageId: 'signature-evening', date: '2027-01-15', start: '19:30', addOns: ['charcuterie'] })), 'ineligible_add_on')
@@ -69,7 +74,7 @@ test('extensions cannot eat into the reset period before the next slot', () => {
 	// The evening slot is last, so an extra hour fits (ends 11 PM, latest allowed).
 	const p = planReservation(ctx, { packageId: 'signature-evening', date: '2027-01-15', start: '19:30', addOns: ['extra-hour'] })
 	assert.equal(toLocal(p.endsAt, 'America/Chicago').time, '23:00')
-	assert.equal(code(() => planReservation({ ...ctx, capabilities: { photographer: true } }, { packageId: 'signature-evening', date: '2027-01-15', start: '19:30', addOns: ['extra-hour', 'boudoir-mini'] })), 'too_late')
+	assert.equal(code(() => planReservation({ ...archivedCtx, capabilities: { photographer: true } }, { packageId: 'signature-evening', date: '2027-01-15', start: '19:30', addOns: ['extra-hour', 'boudoir-mini'] })), 'too_late')
 })
 
 test('firepit cinema requires the projector to be confirmed', () => {
@@ -91,7 +96,7 @@ test('public availability exposes only dates, times, and package ids', () => {
 	const slots = publicAvailability(ctx, '2027-01-15', null, NOW)
 	assert.deepEqual(slots.map((s) => s.start), ['15:00', '17:15', '19:30'])
 	assert.deepEqual(Object.keys(slots[0]).sort(), ['date', 'packages', 'start'])
-	assert.deepEqual(slots[2].packages, ['signature-evening']) // boudoir excluded until its duration is approved
+	assert.deepEqual(slots[2].packages, ['signature-evening'])
 })
 
 test('concurrent holds for the same slot: exactly one wins', async () => {

@@ -1,13 +1,13 @@
 # Elevate Date Nights: Experience Plan
 
-Elevate Date Nights is a private, couples-only spa evening at a private residence in Destin. It is presented as a hospitality experience. It is **not** a dating app, matchmaking service, hotel, or adult-entertainment business, and the copy and metadata never suggest otherwise. Second Skin Boudoir is the independent photography partner. All boudoir imagery stays on Second Skin's own channels.
+Elevate Date Nights is a private, couples-only spa evening at a private residence in Destin. It is presented as a hospitality experience. It is **not** a dating app, matchmaking service, hotel, or adult-entertainment business, and the copy and metadata never suggest otherwise. **Boudoir Night and the Boudoir Mini add-on were archived on Dec 24 2026** and must not be mentioned on the site; see `archive/boudoir-night/`.
 
 ## Current state
 
 | Area | State |
 | --- | --- |
 | Booking mode | **`coming-soon`**. Package pages are live, and every call to action leads to the **priority list** form. No reservations or payments are taken. |
-| Public pages (in sitemap) | `/date-nights/`, `/date-nights/fire-and-ice/`, `/date-nights/signature-evening/`, `/date-nights/boudoir/` |
+| Public pages (in sitemap) | `/date-nights/`, `/date-nights/fire-and-ice/`, `/date-nights/signature-evening/` (`/date-nights/boudoir/` redirects temporarily to the Signature Evening) |
 | Public, noindex | `/date-nights/book/` (the priority list form today; the booking flow later) |
 | Built only when their campaign leaves `draft` | `/date-nights/gift-cards/`, `/date-nights/valentines/` |
 | Homepage | The fourth division card and the "An Evening That's Entirely Yours." feature. Join the Community stays the primary CTA. |
@@ -20,9 +20,8 @@ Elevate Date Nights is a private, couples-only spa evening at a private residenc
 | --- | --- | --- | --- | --- |
 | Fire & Ice | $299 | 90 min | 3:00 or 5:15 PM | Founding-couples rate of $229 for the first 10 couples, once approved |
 | Signature Evening | $599 | 150 min | 7:30 PM (final slot only) | Recommended. The "$250 photo value" line stays hidden until approved (`photoValue.approved`). |
-| Boudoir Night: Essentials / Collection / Luxe | $1,199 / $1,599 / $2,099 | **Unresolved** | 7:30 PM (final slot only), 1 per day | Needs about 210 min, but the slot allows about 180. Reservations stay disabled until the owner decides (see `DATE_NIGHT_BOOKING_RULES.md`). |
 
-Add-ons are Boudoir Mini, Keepsake Photography, Extra Hour, Firepit Cinema, LED Candle Fireplace, Charcuterie, Additional Photos, and Full Gallery. Each is shown with its eligibility, and all are marked "coming soon." Amenities that aren't installed and approved yet (the cold plunge and the LED candle fireplace) show as coming soon and block a package from going live.
+Add-ons are Keepsake Photography, Extra Hour, Firepit Cinema, LED Candle Fireplace, Charcuterie, Additional Photos, and Full Gallery. Each is shown with its eligibility, and all are marked "coming soon." Amenities that aren't installed and approved yet (the cold plunge and the LED candle fireplace) show as coming soon and block a package from going live.
 
 ## Architecture
 
@@ -61,7 +60,7 @@ Candidates: Cloudflare Workers + D1, Netlify Functions + a managed Postgres, or 
 
 ## Decisions needed from the owner
 
-1. **Boudoir Night length.** It needs about 210 minutes. From the 7:30 PM slot that ends at 11:00 PM, which is the latest allowed end, but its outdoor amenities would run past the 10:00 PM quiet time. Options:
+1. **Boudoir Night length (archived; only needed if it returns).** It needs about 210 minutes. From the 7:30 PM slot that ends at 11:00 PM, which is the latest allowed end, but its outdoor amenities would run past the 10:00 PM quiet time. Options:
    - (a) Start Boudoir at 6:30 PM and close the 5:15 Fire & Ice slot on Boudoir days. This is recommended: the experience stays whole and outdoor use finishes in time.
    - (b) Trim Boudoir to fit 180 minutes.
    - (c) Schedule the outdoor portion first and end indoors by 11:00 PM. This needs the engine's outdoor rule changed to cover only the outdoor segment.

@@ -35,7 +35,6 @@ export const EVENTS = {
 	DN_PRIORITY_SIGNUP: 'date_night_priority_signup',
 	DN_VALENTINES_CONVERSION: 'date_night_valentines_conversion', // server-side, on a paid Valentine's booking
 	DN_FOUNDING_CONVERSION: 'date_night_founding_conversion', // server-side, on a paid founding-rate booking
-	SECOND_SKIN_REFERRAL: 'second_skin_referral',
 	PARTNER_REFERRAL: 'partner_referral',
 }
 

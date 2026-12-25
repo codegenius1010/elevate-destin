@@ -170,7 +170,6 @@ function validateDateNights(dn, err, warn) {
 		if (!DN_STATUSES.includes(c.status)) err(`dateNights/campaigns/${c.id}`, 'invalid status')
 		if (c.salesEnabled && dn.settings.bookingMode !== 'live') err(`dateNights/campaigns/${c.id}`, 'paid sales cannot be enabled before launch')
 	}
-	if (!dn.settings.photographyPartner.url) warn('dateNights', 'Second Skin Boudoir URL is not set; partner links are hidden')
 }
 
 // ── Blog ──

@@ -161,7 +161,7 @@ test('Organization JSON-LD on every page, and breadcrumbs on inner pages', () =>
 })
 
 test('Date Nights packages describe a Service with offers, never "in stock" while booking is closed, and no reviews', () => {
-	for (const slug of ['fire-and-ice', 'signature-evening', 'boudoir']) {
+	for (const slug of ['fire-and-ice', 'signature-evening']) {
 		const s = read(`date-nights/${slug}/index.html`)
 		const service = jsonLd(s).find((d) => d['@type'] === 'Service')
 		assert.ok(service, `${slug} has no Service`)
@@ -174,6 +174,14 @@ test('Date Nights packages describe a Service with offers, never "in stock" whil
 	for (const f of html.filter((x) => x.includes(`blog${process.platform === 'win32' ? '\\' : '/'}`) && !x.endsWith(`blog${process.platform === 'win32' ? '\\' : '/'}index.html`))) {
 		assert.ok(jsonLd(readFileSync(f, 'utf8')).some((d) => d['@type'] === 'BlogPosting'), `${f} has no BlogPosting`)
 	}
+})
+
+test('archived Boudoir Night is not published anywhere, and its old URL redirects', () => {
+	assert.ok(!existsSync(join(dist, 'date-nights/boudoir')))
+	for (const [f, s] of text) if (!f.endsWith('_redirects')) assert.ok(!/boudoir[ -](night|mini)|couples boudoir|\/date-nights\/boudoir/i.test(s), `${f} mentions an archived boudoir offering`)
+	for (const f of html.filter((x) => /[\\/]date-nights[\\/]/.test(x))) assert.ok(!/boudoir/i.test(readFileSync(f, 'utf8')), `${f} mentions boudoir`)
+	const v = JSON.parse(readFileSync('vercel.json', 'utf8'))
+	assert.ok(v.redirects.some((r) => r.source === '/date-nights/boudoir/' && r.destination === '/date-nights/signature-evening/' && !r.permanent))
 })
 
 test('/date-nights/ metadata targets "Destin date night"', () => {

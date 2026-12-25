@@ -9,7 +9,7 @@
 //                                      Webhook trigger instead.
 // Joining the list is not a reservation. Nothing here creates a booking or takes payment.
 
-export const PACKAGES = { 'fire-and-ice': 'Fire & Ice Ritual', 'signature-evening': 'Signature Evening', 'boudoir-night': 'Boudoir Night', 'gift-card': 'A gift card', 'not-sure': 'Not sure yet' }
+export const PACKAGES = { 'fire-and-ice': 'Fire & Ice Ritual', 'signature-evening': 'Signature Evening', 'gift-card': 'A gift card', 'not-sure': 'Not sure yet' }
 export const OCCASIONS = { anniversary: 'Anniversary', birthday: 'Birthday', vacation: 'Vacation night', locals: 'Locals’ night out', valentines: 'Valentine’s Day', proposal: 'Proposal', 'just-because': 'Just because', other: 'Something else' }
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'landing_page']
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/

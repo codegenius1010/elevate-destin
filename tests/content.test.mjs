@@ -37,10 +37,10 @@ test('a package cannot go live while booking mode is coming-soon or with unappro
 	assert.ok(errors.some((e) => e.includes('cold-plunge')))
 })
 
-test('Boudoir Night cannot go live without an approved duration', () => {
+test('a package cannot go live without an approved duration', () => {
 	const c = clone()
 	c.dateNights.settings.bookingMode = 'live'
-	c.dateNights.packages.find((p) => p.id === 'boudoir-night').status = 'live'
+	Object.assign(c.dateNights.packages[0], { status: 'live', durationMinutes: null })
 	assert.ok(validateContent(c).errors.some((e) => e.includes('approved duration')))
 })
 

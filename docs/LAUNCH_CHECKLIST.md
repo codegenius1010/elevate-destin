@@ -17,7 +17,6 @@ Date Nights has its own checklist: [DATE_NIGHT_LAUNCH_CHECKLIST.md](DATE_NIGHT_L
 - [ ] `VITE_CONTACT_EMAIL` set (shown as a fallback contact)
 - [ ] ECCAC website URL added to `initiatives.js` (only with their OK), plus confirmed toy-drive results if you want to share them
 - [ ] Podcast: confirm the show name ("Beyond the Beach: An Elevate Destin Podcast"), host names and photos, and show artwork
-- [ ] Second Skin Boudoir URL added in `date-nights.js` (`photographyPartner.url`). The build warns until it's set.
 - [ ] Review the copy on `/about/` and `/privacy/`, and have the privacy page reviewed by a professional if you collect leads at scale
 
 ## Technical checks (run every deploy)
