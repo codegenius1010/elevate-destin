@@ -1,6 +1,6 @@
 # Growth platform: progress
 
-Updated 2026-12-26. Branch `website-growth-platform`, which includes `business-page-services`. **Not merged, and not in production.**
+Updated 2026-12-26. **Live:** merged to `main` and deployed on 2026-12-26 (merge `e6b2c7f`).
 
 ## Built
 
@@ -23,9 +23,9 @@ Updated 2026-12-26. Branch `website-growth-platform`, which includes `business-p
 
 | Capability | State |
 | --- | --- |
-| Pages, menus, structured data, sitemap | Ready; in Preview only |
+| Pages, menus, structured data, sitemap | Live |
 | The four forms | Tested against a stand-in for GoHighLevel. **Never tested against the real account** |
-| Website prices | Approved 2026-12-26; go live with the merge. All other service prices stay private |
+| Website prices | Live. All other service prices stay private |
 | Website plan terms | [Draft](WEBSITE_PLAN_TERMS.md); limits and first term need confirming |
 | Interview materials | [Kit](PODCAST_INTERVIEW_KIT.md) ready; the permission form needs an attorney's review |
 | Calendar booking | Ready for links; none set |
@@ -42,9 +42,8 @@ Website prices · privacy wording · all services stay listed, including the AI 
 
 1. **GoHighLevel setup**, which the owner will do later. Until then, all four forms show the Instagram option.
 2. **Website plan terms:** update limits, first term and notice, before the first sale.
-3. **Merge approval.**
-4. **Before signing up a merchant services customer:** a processor agreement, since the page mentions a commission.
-5. **Later:** billing provider, intake form, optional marketing consent on the guest form, durable store and asset host for Elevate OS.
+3. **Before signing up a merchant services customer:** a processor agreement, since the page mentions a commission.
+4. **Later:** billing provider, intake form, optional marketing consent on the guest form, durable store and asset host for Elevate OS.
 
 ## Known limits
 
@@ -53,6 +52,6 @@ Website prices · privacy wording · all services stay listed, including the AI 
 
 ## Next three tasks
 
-1. Approve the merge (it can happen before GoHighLevel is ready).
+1. Confirm the website plan terms.
 2. Set up GoHighLevel and test each form in Preview.
 3. Record and publish the first three guest interviews, using the interview kit.
