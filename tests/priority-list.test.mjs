@@ -45,7 +45,12 @@ test('delivers to the GHL API when a token is set, else the webhook, else refuse
 	assert.match(calls[0][0], /\/contacts\/upsert$/)
 	assert.equal(calls[0][1].locationId, 'loc')
 	assert.equal(calls[0][2].Authorization, 'Bearer t')
-	assert.match(calls[1][0], /\/contacts\/c1\/notes$/)
+	assert.ok(!('tags' in calls[0][1]), 'upsert tags would replace the contact\'s existing tags')
+	assert.match(calls[1][0], /\/contacts\/c1\/tags$/)
+	assert.deepEqual(calls[1][1].tags, leadTags(lead))
+	assert.match(calls[2][0], /\/contacts\/c1\/notes$/)
+	const tagsFail = async (url, init) => (url.endsWith('/tags') ? { ok: false, status: 500 } : fake(url, init))
+	await assert.rejects(deliverLead(lead, { GHL_API_TOKEN: 't', GHL_LOCATION_ID: 'loc' }, tagsFail), /ghl-tags-500/)
 	calls.length = 0
 	assert.equal(await deliverLead(lead, { GHL_WEBHOOK_URL: 'https://hooks.example/x' }, fake), 'webhook')
 	assert.equal(calls[0][1].email, 'sam@example.com')
