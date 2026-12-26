@@ -68,4 +68,4 @@ Folders are reserved for upcoming media: `charity/` and `sponsors/` within an ev
 | `white-social-2026` | 45 photos, 2 videos | Approved, from the "Ready" folder. Credited to Breanne Ponack Photography. |
 | `new-years-eve-2026` | none | Needs an approved announcement graphic or photo. |
 | Date Nights | none | Needs property photography; see [DATE_NIGHT_MEDIA_GUIDE.md](DATE_NIGHT_MEDIA_GUIDE.md). |
-| Podcast | none | Needs show artwork (3000×3000) and host photos. |
+| Podcast | 1 host photo (`public/images/podcast-host.webp`, 304×440) | Needs show artwork (3000×3000). A larger original of the host photo would look sharper. |

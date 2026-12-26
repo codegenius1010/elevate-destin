@@ -28,6 +28,15 @@ test('every page has a unique title, a description, and a canonical URL', () => 
 	}
 })
 
+test('the podcast page introduces the host, with a photo that exists', () => {
+	const s = read('podcast/index.html')
+	assert.match(s, /Meet the <em>host\.<\/em>/)
+	assert.match(s, /more than 100 authors/)
+	const src = s.match(/class="host__photo"><img src="([^"]+)"/)?.[1]
+	assert.ok(src && existsSync(join(dist, src)), 'host photo missing')
+	assert.doesNotMatch(s, /class="host__name"><\/p>/)
+})
+
 test('pages are prerendered with real content (not an empty root)', () => {
 	assert.match(read('index.html'), /Good People\. <em>Better Connections\.<\/em>/)
 	assert.match(read('events/white-social-2026/index.html'), /Breanne Ponack Photography/)

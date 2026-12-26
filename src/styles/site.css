@@ -449,6 +449,17 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .faq__list details p, .dn-faq details p { padding-bottom: 20px; color: var(--muted); max-width: 64ch; }
 @media (max-width: 860px) { .about-story, .faq { grid-template-columns: 1fr; } }
 
+/* Podcast host */
+.hosts { list-style: none; padding: 0; margin: clamp(28px, 4vw, 44px) 0 0; display: grid; gap: 56px; }
+.host { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.host__photo { display: flex; justify-content: center; align-items: flex-end; padding: 32px 24px 0; background: #fff; border-radius: var(--radius); overflow: hidden; }
+.host__photo img { display: block; width: min(100%, 304px); }
+.host__copy { max-width: 60ch; font-size: 1.125rem; }
+.host__copy h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.host__copy h3 ~ p { margin-top: 16px; }
+.host__name { font-weight: 700; color: var(--lilac-text); margin-bottom: 8px; }
+@media (max-width: 760px) { .host { grid-template-columns: 1fr; } .host__photo { max-width: 360px; } }
+
 /* Closing CTA */
 .closing { background: var(--ink); color: var(--paper); padding-block: clamp(80px, 10vw, 140px); text-align: center; position: relative; overflow: hidden; }
 .closing::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 120%, rgba(255,102,85,.22), transparent 60%); pointer-events: none; }

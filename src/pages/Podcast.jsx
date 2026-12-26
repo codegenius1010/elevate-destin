@@ -64,12 +64,17 @@ export default function Podcast({ episodes, crumbs }) {
 			{podcast.hosts.length > 0 && (
 				<section className="section section--stone" aria-labelledby="hosts-title">
 					<div className="wrap">
-						<SectionHead id="hosts-title" eyebrow="Your host" title={podcast.hosts.length > 1 ? 'Meet the hosts' : 'Meet the host'} />
+						<Eyebrow>{podcast.hosts.length > 1 ? 'Your hosts' : 'Your host'}</Eyebrow>
+						<h2 id="hosts-title">{podcast.hosts.length > 1 ? <>Meet the <em>hosts.</em></> : <>Meet the <em>host.</em></>}</h2>
 						<ul className="hosts">
 							{podcast.hosts.map((h) => (
-								<li key={h.name} className="host">
-									{h.image && <img src={h.image} alt={h.name} loading="lazy" />}
-									<h3>{h.name}</h3>{h.role && <p className="host__role">{h.role}</p>}<p>{h.bio}</p>
+								<li key={h.id} className="host">
+									{h.image && <div className="host__photo"><img src={h.image.src} width={h.image.width} height={h.image.height} alt={h.image.alt} loading="lazy" /></div>}
+									<div className="host__copy">
+										{h.name && <p className="host__name">{h.name}</p>}
+										<h3>{h.headline}</h3>
+										{h.bio.map((t) => <p key={t}>{t}</p>)}
+									</div>
 								</li>
 							))}
 						</ul>

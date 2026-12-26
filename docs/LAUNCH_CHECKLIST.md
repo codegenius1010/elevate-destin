@@ -16,7 +16,7 @@ Date Nights has its own checklist: [DATE_NIGHT_LAUNCH_CHECKLIST.md](DATE_NIGHT_L
 - [ ] `VITE_GA_MEASUREMENT_ID` set, and key events marked (see `SEO_AND_ANALYTICS.md`)
 - [ ] `VITE_CONTACT_EMAIL` set (shown as a fallback contact)
 - [ ] ECCAC website URL added to `initiatives.js` (only with their OK), plus confirmed toy-drive results if you want to share them
-- [ ] Podcast: confirm the show name ("Beyond the Beach: An Elevate Destin Podcast"), host names and photos, and show artwork
+- [ ] Podcast: confirm the show name ("Beyond the Beach: An Elevate Destin Podcast"), the host's name (bio and photo are in), and show artwork
 - [ ] Review the copy on `/about/` and `/privacy/`, and have the privacy page reviewed by a professional if you collect leads at scale
 
 ## Technical checks (run every deploy)
@@ -49,7 +49,7 @@ The tests fail on any of these:
 | NYE graphic or photo, and confirmed details | NYE event page and homepage |
 | Toy-drive delivery photos (with ECCAC permission) and totals | Community impact |
 | Sponsor names, logos, and written approval | White Social recap |
-| Podcast artwork, host bios and photos, and platform links | `/podcast` |
+| Podcast artwork, the host's name, and platform links | `/podcast` |
 | First spotlight interviews | `/local-spotlight` |
 | Approved service pricing, if you ever want it public | `/business` |
 | Date Nights property photography | See `DATE_NIGHT_MEDIA_GUIDE.md` |

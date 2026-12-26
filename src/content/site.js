@@ -90,8 +90,21 @@ export const podcastSettings = {
 	tagline: 'The people, stories, and businesses behind the Emerald Coast.',
 	description: 'A video podcast where we sit down with local business owners, entrepreneurs, and interesting personalities, so our community can get to know the people behind the places they love.',
 	status: 'coming-soon', // 'coming-soon' | 'live'
-	// Add host profiles once confirmed: { name, role, bio, image, instagram }
-	hosts: [],
+	// Host profiles: { id, name, headline, bio: [paragraphs], image: { src, width, height, alt } }
+	// `name` is optional. Leave it empty and the page shows the headline on its own.
+	hosts: [
+		{
+			id: 'host',
+			name: '',
+			headline: 'A career in tech. A soft spot for a good story.',
+			bio: [
+				"Before this show, I hosted the Daily Authors podcast and interviewed more than 100 authors. I've been on the other side of the page too, writing a book.",
+				"My day job has always been technology. I've spent my entire career in tech and data, and now I specialize in AI and automation.",
+				"Now I'm turning the microphone toward home, to the people building something on the Emerald Coast.",
+			],
+			image: { src: '/images/podcast-host.webp', width: 304, height: 440, alt: 'The podcast host, smiling, in a gray blazer, dark vest and white shirt' },
+		},
+	],
 	// Add platform links once the show is live: { label: 'YouTube', url }
 	platforms: [],
 }

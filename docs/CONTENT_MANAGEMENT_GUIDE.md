@@ -33,6 +33,7 @@ Record only what is documented. `outcomes` (such as toys collected or dollars ra
 ## Podcast (`podcast.js`, `site.js → podcastSettings`)
 
 - Change the show name, hosts, and platform links in `podcastSettings`. The site updates everywhere.
+- Each host has a `headline`, a `bio` (a list of paragraphs) and an `image`. `name` is optional; add it and it appears above the headline.
 - Add episodes to `episodes` using the schema documented in that file. An episode needs a title, a date, at least a short summary, and either a YouTube id or an audio URL. Link a business with `business.profile` (its spotlight slug).
 
 ## Local spotlight (`businesses.js`)
