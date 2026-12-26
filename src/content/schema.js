@@ -2,6 +2,8 @@
 // Rules encode the site's publishing policy: no private addresses, no thin profiles,
 // no unapproved media, no pricing or savings claims.
 
+import { serviceGroups } from './services.js'
+
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const STATUSES = ['draft', 'published']
@@ -118,8 +120,10 @@ export function validateContent(content) {
 	// ── Services ──
 	for (const s of content.services) {
 		const where = `services/${s.id}`
-		if (!['available', 'coming-soon', 'hidden'].includes(s.status)) err(where, 'invalid status')
-		const copy = [s.summary, s.note, ...(s.points ?? [])].join(' ')
+		if (!['available', 'hidden'].includes(s.status)) err(where, 'invalid status')
+		if (!text(s.title) || !text(s.summary) || !s.gets?.length || !s.benefits?.length) err(where, 'title, summary, gets, and benefits are required')
+		if (serviceGroups.filter((g) => g.services.includes(s.id)).length !== 1) err(where, 'must be listed in exactly one group in serviceGroups')
+		const copy = [s.title, s.summary, s.note, ...(s.gets ?? []), ...(s.benefits ?? [])].join(' ')
 		if (PRICING.test(copy)) err(where, 'looks like pricing, percentages, or guarantees. Remove until approved')
 	}
 

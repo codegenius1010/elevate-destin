@@ -10,16 +10,23 @@ const URLISH = /^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/\S*)?$/i
 const MIN_FILL_MS = 2500 // faster than this is almost certainly a bot
 const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(new Date()) // YYYY-MM-DD on the Emerald Coast
 
+const matches = (rule, values) => rule.in.includes(values[rule.field])
+const isShown = (f, values) => !f.showIf || matches(f.showIf, values)
+const isRequired = (f, values) => Boolean(f.required || (f.requiredIf && matches(f.requiredIf, values)))
+const emptyValue = (f) => (f.type === 'checkboxes' ? [] : f.type === 'checkbox' ? false : '')
+
 function validate(fields, values) {
 	const errors = {}
 	for (const f of fields) {
+		if (!isShown(f, values)) continue
 		const v = values[f.name]
-		const empty = Array.isArray(v) ? v.length === 0 : !String(v ?? '').trim()
-		if (f.required && empty) { errors[f.name] = f.type === 'checkbox' ? 'Please check this box to continue.' : `Please enter ${f.errorLabel ?? f.label.toLowerCase()}.`; continue }
+		const empty = Array.isArray(v) ? v.length === 0 : f.type === 'checkbox' ? !v : !String(v ?? '').trim()
+		const required = isRequired(f, values)
+		if (required && empty) { errors[f.name] = f.errorText ?? (f.type === 'checkbox' ? 'Please check this box to continue.' : `Please ${['radio', 'checkboxes'].includes(f.type) ? 'choose' : 'enter'} ${f.errorLabel ?? f.label.toLowerCase()}.`); continue }
 		if (empty) continue
 		if (f.type === 'email' && !EMAIL.test(v.trim())) errors[f.name] = 'Please enter a valid email address, like name@example.com.'
 		if (f.type === 'url' && !URLISH.test(v.trim())) errors[f.name] = 'Please enter a web address, like yourbusiness.com.'
-		if (f.type === 'tel' && v.replace(/\D/g, '').length < 10) errors[f.name] = 'Please enter a 10-digit phone number, or leave this blank.'
+		if (f.type === 'tel' && (f.usOnly ? !/^1?\d{10}$/.test(v.replace(/\D/g, '')) : v.replace(/\D/g, '').length < 10)) errors[f.name] = `Please enter a 10-digit phone number${required ? '' : ', or leave this blank'}.`
 		if (f.type === 'date' && !/^\d{4}-\d{2}-\d{2}$/.test(v)) errors[f.name] = 'Please choose a date, or leave this blank.'
 		else if (f.type === 'date' && f.future && v < today()) errors[f.name] = 'Please choose a date in the future, or leave this blank.'
 		if (f.maxLength && String(v).length > f.maxLength) errors[f.name] = `Please keep this under ${f.maxLength} characters.`
@@ -53,11 +60,11 @@ function ContactFallback({ title, include }) {
  * Config-driven, accessible inquiry form.
  * fields: [{ name, label, type, required, autoComplete, options, hint, maxLength, wide }]
  */
-export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill, trackParams }) {
+export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill, trackParams, instagramLink }) {
 	const uid = useId()
 	const { content } = useSite()
 	const configured = Boolean(formEndpoint(kind))
-	const [values, setValues] = useState(() => Object.fromEntries(fields.map((f) => [f.name, f.type === 'checkboxes' ? [] : f.type === 'checkbox' ? false : ''])))
+	const [values, setValues] = useState(() => Object.fromEntries(fields.map((f) => [f.name, emptyValue(f)])))
 	const [errors, setErrors] = useState({})
 	const [submitted, setSubmitted] = useState(false)
 	const [state, setState] = useState('idle') // idle | sending | success | error
@@ -92,6 +99,8 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 	const eventParams = () => Object.fromEntries(Object.entries(trackParams ?? {}).filter(([field]) => values[field]).map(([field, param]) => [param, values[field]]))
 	const set = (name, value) => {
 		const next = { ...values, [name]: value }
+		// A hidden field is cleared, so nothing (such as consent) is sent or reappears without a fresh choice.
+		for (const f of fields) if (!isShown(f, next)) next[f.name] = emptyValue(f)
 		setValues(next)
 		if (submitted) setErrors(validate(fields, next))
 	}
@@ -125,7 +134,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 		return (
 			<div className="form-success" role="status" tabIndex={-1} ref={successRef}>
 				<CheckCircle2 size={32} aria-hidden="true" />
-				<h3>{successTitle}</h3>
+				<h3>{successTitle.replace('{name}', () => String(values.fullName ?? '').trim().split(/\s+/)[0])}</h3>
 				<p>{successText}</p>
 			</div>
 		)
@@ -147,11 +156,12 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 			)}
 
 			<div className="form__grid">
-				{fields.map((f) => {
+				{fields.filter((f) => isShown(f, values)).map((f) => {
+					const required = isRequired(f, values)
 					const fid = id(f.name)
 					const err = errors[f.name]
 					const describedBy = [f.hint && `${fid}-hint`, err && `${fid}-err`].filter(Boolean).join(' ') || undefined
-					const common = { id: fid, name: f.name, 'aria-invalid': err ? true : undefined, 'aria-describedby': describedBy, required: f.required || undefined }
+					const common = { id: fid, name: f.name, 'aria-invalid': err ? true : undefined, 'aria-describedby': describedBy, required: required || undefined }
 					if (f.type === 'checkbox') {
 						return (
 							<div key={f.name} className="field field--wide field--check">
@@ -161,7 +171,8 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 							</div>
 						)
 					}
-					if (f.type === 'checkboxes') {
+					if (f.type === 'checkboxes' || f.type === 'radio') {
+						const multiple = f.type === 'checkboxes'
 						return (
 							<fieldset key={f.name} className="field field--wide" aria-describedby={describedBy}>
 								<legend>{f.label}{f.required && <span className="req" aria-hidden="true"> *</span>}</legend>
@@ -169,7 +180,9 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 								<div className="field__options" id={fid} tabIndex={-1}>
 									{f.options.map((o) => (
 										<label key={o.value} className="option">
-											<input type="checkbox" name={f.name} value={o.value} checked={values[f.name].includes(o.value)} onChange={(e) => set(f.name, e.target.checked ? [...values[f.name], o.value] : values[f.name].filter((v) => v !== o.value))} />
+											{multiple
+												? <input type="checkbox" name={f.name} value={o.value} checked={values[f.name].includes(o.value)} onChange={(e) => set(f.name, e.target.checked ? [...values[f.name], o.value] : values[f.name].filter((v) => v !== o.value))} />
+												: <input type="radio" name={f.name} value={o.value} required={required || undefined} checked={values[f.name] === o.value} onChange={() => set(f.name, o.value)} />}
 											<span>{o.label}</span>
 										</label>
 									))}
@@ -180,7 +193,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 					}
 					return (
 						<div key={f.name} className={`field${f.wide || f.type === 'textarea' ? ' field--wide' : ''}`}>
-							<label htmlFor={fid}>{f.label}{f.required ? <span className="req" aria-hidden="true"> *</span> : <span className="field__optional"> (optional)</span>}</label>
+							<label htmlFor={fid}>{f.label}{required ? <span className="req" aria-hidden="true"> *</span> : <span className="field__optional"> (optional)</span>}</label>
 							{f.hint && <p className="field__hint" id={`${fid}-hint`}>{f.hint}</p>}
 							{f.type === 'textarea' ? (
 								<textarea {...common} rows={f.rows ?? 4} maxLength={f.maxLength} value={values[f.name]} onChange={(e) => set(f.name, e.target.value)} />
@@ -214,6 +227,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 			<button type="submit" className="btn btn--primary" disabled={state === 'sending'}>
 				<span>{state === 'sending' ? 'Sending…' : submitLabel}</span><Send size={18} aria-hidden="true" />
 			</button>
+			{instagramLink && <p className="form__alt">Prefer Instagram? <a href={content.site.instagram.dmUrl} target="_blank" rel="noopener noreferrer" data-track={EVENTS.DM_CLICK} data-track-location="consultation_form">Message @{content.site.instagram.handle}<span className="sr-only"> (opens Instagram in a new tab)</span></a></p>}
 		</form>
 	)
 }

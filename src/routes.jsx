@@ -17,7 +17,7 @@ import {
 	getBusinesses, getEpisodes, getEvent, getGallery, getInitiative, getMedia, getPastEvents,
 	getServices, getUpcomingEvents, isPast, formatDate, getPosts, getCluster,
 } from './content/queries.js'
-import { blogPostingLd, breadcrumbLd, eventLd, faqLd, localBusinessLd, organizationLd, packageServiceLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
+import { blogPostingLd, breadcrumbLd, businessServicesLd, eventLd, faqLd, localBusinessLd, organizationLd, packageServiceLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
 
 const isBookable = (mode, status) => mode === 'live' && status === 'live'
 
@@ -165,14 +165,12 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	if (path === '/business/') {
 		const c = crumbs({ label: 'Business Solutions', href: path })
 		return page(Business, { services: getServices(content), crumbs: c }, {
-			title: `Destin Website Design, Social Media & Local SEO | Elevate Business`,
-			description: 'Website development, social media marketing, local SEO, payment processing, and AI automation for Destin and Emerald Coast businesses. Request a free business growth consultation.',
+			title: 'Destin Web Design, Local SEO & Automation | Elevate',
+			description: 'Websites, local SEO, social media and automated follow-up for Destin, 30A and Emerald Coast businesses. Request a free growth consultation.',
+			image: '/images/business-og.jpg',
+			imageAlt: 'Elevate Business: Helping Emerald Coast businesses grow.',
 			crumbs: c,
-			jsonLd: [{
-				'@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'Elevate Business by Elevate Destin', url: `${site.url}/business/`,
-				areaServed: site.areaServed.map((n) => ({ '@type': 'Place', name: `${n}, FL` })), parentOrganization: { '@id': `${site.url}/#organization` },
-				hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Business services', itemListElement: getServices(content).map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.summary } })) },
-			}],
+			jsonLd: businessServicesLd(site, getServices(content)),
 		})
 	}
 

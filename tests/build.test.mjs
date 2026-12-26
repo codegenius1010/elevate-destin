@@ -201,3 +201,32 @@ test('vercel.json keeps the bare domain and /white-social/ redirecting permanent
 	assert.ok(v.redirects.some((r) => r.has?.[0]?.value === 'elevatedestin.com' && r.destination.startsWith(SITE) && r.permanent))
 	assert.ok(v.redirects.some((r) => r.source === '/white-social/' && r.destination === '/events/white-social-2026/' && r.permanent))
 })
+
+test('/business/ shows every available service once, in its group, with no prices or "soon" labels', async () => {
+	const { services, serviceGroups } = await import('../src/content/services.js')
+	const s = read('business/index.html')
+	const available = services.filter((x) => x.status === 'available')
+	const ld = jsonLd(s).filter((d) => d['@type'] === 'Service')
+	assert.deepEqual(ld.map((d) => d.name).sort(), available.map((x) => x.title).sort())
+	assert.ok(ld.every((d) => d.provider['@id'] === `${SITE}/#organization` && !d.offers))
+	for (const x of available) assert.equal(s.split(`id="${x.id}"`).length, 2, x.id)
+	for (const g of serviceGroups) {
+		assert.ok(s.includes(`id="${g.id}"`), g.id)
+		assert.equal(s.split(`href="#${g.id}"`).length - 1, g.problems.length, g.id)
+	}
+	assert.ok(!/(launching|coming) soon/i.test(s))
+	assert.ok(!/\$\d/.test(s.replace(/<script[\s\S]*?<\/script>/g, '')))
+	assert.equal(s.match(/<h1/g).length, 1)
+	assert.match(s, /property="og:image" content="https:\/\/www\.elevatedestin\.com\/images\/business-og\.jpg"/)
+	assert.ok(existsSync(join(dist, 'images/business-og.jpg')))
+})
+
+test('the sticky button changes on /business/ only', () => {
+	const sticky = (p) => read(p).match(/class="mobile-join".*?<\/div>/s)?.[0] ?? ''
+	assert.match(sticky('business/index.html'), /href="#consultation".*Free Consultation/s)
+	for (const p of ['index.html', 'events/index.html', 'partners/index.html', 'about/index.html']) assert.match(sticky(p), /Join the Community/, p)
+})
+
+test('no server secret names or GHL calls reach the browser bundle', () => {
+	for (const [f, s] of text) assert.ok(!/GHL_|leadconnectorhq/.test(s), f)
+})

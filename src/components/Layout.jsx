@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { Instagram, Menu, X } from 'lucide-react'
-import { JoinButton, useSite } from './ui.jsx'
+import { ButtonLink, JoinButton, useSite } from './ui.jsx'
 import { EVENTS } from '../lib/analytics.js'
 
 function Brand({ onDark = true }) {
@@ -130,14 +130,32 @@ function Footer() {
 	)
 }
 
-export function Layout({ children, stickyJoin = true }) {
+/** The mobile sticky button. By default it's "Join the Community"; `cta` ({ label, href }) replaces it, and hides while its on-page target is visible. */
+function StickyButton({ cta }) {
+	const [hidden, setHidden] = useState(false)
+	const target = cta?.href.startsWith('#') ? cta.href.slice(1) : null
+	useEffect(() => {
+		const el = target && document.getElementById(target)
+		if (!el || !('IntersectionObserver' in window)) return
+		const io = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting))
+		io.observe(el)
+		return () => io.disconnect()
+	}, [target])
+	return (
+		<div className="mobile-join" hidden={hidden}>
+			{cta ? <ButtonLink href={cta.href} className="btn--block">{cta.label}</ButtonLink> : <JoinButton location="sticky_mobile" className="btn--block" />}
+		</div>
+	)
+}
+
+export function Layout({ children, stickyJoin = true, stickyCta }) {
 	return (
 		<>
 			<a className="skip-link" href="#main">Skip to content</a>
 			<Header />
 			<main id="main" tabIndex={-1}>{children}</main>
 			<Footer />
-			{stickyJoin && <div className="mobile-join"><JoinButton location="sticky_mobile" className="btn--block" /></div>}
+			{stickyJoin && <StickyButton cta={stickyCta} />}
 		</>
 	)
 }

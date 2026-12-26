@@ -1,7 +1,8 @@
 // Inquiry form definitions. Labels, options, and order can be edited freely.
-// Field types: text, email, tel, url, textarea, select, checkbox, checkboxes.
+// Field types: text, email, tel, url, textarea, select, radio, checkbox, checkboxes.
+// `showIf` / `requiredIf`: { field, in: [values] } shows or requires a field based on another answer.
 import { spotlightCategories } from './businesses.js'
-import { services } from './services.js'
+import { CONTACT_OPTIONS, HELP_OPTIONS, TEXT_CONSENT } from './consultation.js'
 import { packages } from './date-nights.js'
 import { EVENTS } from '../lib/analytics.js'
 
@@ -42,19 +43,21 @@ export const forms = {
 		startEvent: EVENTS.CONSULT_START,
 		submitEvent: EVENTS.CONSULT_SUBMIT,
 		submitLabel: 'Request my free consultation',
-		successTitle: 'Thanks, your request is in.',
-		successText: "We'll reach out to schedule a no-pressure conversation about your business and where you want to grow.",
+		successTitle: 'Thanks, {name}.',
+		successText: 'We got your request and will follow up to set up a conversation.',
+		instagramLink: true,
 		fallbackTitle: 'Request a consultation by message',
 		fallbackInclude: ['Your name and business name', 'What you would like help with', 'The best way to reach you'],
 		fields: [
-			{ name: 'fullName', label: 'Full name', type: 'text', required: true, autoComplete: 'name', maxLength: 120, errorLabel: 'your full name' },
+			{ name: 'fullName', label: 'Your name', type: 'text', required: true, autoComplete: 'name', maxLength: 120, errorLabel: 'your name' },
 			{ name: 'businessName', label: 'Business name', type: 'text', required: true, autoComplete: 'organization', maxLength: 120, errorLabel: 'your business name' },
 			{ name: 'email', label: 'Email', type: 'email', required: true, autoComplete: 'email', maxLength: 200, errorLabel: 'your email address' },
-			{ name: 'phone', label: 'Phone', type: 'tel', autoComplete: 'tel', maxLength: 30 },
-			{ name: 'website', label: 'Current website', type: 'url', autoComplete: 'url', maxLength: 200 },
-			{ name: 'services', label: 'What would you like help with?', type: 'checkboxes', hint: 'Choose any that apply.', options: services.filter((s) => s.status !== 'hidden').map((s) => ({ value: s.id, label: s.title })) },
-			{ name: 'message', label: 'Tell us about your goals', type: 'textarea', required: true, maxLength: 2000, errorLabel: 'a little about your goals' },
-			consent('my consultation request'),
+			{ name: 'phone', label: 'Phone', type: 'tel', usOnly: true, requiredIf: { field: 'contactMethod', in: ['phone', 'text'] }, autoComplete: 'tel', maxLength: 30, errorLabel: 'a phone number so we can call or text you' },
+			{ name: 'website', label: 'Website or Instagram', type: 'text', wide: true, maxLength: 200 },
+			{ name: 'services', label: 'What would you like help with?', type: 'checkboxes', required: true, hint: 'Choose any that apply.', options: HELP_OPTIONS, errorLabel: 'at least one thing you would like help with' },
+			{ name: 'problem', label: "What's the biggest thing costing you time or money right now?", type: 'textarea', maxLength: 2000 },
+			{ name: 'contactMethod', label: 'Best way to reach you', type: 'radio', required: true, options: CONTACT_OPTIONS, errorLabel: 'the best way to reach you' },
+			{ name: 'textConsent', label: TEXT_CONSENT, type: 'checkbox', required: true, showIf: { field: 'contactMethod', in: ['text'] }, errorText: 'Please check this box so we can text you, or choose email or phone call.' },
 		],
 	},
 

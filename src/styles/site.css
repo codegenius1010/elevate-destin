@@ -383,14 +383,40 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .service-list svg { color: var(--coral-text); flex: none; }
 .service-list em { font-style: normal; font-size: .875rem; color: var(--lilac-text); }
 @media (max-width: 860px) { .business-teaser { grid-template-columns: 1fr; } }
-.service-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 20px; }
+.problems { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); gap: 14px; }
+.problems a { display: flex; align-items: center; justify-content: space-between; gap: 14px; height: 100%; padding: 20px 22px; text-decoration: none; font-weight: 700; line-height: 1.4; background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color .2s, transform .2s; }
+.problems a:hover { border-color: var(--ink); transform: translateY(-3px); }
+.problems svg { color: var(--coral-text); flex: none; }
+.service-group + .service-group { margin-top: clamp(48px, 6vw, 72px); }
+.service-group__head { border-top: 1px solid var(--line); padding-top: 28px; margin-bottom: 24px; display: grid; gap: 8px; }
+.service-group__head h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.service-group__head p { color: var(--muted); }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 20px; }
 .service-card { background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 12px; }
 .service-card__head { display: flex; justify-content: space-between; align-items: center; color: var(--coral-text); }
+.service-card h4 { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.02em; font-size: clamp(1.3rem, 1.8vw, 1.55rem); line-height: 1.2; margin: 0; }
 .service-card > p { color: var(--muted); }
+.service-card__label { font-weight: 700; }
+/* Phones: benefits first, "What you get" in an expander. Larger screens: both lists, in reading order. */
+.service-card__toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 44px; padding: 6px 0; font: inherit; font-weight: 700; text-align: left; color: inherit; background: none; border: 0; border-top: 1px solid var(--line); cursor: pointer; }
+.service-card__toggle svg { color: var(--coral-text); transition: transform .2s; }
+.service-card__toggle[aria-expanded="true"] svg { transform: rotate(45deg); }
+.service-card__gets > .service-card__label { display: none; }
+@media (max-width: 700px) { .service-card__gets:not(.is-open) ul { display: none; } }
+@media (min-width: 701px) {
+	.service-card__toggle { display: none; }
+	.service-card__gets > .service-card__label { display: block; }
+	.service-card__why { order: 1; }
+	.service-card__note { order: 2; }
+}
 .service-card ul { list-style: none; padding: 0; margin: 4px 0 0; display: grid; gap: 8px; }
 .service-card li { display: flex; gap: 10px; align-items: baseline; font-size: 1rem; }
 .service-card li svg { color: var(--coral-text); flex: none; position: relative; top: 2px; }
+.service-card > .service-card__note { margin-top: auto; color: var(--ink); }
 .service-card__note { font-size: .9375rem; background: var(--stone); padding: 12px 14px; border-radius: 8px; }
+.promises { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 28px; }
+.promises li { border-top: 1px solid var(--line); padding-top: 24px; display: grid; gap: 10px; align-content: start; }
+.promises p { color: var(--muted); }
 .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 28px; }
 .steps li { border-top: 1px solid var(--line-dark); padding-top: 24px; display: grid; gap: 10px; }
 .steps p { color: var(--muted-light); }
@@ -445,7 +471,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .field__optional { font-weight: 400; color: var(--muted); }
 .req { color: var(--coral-text); }
 .field__hint { font-size: .9375rem; color: var(--muted); }
-.field input:not([type="checkbox"]), .field select, .field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1.5px solid #9d958f; border-radius: 8px; }
+.field input:not([type="checkbox"], [type="radio"]), .field select, .field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1.5px solid #9d958f; border-radius: 8px; }
 .field textarea { min-height: 120px; resize: vertical; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--lilac); outline-offset: 0; border-color: var(--ink); }
 .field [aria-invalid="true"] { border-color: #b3261e !important; }
@@ -456,6 +482,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .field--check .field__error { grid-column: 1 / -1; }
 .field__options { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 6px; }
 .option { display: flex; gap: 10px; align-items: center; font-weight: 500 !important; cursor: pointer; }
+.form__alt { font-size: .9375rem; color: var(--muted); }
 .form__summary, .form__error { border: 2px solid #b3261e; border-radius: 8px; padding: 14px 18px; background: #fdf2f1; }
 .form__summary p, .form__error { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; }
 .form__summary ul { margin: 8px 0 0 28px; padding: 0; }
@@ -493,7 +520,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 @media (max-width: 700px) {
 	.mobile-join { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(16,18,24,.96); border-top: 1px solid var(--line-dark); }
 	body:has(.mobile-join) .site-footer { padding-bottom: 104px; }
-	html.menu-open .mobile-join { display: none; }
+	html.menu-open .mobile-join, .mobile-join[hidden] { display: none; }
 	.hero__content { padding-bottom: 40px; }
 }
 

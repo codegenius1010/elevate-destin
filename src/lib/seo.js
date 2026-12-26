@@ -191,6 +191,18 @@ export function packageServiceLd(site, pkg, bookable) {
 	}
 }
 
+/** Elevate Business services, one Service each. No prices, ratings, or reviews. */
+export const businessServicesLd = (site, services) => services.map((s) => ({
+	'@context': 'https://schema.org',
+	'@type': 'Service',
+	'@id': `${site.url}/business/#${s.id}`,
+	name: s.title,
+	description: s.summary,
+	url: `${site.url}/business/#${s.id}`,
+	provider: { '@id': `${site.url}/#organization` },
+	areaServed: site.areaServed.map((name) => ({ '@type': 'Place', name: `${name}, FL` })),
+}))
+
 /** FAQPage data. Google shows FAQ rich results only for some sites, but the markup still describes the page. */
 export const faqLd = (faqs) => !faqs?.length ? null : ({
 	'@context': 'https://schema.org',
