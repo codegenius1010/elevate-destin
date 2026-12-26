@@ -2,16 +2,18 @@ import React from 'react'
 import { Coffee, Mic, Sparkles, Users } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { Breadcrumbs, ButtonLink, Eyebrow, InstagramLink, PersonCard, SectionHead, TextLink, useSite } from '../components/ui.jsx'
-import { formatDate } from '../content/queries.js'
+import { FilterableList } from '../components/FilterableList.jsx'
+import { categoryLabel, formatDate } from '../content/queries.js'
 
 function EpisodeCard({ ep }) {
 	return (
 		<article className="episode-card">
 			<a href={`/podcast/${ep.slug}/`}>
-				{ep.guest?.photo && <img src={ep.guest.photo} alt="" loading="lazy" />}
+				{(ep.cover ?? ep.guest?.photo) && <img src={ep.cover ?? ep.guest.photo} alt="" loading="lazy" />}
 				<p className="episode-card__num">Episode {ep.number} · {formatDate(ep.publishedAt, 'short')}</p>
 				<h3>{ep.title}</h3>
-				<p>{ep.guest.name}{ep.business?.name ? `, ${ep.business.name}` : ''}</p>
+				<p>{ep.guest.name}{ep.business?.name ? `, ${ep.business.name}` : ''}{ep.city ? ` · ${ep.city}` : ''}</p>
+				<p className="episode-card__summary">{ep.summary}</p>
 			</a>
 		</article>
 	)
@@ -38,7 +40,7 @@ export default function Podcast({ episodes, crumbs }) {
 					<p className="podcast-hero__sub">An Elevate Destin Podcast</p>
 					<p className="podcast-hero__tagline">{podcast.tagline}</p>
 					<div className="actions">
-						<ButtonLink href="/podcast/become-a-guest/">Become a Podcast Guest</ButtonLink>
+						<ButtonLink href="/podcast/become-a-guest/">Apply to Be a Guest</ButtonLink>
 						<InstagramLink location="podcast_hero" className="text-link text-link--light" label="Follow along on Instagram" />
 					</div>
 				</div>
@@ -77,11 +79,11 @@ export default function Podcast({ episodes, crumbs }) {
 				<div className="wrap">
 					<SectionHead id="episodes-title" light eyebrow="Episodes" title={live ? <>Latest <em>episodes.</em></> : <>First episodes <em>coming soon.</em></>} intro={live ? undefined : "We're lining up our first conversations now. Follow along on Instagram to catch the premiere."} />
 					{live ? (
-						<ul className="card-grid">{episodes.map((ep) => <li key={ep.slug}><EpisodeCard ep={ep} /></li>)}</ul>
+						<FilterableList noun={{ one: 'episode', many: 'episodes' }} categoryLabel={(id) => categoryLabel(content, id)} items={episodes.map((ep) => ({ key: ep.slug, category: ep.business?.category, city: ep.city, text: [ep.title, ep.guest.name, ep.business?.name, ep.city, ep.summary, categoryLabel(content, ep.business?.category)].join(' '), node: <EpisodeCard ep={ep} /> }))} />
 					) : (
 						<div className="empty-state empty-state--dark">
 							<h3>Want to be one of our first guests?</h3>
-							<p>We're looking for local business owners, entrepreneurs, and interesting personalities with a story to tell. There's no cost to be featured.</p>
+							<p>We're looking for local business owners, entrepreneurs, and interesting personalities with a story to tell. Interviews are remote, take about 30 minutes, and are always free.</p>
 							<ButtonLink href="/podcast/become-a-guest/">Apply to be a guest</ButtonLink>
 						</div>
 					)}

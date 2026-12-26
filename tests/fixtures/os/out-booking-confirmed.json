@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "event_id": "evt_fixture_102",
+  "event_type": "podcast.booking.confirmed.v1",
+  "occurred_at": "2026-12-26T12:00:00Z",
+  "booking": {
+    "booking_ref": "booking_fixture_001",
+    "contact_ref": "contact_fixture_002",
+    "calendar_ref": "calendar_fixture_001",
+    "starts_at": "2027-01-15T16:00:00Z",
+    "time_zone": "America/Chicago",
+    "status": "confirmed",
+    "purpose": "editorial"
+  }
+}

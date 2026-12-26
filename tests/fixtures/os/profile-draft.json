@@ -1,0 +1,47 @@
+{
+  "schema_version": "1",
+  "event_id": "evt_fixture_001",
+  "event_type": "content.draft.upsert.v1",
+  "occurred_at": "2026-12-26T12:00:00Z",
+  "content": {
+    "content_id": "profile_fixture_001",
+    "revision": 1,
+    "type": "business_profile",
+    "slug": "fixture-business",
+    "title": "Example Business (test only)",
+    "public_fields": {
+      "category": "real-estate-home",
+      "city": "Destin",
+      "service_area": "Destin and Miramar Beach",
+      "summary": "Synthetic test data for a made-up home services company in Destin.",
+      "story": [
+        "This is synthetic test copy about a made-up business. It exists only to check that a profile page has enough original writing to be published. This is synthetic test copy about a made-up business. It exists only to check that a profile page has enough original writing to be published. ",
+        "This is synthetic test copy about a made-up business. It exists only to check that a profile page has enough original writing to be published. This is synthetic test copy about a made-up business. It exists only to check that a profile page has enough original writing to be published. "
+      ],
+      "offerings": [
+        "Example repairs",
+        "Example installs"
+      ],
+      "owner": {
+        "name": "Test Owner",
+        "bio": "A made-up person."
+      },
+      "website": "https://example.com/",
+      "socials": [],
+      "sponsored": false,
+      "last_verified": "2026-12-26"
+    },
+    "assets": [
+      {
+        "asset_id": "asset_fixture_001",
+        "role": "cover",
+        "url": "https://assets.example.com/cover.webp",
+        "alt": "Placeholder cover",
+        "rights_ref": "release_fixture_001"
+      }
+    ],
+    "rights_status": "approved",
+    "rights_ref": "release_fixture_001",
+    "publication_state": "draft"
+  }
+}

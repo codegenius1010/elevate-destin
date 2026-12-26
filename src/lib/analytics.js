@@ -20,6 +20,14 @@ export const EVENTS = {
 	GUEST_SUBMIT: 'podcast_guest_application_submit',
 	CONSULT_START: 'business_consultation_start',
 	CONSULT_SUBMIT: 'business_consultation_submit',
+	WEBSITE_START: 'website_request_start',
+	WEBSITE_SUBMIT: 'website_request_submit',
+	AUDIT_START: 'growth_audit_start',
+	AUDIT_SUBMIT: 'growth_audit_submit',
+	BUSINESS_CTA: 'business_cta_click',
+	BOOKING_CLICK: 'booking_link_click', // opened the calendar; only the calendar itself can confirm a booking
+	SHARE: 'share_click',
+	PROFILE_LINK: 'profile_link_click',
 	PARTNER_START: 'sponsor_inquiry_start',
 	PARTNER_SUBMIT: 'sponsor_inquiry_submit',
 	DM_CLICK: 'instagram_dm_click',
@@ -53,6 +61,23 @@ export function getUtm() {
 	try { return JSON.parse(sessionStorage.getItem(UTM_STORE) || '{}') } catch { return {} }
 }
 
+// An opaque referral code (?ref=…) from a guest or campaign link. It's sent only with a form, never to
+// analytics, so it's removed from the address before analytics loads. It doesn't prove identity or consent.
+const REF_STORE = 'ed_ref'
+export function captureRef() {
+	try {
+		const url = new URL(window.location.href)
+		const ref = url.searchParams.get('ref')
+		if (ref === null) return
+		if (/^[A-Za-z0-9_-]{6,64}$/.test(ref)) sessionStorage.setItem(REF_STORE, ref)
+		url.searchParams.delete('ref')
+		window.history.replaceState(null, '', url)
+	} catch { /* storage unavailable */ }
+}
+export function getRef() {
+	try { return sessionStorage.getItem(REF_STORE) || '' } catch { return '' }
+}
+
 const privacySignal = () => typeof navigator !== 'undefined' && (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1')
 
 export function track(name, params = {}) {
@@ -64,6 +89,7 @@ export function track(name, params = {}) {
 
 export function initAnalytics() {
 	captureUtm()
+	captureRef()
 	const id = env.VITE_GA_MEASUREMENT_ID
 	if (id && !privacySignal() && typeof window.gtag !== 'function') {
 		window.dataLayer = window.dataLayer || []

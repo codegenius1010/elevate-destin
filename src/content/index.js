@@ -6,7 +6,9 @@ import { initiatives } from './initiatives.js'
 import { episodes } from './podcast.js'
 import { businesses, spotlightCategories } from './businesses.js'
 import { services } from './services.js'
+import { catalog } from './catalog.js'
 import { forms } from './forms.js'
+import { importedBusinesses, importedEpisodes } from './imported.js'
 import { blogClusters, posts } from './blog.js'
 import { dateNights, amenities, packages, addOns, availabilityTemplate, bookingTerms, occasions, campaigns, dateNightFaqs, whoFor, eveningFlow, gallery as dateNightGallery } from './date-nights.js'
 import whiteSocialManifest from './media/white-social-2026.js'
@@ -46,10 +48,12 @@ export const content = {
 	podcast: podcastSettings,
 	events,
 	initiatives,
-	episodes,
-	businesses,
+	// Hand-written entries, then approved entries imported from Elevate OS (scripts/os-content.mjs).
+	episodes: [...episodes, ...importedEpisodes],
+	businesses: [...businesses, ...importedBusinesses],
 	spotlightCategories,
 	services,
+	catalog,
 	forms,
 	blog: { clusters: blogClusters, posts },
 	dateNights: { settings: dateNights, amenities, packages, addOns, availabilityTemplate, bookingTerms, occasions, campaigns, faqs: dateNightFaqs, whoFor, eveningFlow, gallery: dateNightGallery },

@@ -11,7 +11,7 @@ export function Eyebrow({ children, light = false }) {
 	return <p className={`eyebrow${light ? ' eyebrow--light' : ''}`}><span aria-hidden="true" />{children}</p>
 }
 
-/** Photo and first-person bio: the podcast host and the person behind Elevate Business. */
+/** Photo and first-person bio: the podcast host and the founder of the business side. */
 export function PersonCard({ person }) {
 	const { name, headline, bio, image, credentials } = person
 	return (
@@ -63,7 +63,7 @@ export function InstagramLink({ location, className = 'text-link', label }) {
 	const { handle, profileUrl } = content.site.instagram
 	return (
 		<a className={className} href={profileUrl} target="_blank" rel="noopener noreferrer" data-track={EVENTS.INSTAGRAM} data-track-location={location}>
-			<Instagram size={17} aria-hidden="true" /><span>{label ?? `@${handle}`}</span><span className="sr-only"> on Instagram (opens in a new tab)</span>
+			<Instagram size={17} aria-hidden="true" /><span>{label ?? `@${handle}`}</span><span className="sr-only">{/instagram/i.test(label ?? '') ? '' : ' on Instagram'} (opens in a new tab)</span>
 		</a>
 	)
 }

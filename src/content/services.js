@@ -1,9 +1,8 @@
-// Elevate Business services and the groups they appear in on /business/.
+// Business services and the categories they appear in on /business/ and its service pages.
 // status: 'available' | 'hidden'  (set 'hidden' to pause a service; the page, form, and structured data follow)
 // Never add pricing, savings claims, rates, or partner names until approved in writing.
-// The homepage previews the services listed in HOME_SERVICES (src/pages/Home.jsx) in this order,
-// so new services go at the end. The order on /business/ comes from `serviceGroups` below.
-// `page` is reserved for future dedicated landing pages (e.g. '/business/websites/').
+// The order on the website comes from `serviceGroups` below, and each group's `page` is where its
+// services are described in full.
 
 export const services = [
 	{
@@ -107,37 +106,101 @@ export const services = [
 		benefits: ['Good applicants hear back right away', 'Less back-and-forth to schedule interviews', 'You make every hiring decision'],
 		page: null,
 	},
+	{
+		id: 'ai-receptionist',
+		status: 'available',
+		icon: 'phone',
+		title: 'AI Receptionist and Website Chat',
+		summary: 'Answers common questions, takes messages and helps book appointments when you can\'t pick up.',
+		gets: ['A script built from your services, hours and policies', 'Answers to the questions you choose', 'Appointment booking, where your calendar supports it', 'A clear handoff to a person whenever a caller asks', 'Test calls with you before it goes live'],
+		benefits: ['After-hours callers get help instead of a voicemail', 'You start the day with organized messages', 'You decide what it can and can\'t say'],
+		note: 'Callers are told they\'re speaking with an automated assistant. Phone and usage charges are explained before you commit.',
+		page: null,
+	},
+	{
+		id: 'bi-integration',
+		status: 'available',
+		icon: 'chart',
+		title: 'Dashboards and Integrations',
+		summary: 'Connect the tools you already use and see the numbers that matter in one place.',
+		gets: ['A review of the tools and reports you have now', 'Connections between systems, where they support it', 'A simple dashboard for the numbers you choose', 'Custom automation, scoped and quoted first'],
+		benefits: ['Less copying from one system to another', 'You can answer "how are we doing?" without a spreadsheet hunt', 'You know the scope and cost before work starts'],
+		page: null,
+	},
 ]
 
-// `id` is the anchor on /business/. `problems` are the "Sound familiar?" links that point to the group.
+// `id` is the anchor on /business/. `problems` are the "Sound familiar?" links that point to the category.
+// `page` describes the category's services in full; a category without one asks for a consultation instead.
 export const serviceGroups = [
 	{
-		id: 'never-miss-a-lead',
-		title: 'Never miss a lead',
-		intro: 'Answer faster, follow up every time, and stop losing work to silence.',
-		problems: ["I miss calls when I'm on a job.", 'I send quotes and never hear back.'],
-		services: ['ai-automation', 'estimate-follow-up'],
+		id: 'automation',
+		icon: 'sparkles',
+		title: 'AI and Business Automation',
+		outcome: 'Capture more of the calls and inquiries you already get.',
+		intro: 'An AI receptionist, missed-call text-back, online booking and reminders, set up around how you work.',
+		problems: ["I miss calls when I'm on a job.", "I'm always chasing payments."],
+		services: ['ai-receptionist', 'ai-automation', 'invoice-reminders', 'hiring-helper'],
+		page: '/business/automation/',
 	},
 	{
-		id: 'get-found',
-		title: 'Get found',
-		intro: 'Show up when locals and visitors search, then make it easy to choose you.',
-		problems: ["People can't find us on Google.", "Our website looks dated, or we don't have one."],
-		services: ['local-seo', 'websites', 'website-management'],
+		id: 'follow-up',
+		icon: 'user-check',
+		title: 'Lead Follow-Up and Win-Back',
+		outcome: 'Turn old quotes and past customers into new conversations.',
+		intro: 'Friendly, permission-based check-ins that go out on time and stop when someone answers.',
+		problems: ['I send quotes and never hear back.', 'Old customers never come back.'],
+		services: ['estimate-follow-up', 'win-back'],
+		page: '/business/automation/',
 	},
 	{
-		id: 'stay-visible',
-		title: 'Stay visible',
-		intro: 'Keep your business in front of the people who already like it.',
-		problems: ["I don't have time to post.", 'Old customers never come back.'],
-		services: ['social-media', 'win-back'],
+		id: 'content',
+		icon: 'clapperboard',
+		title: 'Social Media and Content',
+		outcome: 'Stay visible without spending your evenings on it.',
+		intro: 'Photography, short video, captions and scheduling. Nothing is posted until you approve it.',
+		problems: ["I don't have time to post."],
+		services: ['social-media'],
+		page: '/business/marketing/',
 	},
 	{
-		id: 'run-smoother',
-		title: 'Run smoother',
-		intro: 'Spend less time chasing money, fees and applicants.',
-		problems: ["I'm always chasing payments.", "I can't find good help."],
-		services: ['invoice-reminders', 'merchant-services', 'hiring-helper'],
+		id: 'web',
+		icon: 'monitor',
+		title: 'Websites and Management',
+		outcome: 'Give customers a clear reason to call.',
+		intro: 'A mobile-friendly website with hosting and standard maintenance included, so it stays current.',
+		problems: ["Our website looks dated, or we don't have one."],
+		services: ['websites', 'website-management'],
+		page: '/business/websites/',
+	},
+	{
+		id: 'visibility',
+		icon: 'map-pin',
+		title: 'Local SEO and Reviews',
+		outcome: 'Be easier to find, and easier to trust.',
+		intro: 'Your Google Business Profile, local listings and review requests, looked after consistently.',
+		problems: ["People can't find us on Google."],
+		services: ['local-seo'],
+		page: '/business/marketing/',
+	},
+	{
+		id: 'payments',
+		icon: 'credit-card',
+		title: 'Merchant Services',
+		outcome: 'Understand what you pay to take cards.',
+		intro: 'A free look at your processing costs in plain English, and options to compare before you change anything.',
+		problems: ["I can't tell what card fees are costing me."],
+		services: ['merchant-services'],
+		page: null,
+	},
+	{
+		id: 'insight',
+		icon: 'chart',
+		title: 'Dashboards and Integrations',
+		outcome: 'Get your tools working together.',
+		intro: 'Connected systems, simple reporting and custom automation, scoped before any work begins.',
+		problems: ['My systems don\'t talk to each other.'],
+		services: ['bi-integration'],
+		page: '/business/automation/',
 	},
 ]
 
@@ -145,3 +208,9 @@ export const serviceGroups = [
 export const groupServices = (list, groups = serviceGroups) => groups
 	.map((g) => ({ ...g, services: g.services.map((id) => list.find((s) => s.id === id && s.status !== 'hidden')).filter(Boolean) }))
 	.filter((g) => g.services.length)
+
+/** Where a service is described: its card on a service page, or its category on /business/. */
+export const serviceUrl = (id) => {
+	const g = serviceGroups.find((x) => x.services.includes(id))
+	return g?.page ? `${g.page}#${id}` : `/business/#${g?.id}`
+}

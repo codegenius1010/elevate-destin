@@ -3,9 +3,9 @@
 // form, so a submission is never accepted without somewhere to send it.
 import { env } from './env.js'
 
-const KEY = { guest: 'GUEST', consultation: 'CONSULTATION', partner: 'PARTNER', priority: 'DATE_NIGHTS' }
+const KEY = { guest: 'GUEST', consultation: 'CONSULTATION', website: 'CONSULTATION', audit: 'CONSULTATION', partner: 'PARTNER', priority: 'DATE_NIGHTS' }
 // Each form carries a segment so the CRM (e.g. GoHighLevel) keeps audiences separate.
-export const SEGMENTS = { guest: 'podcast-guests', consultation: 'business-prospects', partner: 'partners', priority: 'date-nights' }
+export const SEGMENTS = { guest: 'podcast-guests', consultation: 'business-prospects', website: 'business-prospects', audit: 'business-prospects', partner: 'partners', priority: 'date-nights' }
 
 export function formEndpoint(kind) {
 	return env[`VITE_FORM_ENDPOINT_${KEY[kind]}`] || env.VITE_FORM_ENDPOINT || null

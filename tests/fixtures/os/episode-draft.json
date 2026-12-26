@@ -1,0 +1,41 @@
+{
+  "schema_version": "1",
+  "event_id": "evt_fixture_004",
+  "event_type": "content.draft.upsert.v1",
+  "occurred_at": "2026-12-26T12:00:00Z",
+  "content": {
+    "content_id": "episode_fixture_001",
+    "revision": 1,
+    "type": "podcast_episode",
+    "slug": "fixture-episode",
+    "title": "Example Episode (test only)",
+    "public_fields": {
+      "number": 9001,
+      "published_on": "2026-12-26",
+      "city": "Destin",
+      "summary": "Synthetic test data for an interview that never happened.",
+      "guest": {
+        "name": "Test Guest",
+        "role": "Owner"
+      },
+      "business": {
+        "name": "Example Business (test only)",
+        "category": "real-estate-home",
+        "profile_slug": "fixture-business"
+      },
+      "youtube_id": "fixture0001",
+      "duration_minutes": 30,
+      "chapters": [
+        {
+          "time": "00:00",
+          "title": "Start"
+        }
+      ],
+      "sponsored": false
+    },
+    "assets": [],
+    "rights_status": "approved",
+    "rights_ref": "release_fixture_002",
+    "publication_state": "draft"
+  }
+}

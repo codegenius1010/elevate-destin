@@ -1,6 +1,6 @@
 import React from 'react'
 import { Layout } from '../components/Layout.jsx'
-import { ButtonLink, JoinButton, PageHero, SectionHead } from '../components/ui.jsx'
+import { ButtonLink, JoinButton, PageHero, SectionHead, TextLink } from '../components/ui.jsx'
 import { EventCard, NoUpcoming, UpcomingFeature } from '../components/events.jsx'
 
 export default function Events({ upcoming, past, crumbs }) {
@@ -35,6 +35,16 @@ export default function Events({ upcoming, past, crumbs }) {
 						<p>We partner with local venues, brands, and organizations to create memorable nights, and to give back while we're at it.</p>
 					</div>
 					<ButtonLink href="/partners/?type=event-sponsor" variant="ink">Partner with us</ButtonLink>
+				</div>
+			</section>
+
+			<section className="section section--paper section--tight" aria-labelledby="dates-title">
+				<div className="wrap split-cta">
+					<div>
+						<h2 id="dates-title" className="h3-size">Planning an evening for two?</h2>
+						<p>Elevate Date Nights is a private Destin date night with a hot tub, cold plunge and firepit, for one couple at a time.</p>
+					</div>
+					<TextLink href="/date-nights/">Explore Date Nights</TextLink>
 				</div>
 			</section>
 		</Layout>

@@ -1,8 +1,8 @@
 import React, { useEffect, useId, useRef, useState } from 'react'
-import { AlertCircle, CheckCircle2, Mail, Send } from 'lucide-react'
+import { AlertCircle, CalendarDays, CheckCircle2, Mail, Send } from 'lucide-react'
 import { useSite } from './ui.jsx'
 import { formEndpoint, submitForm } from '../lib/forms.js'
-import { getUtm, track, EVENTS } from '../lib/analytics.js'
+import { getRef, getUtm, track, EVENTS } from '../lib/analytics.js'
 import { isDev } from '../lib/env.js'
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
@@ -60,7 +60,7 @@ function ContactFallback({ title, include }) {
  * Config-driven, accessible inquiry form.
  * fields: [{ name, label, type, required, autoComplete, options, hint, maxLength, wide }]
  */
-export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill, trackParams, instagramLink }) {
+export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent, successTitle, successText, fallbackTitle, fallbackInclude, prefill, trackParams, instagramLink, booking, bookingText }) {
 	const uid = useId()
 	const { content } = useSite()
 	const configured = Boolean(formEndpoint(kind))
@@ -69,6 +69,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 	const [submitted, setSubmitted] = useState(false)
 	const [state, setState] = useState('idle') // idle | sending | success | error
 	const started = useRef(false)
+	const submissionId = useRef('') // the same for every retry, so a repeat can be recognized
 	const loadedAt = useRef(0)
 	const honeypot = useRef(null)
 	const summaryRef = useRef(null)
@@ -120,9 +121,10 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 		}
 		if (honeypot.current?.value || Date.now() - loadedAt.current < MIN_FILL_MS) { setState('error'); return }
 		setState('sending')
+		submissionId.current ||= window.crypto?.randomUUID?.() ?? ''
 		try {
 			// _hp and _elapsedMs let the server repeat the spam checks for requests that skip this page.
-			await submitForm(kind, { ...values, page: window.location.pathname, utm: getUtm(), submittedAt: new Date().toISOString(), _hp: honeypot.current?.value ?? '', _elapsedMs: Date.now() - loadedAt.current })
+			await submitForm(kind, { ...values, page: window.location.pathname, utm: getUtm(), ref: getRef(), submissionId: submissionId.current, submittedAt: new Date().toISOString(), _hp: honeypot.current?.value ?? '', _elapsedMs: Date.now() - loadedAt.current })
 			setState('success')
 			track(submitEvent, { form: kind, ...eventParams() })
 		} catch {
@@ -136,6 +138,12 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 				<CheckCircle2 size={32} aria-hidden="true" />
 				<h3>{successTitle.replace('{name}', () => String(values.fullName ?? '').trim().split(/\s+/)[0])}</h3>
 				<p>{successText}</p>
+				{content.site.booking[booking] && (
+					<div className="form-success__booking">
+						<p>{bookingText ?? 'Want to save a step? Pick a time to talk now.'} Your time is booked only once the calendar confirms it.</p>
+						<a className="btn btn--primary" href={content.site.booking[booking]} target="_blank" rel="noopener noreferrer" data-track={EVENTS.BOOKING_CLICK} data-track-calendar={booking}><span>Choose a time</span><CalendarDays size={18} aria-hidden="true" /><span className="sr-only"> (opens in a new tab)</span></a>
+					</div>
+				)}
 			</div>
 		)
 	}
@@ -227,7 +235,7 @@ export function InquiryForm({ kind, fields, submitLabel, startEvent, submitEvent
 			<button type="submit" className="btn btn--primary" disabled={state === 'sending'}>
 				<span>{state === 'sending' ? 'Sending…' : submitLabel}</span><Send size={18} aria-hidden="true" />
 			</button>
-			{instagramLink && <p className="form__alt">Prefer Instagram? <a href={content.site.instagram.dmUrl} target="_blank" rel="noopener noreferrer" data-track={EVENTS.DM_CLICK} data-track-location="consultation_form">Message @{content.site.instagram.handle}<span className="sr-only"> (opens Instagram in a new tab)</span></a></p>}
+			{instagramLink && <p className="form__alt">Prefer Instagram? <a href={content.site.instagram.dmUrl} target="_blank" rel="noopener noreferrer" data-track={EVENTS.DM_CLICK} data-track-location={`${kind}_form`}>Message @{content.site.instagram.handle}<span className="sr-only"> (opens Instagram in a new tab)</span></a></p>}
 		</form>
 	)
 }

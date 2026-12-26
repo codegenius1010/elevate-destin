@@ -2,11 +2,17 @@ import React from 'react'
 import { ExternalLink, MapPin, Phone, Mail } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { Breadcrumbs, Eyebrow, SectionHead, useSite } from '../components/ui.jsx'
-import { categoryLabel } from '../content/queries.js'
+import { ShareButton } from '../components/ShareButton.jsx'
+import { CheckList } from '../components/business.jsx'
+import { ButtonLink } from '../components/ui.jsx'
+import { categoryLabel, formatDate } from '../content/queries.js'
+import { EVENTS } from '../lib/analytics.js'
 
 /** Template for a published Local Spotlight profile (/local-spotlight/<slug>/). */
-export default function BusinessProfile({ b, episodes, crumbs }) {
+export default function BusinessProfile({ b, episodes, related = [], crumbs }) {
 	const { content } = useSite()
+	const { site } = content
+	const fix = site.contactEmail ? `mailto:${site.contactEmail}?subject=${encodeURIComponent(`Correction: ${b.name}`)}` : site.instagram.dmUrl
 	return (
 		<Layout>
 			<section className={`event-hero${b.cover ? '' : ' event-hero--type'}`} aria-labelledby="page-title">
@@ -27,6 +33,7 @@ export default function BusinessProfile({ b, episodes, crumbs }) {
 					<div className="episode-main">
 						<h2 id="story-title">The story</h2>
 						{b.story.map((p) => <p key={p.slice(0, 30)}>{p}</p>)}
+						{b.offerings?.length > 0 && <><h2 className="h3-size">What they offer</h2><CheckList items={b.offerings} className="tick-list" /></>}
 						{b.owner?.name && (
 							<div className="owner">
 								{b.owner.photo && <img src={b.owner.photo} alt={b.owner.name} loading="lazy" width="160" height="160" />}
@@ -38,12 +45,16 @@ export default function BusinessProfile({ b, episodes, crumbs }) {
 					<aside className="episode-aside">
 						<h2 className="h3-size">Visit {b.name}</h2>
 						<ul className="link-list">
+							{!b.address && b.serviceArea && <li><MapPin size={16} aria-hidden="true" /> Serves {b.serviceArea}</li>}
 							{b.address && <li><MapPin size={16} aria-hidden="true" /> {b.address}, {b.city}, FL</li>}
 							{b.phone && <li><Phone size={16} aria-hidden="true" /> <a href={`tel:${b.phone.replace(/[^\d+]/g, '')}`}>{b.phone}</a></li>}
 							{b.email && <li><Mail size={16} aria-hidden="true" /> <a href={`mailto:${b.email}`}>{b.email}</a></li>}
-							{b.website && <li><a href={b.website} target="_blank" rel="noopener noreferrer">Website <ExternalLink size={14} aria-hidden="true" /></a></li>}
+							{b.website && <li><a href={b.website} target="_blank" rel="noopener noreferrer" data-track={EVENTS.PROFILE_LINK} data-track-kind="website">Website <ExternalLink size={14} aria-hidden="true" /></a></li>}
 							{b.socials?.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label} <ExternalLink size={14} aria-hidden="true" /></a></li>)}
 						</ul>
+						{b.clips?.length > 0 && <><h3>Short clips</h3><ul className="link-list">{b.clips.map((c) => <li key={c.url}><a href={c.url} target="_blank" rel="noopener noreferrer">{c.title} <ExternalLink size={14} aria-hidden="true" /></a></li>)}</ul></>}
+						<ShareButton title={b.name} kind="business_profile" />
+						<p className="fine-print">{b.lastVerified && <>Details checked {formatDate(b.lastVerified, 'short')}. </>}See a mistake? <a href={fix}>Tell us and we'll fix it</a>.</p>
 					</aside>
 				</div>
 			</section>
@@ -56,7 +67,15 @@ export default function BusinessProfile({ b, episodes, crumbs }) {
 					</div>
 				</section>
 			)}
-			<p className="wrap fine-print">{b.sponsored ? 'This is a paid, sponsored placement.' : 'This is an editorial feature. Elevate Destin was not paid to publish it.'}</p>
+			{related.length > 0 && (
+				<section className="section section--stone section--tight" aria-labelledby="related-title">
+					<div className="wrap"><SectionHead id="related-title" eyebrow="Local Spotlight" title="More local businesses" /><ul className="guest-list">{related.map((r) => <li key={r.slug}><a href={`/local-spotlight/${r.slug}/`}><strong>{r.name}</strong><span>{categoryLabel(content, r.category)} · {r.city}</span></a></li>)}</ul></div>
+				</section>
+			)}
+			<section className="section section--paper section--tight">
+				<div className="wrap split-cta"><p className="h3-size">Have a local story of your own?</p><ButtonLink href="/podcast/become-a-guest/" variant="ink">Apply to Be a Guest</ButtonLink></div>
+			</section>
+			<p className="wrap fine-print editorial-line">{b.sponsored ? 'This is a paid, sponsored placement.' : 'This is an editorial feature. Elevate Destin was not paid to publish it.'}</p>
 		</Layout>
 	)
 }

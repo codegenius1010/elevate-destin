@@ -42,6 +42,8 @@ Paths without a trailing slash (e.g. `/date-nights`) are served by Vercel with t
    - `join_click`
    - `podcast_guest_application_submit`
    - `business_consultation_submit`
+   - `website_request_submit`
+   - `growth_audit_submit`
    - `sponsor_inquiry_submit`
    - `date_night_priority_signup`
    - (after booking launch) `date_night_booking_complete`
@@ -60,11 +62,18 @@ Defined in `src/lib/analytics.js`. Most fire through `data-track` attributes on 
 | `event_rsvp_click` | The RSVP/DM call to action on an upcoming event is clicked |
 | `gallery_open`, `gallery_navigate`, `video_play` | Recap engagement |
 | `podcast_episode_play` | An episode video starts |
-| `*_start` / `*_submit` for the guest, consultation, and sponsor forms | First interaction with a form / **successful** delivery (only after the endpoint returns 2xx) |
+| `*_start` / `*_submit` for the guest, consultation, website request, growth audit, and sponsor forms | First interaction with a form / **successful** delivery (only after the endpoint returns 2xx) |
+| `business_cta_click` | A business call to action is clicked |
+| `booking_link_click` | The calendar was opened. **Not** a booking: only the calendar can confirm one |
+| `share_click`, `profile_link_click` | A page is shared, or a link on a business profile is followed |
 | `date_night_view`, `date_night_package_view` | Date Nights page views |
 | `date_night_priority_click` | A "Join the Priority List" button is clicked (`package` shows which) |
 | `date_night_priority_start`, `date_night_priority_signup` | Priority form started / successfully delivered. Parameters: `form`, `package`, `occasion` and UTMs only; never names, emails, or phone numbers. |
 | `date_night_booking_start`, `…_booking_complete`, `…_add_on_purchase`, `…_gift_card_purchase`, `…_valentines_conversion`, `…_founding_conversion` | **Reserved for live booking.** Completion and purchase events must be sent server-side, from the verified payment webhook, never from the browser. |
+
+## Referral codes
+
+`?ref=code` (6 to 64 letters, numbers, `_` or `-`) is kept for the session and sent with forms only. It is removed from the address before analytics loads, so it never reaches GA4. Use a random code, never a name or email.
 
 ## UTM conventions
 

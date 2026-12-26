@@ -11,6 +11,18 @@ Date Nights has its own checklist: [DATE_NIGHT_LAUNCH_CHECKLIST.md](DATE_NIGHT_L
 - [ ] **Photo approval**: the 45 photos and 2 videos in the "Ready" folder are published. Confirm that everyone pictured is OK with web use (see the checklist in `MEDIA_ASSET_GUIDE.md`).
 - [ ] **NYE 2026 details**: the page currently says "private residence in Destin" and "details to be announced." Update `events.js` only with confirmed details. Never add the address.
 
+## Business and podcast launch: needs the owner
+
+Setup steps: [BUSINESS_AND_PODCAST_SETUP.md](BUSINESS_AND_PODCAST_SETUP.md). Open decisions: [PROGRESS.md](PROGRESS.md).
+
+- [ ] GoHighLevel fields, pipelines and two workflows built
+- [ ] Variables set in Preview, and one test of each form checked in GoHighLevel
+- [ ] Privacy page wording approved
+- [ ] Website prices and written terms approved (or launch with "Request a quote")
+- [ ] Merge approved, variables copied to Production, one live test of each form
+
+**Roll back:** in Vercel, open the previous production deployment and choose Instant Rollback, then revert the merge commit. To turn off only the forms, empty their `VITE_FORM_ENDPOINT_*` variable and redeploy.
+
 ## Recommended before launch
 
 - [ ] `VITE_GA_MEASUREMENT_ID` set, and key events marked (see `SEO_AND_ANALYTICS.md`)
@@ -23,7 +35,7 @@ Date Nights has its own checklist: [DATE_NIGHT_LAUNCH_CHECKLIST.md](DATE_NIGHT_L
 
 ```sh
 npm ci
-npm run check     # build + 44 tests: content rules, booking engine, built-site leaks, links, alt text, titles
+npm run check     # build + tests: content rules, forms, Elevate OS contract, booking engine, built-site leaks, links, alt text, titles
 ```
 
 The tests fail on any of these:

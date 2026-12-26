@@ -33,6 +33,8 @@ You need Node 20 or newer. The media script also needs `ffmpeg` on your PATH, bu
 | `scripts/process-media.mjs` | Image and video optimization. |
 | `scripts/prerender.mjs` | Build step that writes `dist/**/index.html`, `404.html`, `sitemap.xml`, and `robots.txt`. |
 | `server/date-nights/` | The Date Nights booking engine: rules, holds, payments, gift cards, and reporting. It is **not** bundled into the website. |
+| `server/business/`, `server/podcast/`, `api/` | The form endpoints, which deliver to GoHighLevel. See [docs/BUSINESS_AND_PODCAST_SETUP.md](docs/BUSINESS_AND_PODCAST_SETUP.md). |
+| `server/integration/`, `content-store/` | Reviewed content and prices from Elevate OS. See [docs/integrations/elevate-os-contract.md](docs/integrations/elevate-os-contract.md). |
 | `ops/` | **Private** owner data (launch gates and financial assumptions). Never deployed. |
 | `public/media/` | Optimized, approved media served by the site. |
 | `tests/` | `node:test` suites. |
@@ -55,6 +57,7 @@ Copy `.env.example` to `.env` and fill in what you have. Every `VITE_` value is 
   npm run media -- --collection white-social-2026 --src "C:/path/to/approved/folder"
   ```
 - **Write the next blog article:** ask Claude Code to use the `seo-blog` skill, or run `npm run blog:next` to see the queue. See [docs/BLOG_GUIDE.md](docs/BLOG_GUIDE.md).
+- **See what's built and what's open:** [docs/PROGRESS.md](docs/PROGRESS.md).
 - **Before going live:** see [docs/LAUNCH_CHECKLIST.md](docs/LAUNCH_CHECKLIST.md).
 - **Date Nights:** start with [docs/DATE_NIGHT_EXPERIENCE_PLAN.md](docs/DATE_NIGHT_EXPERIENCE_PLAN.md). Public booking stays off until every gate in `ops/launch-readiness.json` is confirmed. The build enforces this.
 

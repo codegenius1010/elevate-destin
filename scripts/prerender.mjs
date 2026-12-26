@@ -19,6 +19,16 @@ if (errors.length) {
 	process.exit(1)
 }
 
+// 1a. Records from Elevate OS: test data never ships.
+const { createFileStore } = await import(pathToFileURL(join(root, 'server/integration/store.js')).href)
+const { publicationState } = await import(pathToFileURL(join(root, 'server/integration/to-site.js')).href)
+const osRecords = createFileStore(join(root, 'content-store')).listContent()
+const testRecords = osRecords.filter((r) => /fixture/i.test(JSON.stringify([r.content_id, r.slug])))
+if (testRecords.length) {
+	console.error(`  error    content-store/ holds test records: ${testRecords.map((r) => r.content_id).join(', ')}`)
+	process.exit(1)
+}
+
 // 1b. Launch gates: nothing may be bookable or sold while any gate is unconfirmed.
 const { readLaunchGates, assertLaunchReady } = await import(pathToFileURL(join(root, 'server/date-nights/launch-gates.js')).href)
 const dn = siteContent.dateNights
@@ -59,6 +69,10 @@ const today = new Date(now).toISOString().slice(0, 10)
 const urls = routes.filter((r) => r.sitemap).map((r) => `  <url><loc>${url}${r.path}</loc><lastmod>${r.lastmod ?? today}</lastmod>${r.priority ? `<priority>${r.priority}</priority>` : ''}</url>`)
 writeFileSync(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`)
 writeFileSync(join(dist, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${url}/sitemap.xml\n`)
+
+// 3b. What's live from Elevate OS (IDs, revisions and URLs only), so it can confirm its publications.
+mkdirSync(join(dist, 'integration'), { recursive: true })
+writeFileSync(join(dist, 'integration/publication-state.json'), `${JSON.stringify(publicationState(osRecords, { siteUrl: url, generatedAt: new Date(now).toISOString() }))}\n`)
 
 rmSync(join(root, '.ssr'), { recursive: true, force: true })
 console.log(`\nPrerendered ${routes.length} routes + 404.html, sitemap.xml (${urls.length} URLs), robots.txt`)

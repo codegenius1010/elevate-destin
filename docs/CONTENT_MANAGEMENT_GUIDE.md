@@ -38,17 +38,19 @@ Record only what is documented. `outcomes` (such as toys collected or dollars ra
 
 ## Local spotlight (`businesses.js`)
 
-Add a business only after the interview or feature has actually happened and the owner has approved the text. Each profile needs a real story (at least 400 characters), the category, and the website or Instagram the owner wants linked. `/local-spotlight/` stays `noindex` until the first business is published.
+Add a business only after the interview or feature has actually happened and the owner has approved the text. Each profile needs a real story (at least 400 characters), the category, and the website or Instagram the owner wants linked. `city`, `offerings`, `photos`, `episodes` and `lastVerified` are optional and appear when filled in. `/local-spotlight/` stays `noindex` until the first business is published, and gains search and filters as it grows. Profiles and episodes can also arrive from Elevate OS: see [the contract](integrations/elevate-os-contract.md). Never edit `imported.js` by hand.
 
 ## Business services (`services.js`)
 
-Each service has a summary, `gets` ("What you get") and `benefits` ("Why it helps"). `serviceGroups` in the same file sets the four groups on `/business/`, their order, and the "Sound familiar?" links. The bio near the form is `businessLead` in `site.js`. To pause a service, set its `status` to `hidden`: the page, consultation form and structured data all follow.
+Each service has a summary, `gets` ("What you get") and `benefits` ("Why it helps"). `serviceGroups` in the same file sets the seven categories on `/business/`, the page each one's details live on, and the "Sound familiar?" links. Page copy for `/business/automation/`, `/business/marketing/`, `/business/websites/` and `/business/growth-audit/` is in `business-pages.js`. The bio near the form is `businessLead` in `site.js`. To pause a service, set its `status` to `hidden`: the page, consultation form and structured data all follow.
 
-Services list outcomes, not prices. Validation rejects dollar amounts, percentages and guarantees in service copy, because no pricing has been approved. Don't add claims about merchant services savings or rates, or name a processor, until they are verified in writing. Keep the commission note on that card.
+Services list outcomes, not prices. Validation rejects dollar amounts, percentages and guarantees in service copy, because no service pricing has been approved. Website plan prices are separate: see [Approving website prices](BUSINESS_AND_PODCAST_SETUP.md#approving-website-prices). Don't add claims about merchant services savings or rates, or name a processor, until they are verified in writing. Keep the commission note on that card.
 
-### Consultation form
+### Business forms
 
-The form posts to `api/consultation.js`, which saves the contact in GoHighLevel and then calls the "Business: new request" workflow's Inbound Webhook (`GHL_BUSINESS_WEBHOOK_URL`). That workflow sends the reply and adds the request to the pipeline. If you change the keys in `webhookPayload`, choose a new sample request in the workflow trigger. The choices and the texting consent wording live in `src/content/consultation.js`. The GoHighLevel custom field names are in `server/business/consultation.js` and must match the fields in GoHighLevel exactly. The form replaces the Instagram instructions only when `VITE_FORM_ENDPOINT_CONSULTATION` is set at build time.
+Setup, tags and workflows are in [BUSINESS_AND_PODCAST_SETUP.md](BUSINESS_AND_PODCAST_SETUP.md). The consultation, website request and growth audit forms share one endpoint.
+
+Each form posts to `api/consultation.js`, which saves the contact in GoHighLevel and then calls the "Business: new request" workflow's Inbound Webhook (`GHL_BUSINESS_WEBHOOK_URL`). That workflow sends the reply and adds the request to the pipeline. If you change the keys in `webhookPayload`, choose a new sample request in the workflow trigger. The choices and the texting consent wording live in `src/content/consultation.js`. The GoHighLevel custom field names are in `server/business/consultation.js` and must match the fields in GoHighLevel exactly. The forms replace the Instagram instructions only when `VITE_FORM_ENDPOINT_CONSULTATION` is set at build time.
 
 ## Forms (`forms.js`)
 

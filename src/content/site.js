@@ -2,6 +2,10 @@
 import { env } from '../lib/env.js'
 
 const INSTAGRAM_HANDLE = 'elevatedestin'
+const httpsUrl = (v) => (/^https:\/\/[^\s]+$/.test(v ?? '') ? v : null)
+
+// The public name of the business side. A proposed label, not a legal entity; change it here to change it everywhere.
+const BUSINESS_BRAND = 'Elevate Destin for Business'
 
 export const site = {
 	name: 'Elevate Destin',
@@ -14,6 +18,9 @@ export const site = {
 	areaServed: ['Destin', 'Miramar Beach', 'Santa Rosa Beach', '30A', 'Fort Walton Beach', 'Niceville'],
 	defaultOgImage: '/media/events/white-social-2026/ws-10-og.jpg',
 	contactEmail: env.VITE_CONTACT_EMAIL || null, // Shown as a fallback contact when set.
+	businessBrand: BUSINESS_BRAND,
+	// Public GoHighLevel calendar links, shown after a form is sent successfully. Hidden until set.
+	booking: { podcast: httpsUrl(env.VITE_BOOKING_URL_PODCAST), business: httpsUrl(env.VITE_BOOKING_URL_BUSINESS) },
 
 	instagram: {
 		handle: INSTAGRAM_HANDLE,
@@ -34,12 +41,21 @@ export const site = {
 
 	// Main navigation. Set visible: false to hide an item until it is ready.
 	navigation: [
-		{ label: 'Social Events', href: '/events/', visible: true },
-		{ label: 'Date Nights', href: '/date-nights/', visible: true },
-		{ label: 'Podcast', href: '/podcast/', visible: true },
+		{ label: 'Events', href: '/events/', visible: true },
+		{ label: 'Beyond the Beach', href: '/podcast/', visible: true },
 		{ label: 'Discover Local', href: '/local-spotlight/', visible: true },
-		{ label: 'For Businesses', href: '/business/', visible: true },
+		{ label: 'About', href: '/about/', visible: true },
 		{ label: 'Blog', href: '/blog/', visible: true },
+		{ label: 'For Businesses', href: '/business/', visible: true, highlight: true },
+	],
+	// Navigation on the business pages.
+	businessNavigation: [
+		{ label: 'Services', href: '/business/#services' },
+		{ label: 'Websites', href: '/business/websites/' },
+		{ label: 'Automation', href: '/business/automation/' },
+		{ label: 'Marketing', href: '/business/marketing/' },
+		{ label: 'Free Growth Audit', href: '/business/growth-audit/' },
+		{ label: 'Founder', href: '/business/#founder' },
 	],
 
 	divisions: [
@@ -73,11 +89,11 @@ export const site = {
 		},
 		{
 			id: 'business',
-			name: 'Elevate Business',
-			line: 'Connect, collaborate, and grow.',
+			name: BUSINESS_BRAND,
+			line: 'More customers. Less busywork.',
 			text: 'Websites, marketing, local SEO, payments, and automation for local businesses, from people who live and work here.',
 			href: '/business/',
-			cta: 'Business solutions',
+			cta: 'Grow your business',
 			image: 'ws-24',
 		},
 	],
@@ -95,7 +111,7 @@ export const businessLead = {
 	bio: [
 		"I've spent 20 years in technology, from writing software to leading data and AI teams, much of it in insurance and financial services.",
 		"I've connected systems that didn't talk to each other, automated work people were doing by hand, and built AI tools that answer questions and save time.",
-		'Elevate Business brings that experience to local owners, in plain English and at a size that makes sense for you.',
+		`${BUSINESS_BRAND} brings that experience to local owners, in plain English and at a size that makes sense for you.`,
 	],
 	credentials: 'M.S. in Systems Engineering, National University. Big Data and Social Analytics Certificate, MIT.',
 }
@@ -107,6 +123,11 @@ export const podcastSettings = {
 	tagline: 'The people, stories, and businesses behind the Emerald Coast.',
 	description: 'A video podcast where we sit down with local business owners, entrepreneurs, and interesting personalities, so our community can get to know the people behind the places they love.',
 	status: 'coming-soon', // 'coming-soon' | 'live'
+	// What guests receive. Shown only when `confirmed` is true, so nothing is promised before you've agreed you can deliver it.
+	guestOffer: {
+		confirmed: false,
+		items: ['The full edited interview', 'Three short clips, when the recording allows', 'A business profile on elevatedestin.com', 'Links and files you can share yourself'],
+	},
 	// Host profiles: { id, name, headline, bio: [paragraphs], image: { src, width, height, alt } }
 	// `name` is optional. Leave it empty and the page shows the headline on its own.
 	hosts: [

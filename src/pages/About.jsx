@@ -39,7 +39,7 @@ export default function About({ crumbs }) {
 
 			<section className="section section--ink" aria-labelledby="divisions-title">
 				<div className="wrap">
-					<SectionHead id="divisions-title" light eyebrow="What we do" title={<>Three divisions. <em>One community.</em></>} />
+					<SectionHead id="divisions-title" light eyebrow="What we do" title={<>{['', 'One division', 'Two divisions', 'Three divisions', 'Four divisions', 'Five divisions'][content.site.divisions.length]}. <em>One community.</em></>} />
 					<ul className="division-list">
 						{content.site.divisions.map((d) => (
 							<li key={d.id}><a href={d.href}><h3>{d.name}</h3><p className="division__line">{d.line}</p><p>{d.text}</p><span className="text-link text-link--light"><span>{d.cta}</span><ArrowRight size={16} aria-hidden="true" /></span></a></li>
