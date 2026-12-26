@@ -2,12 +2,12 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import handler from '../api/consultation.js'
-import { cleanConsultation, consultationNote, createRateLimiter, customFieldValues, deliverConsultation, toLink } from '../server/business/consultation.js'
+import { cleanConsultation, consultationNote, createRateLimiter, customFieldValues, deliverConsultation, toLink, webhookPayload } from '../server/business/consultation.js'
 import { TEXT_CONSENT } from '../src/content/consultation.js'
 
 const NOW = Date.parse('2026-12-28T18:00:00Z')
 const valid = { fullName: 'Sam Rivera', businessName: 'Rivera Roofing', email: 'Sam@Example.com', phone: '(850) 555-0123', website: '@riveraroofing', services: ['ai-automation', 'not-sure'], problem: 'Missed calls', contactMethod: 'text', textConsent: true, page: '/business/', utm: { utm_source: 'instagram', evil: 'x' }, _hp: '', _elapsedMs: 9000 }
-const env = { GHL_PRIVATE_TOKEN: 'secret-token', GHL_LOCATION_ID: 'loc', VERCEL_ENV: 'production' }
+const env = { GHL_PRIVATE_TOKEN: 'secret-token', GHL_LOCATION_ID: 'loc', GHL_BUSINESS_WEBHOOK_URL: 'https://services.leadconnectorhq.com/hooks/loc/webhook-trigger/abc', VERCEL_ENV: 'production' }
 const leadOf = (extra = {}) => cleanConsultation({ ...valid, ...extra }, { now: NOW }).lead
 const FIELD_NAMES = ['Business Services Wanted', 'Business Biggest Problem', 'Business Preferred Contact', 'Business Request Page', 'Business UTM Source', 'Business UTM Medium', 'Business UTM Campaign', 'Business UTM Term', 'Business UTM Content', 'Business Text Consent', 'Business Text Consent Date', 'Business Text Consent Wording']
 
@@ -66,16 +66,21 @@ test('website or Instagram becomes a link only when it is one', () => {
 	for (const v of ['', 'we do not have one', 'javascript:alert(1)']) assert.equal(toLink(v), '')
 })
 
-test('saves the contact first and adds the workflow tag last', async () => {
+test('saves the contact first and starts the workflow webhook last', async () => {
 	const { calls, fetch } = fakeGhl()
 	await deliverConsultation(leadOf(), env, fetch)
-	assert.deepEqual(calls.map((c) => c.path), ['/locations/loc/customFields?model=contact', '/contacts/upsert', '/contacts/c1/tags', '/contacts/c1/notes', '/contacts/c1/tags'])
+	assert.deepEqual(calls.map((c) => c.path), ['/locations/loc/customFields?model=contact', '/contacts/upsert', '/contacts/c1/tags', '/contacts/c1/notes', '/hooks/loc/webhook-trigger/abc'])
 	const upsert = calls[1].body
 	assert.equal(upsert.companyName, 'Rivera Roofing')
 	assert.equal(upsert.customFields.length, FIELD_NAMES.length)
 	assert.ok(upsert.customFields.every((f) => f.id && typeof f.fieldValue === 'string'))
-	assert.deepEqual(calls[2].body.tags, ['elevate-business'])
-	assert.deepEqual(calls.at(-1).body.tags, ['consultation-request'])
+	assert.deepEqual(calls[2].body.tags, ['elevate-business', 'consultation-request'])
+	const hook = calls.at(-1)
+	assert.equal(hook.body.email, 'sam@example.com')
+	assert.equal(hook.body.contactId, 'c1')
+	assert.equal(hook.body.test, 'No')
+	assert.ok(!('Authorization' in hook.headers), 'the token must not go to the webhook')
+	assert.ok(Object.entries(hook.body).every(([k, v]) => /^\w+$/.test(k) && typeof v === 'string'), 'GHL needs flat keys and text values')
 	assert.equal(calls[1].headers.Authorization, 'Bearer secret-token')
 })
 
@@ -85,11 +90,13 @@ test('never replaces tags, changes DND, or erases saved details with blanks', as
 	for (const key of ['tags', 'dnd', 'dndSettings', 'phone', 'website', 'lastName']) assert.ok(!(key in calls[1].body), key)
 })
 
-test('previews are tagged test, and a separate Business sub-account can be set', async () => {
+test('previews are marked as tests, and the webhook never claims consent that was not given', async () => {
 	const { calls, fetch } = fakeGhl()
-	await deliverConsultation(leadOf(), { ...env, VERCEL_ENV: 'preview', GHL_BUSINESS_LOCATION_ID: 'biz' }, fetch)
-	assert.deepEqual(calls[2].body.tags, ['elevate-business', 'test'])
-	assert.equal(calls[1].body.locationId, 'biz')
+	await deliverConsultation(leadOf(), { ...env, VERCEL_ENV: 'preview' }, fetch)
+	assert.deepEqual(calls[2].body.tags, ['elevate-business', 'consultation-request', 'test'])
+	assert.equal(calls.at(-1).body.test, 'Yes')
+	assert.equal(webhookPayload(leadOf(), { contactId: 'c1' }).textConsent, 'Yes')
+	assert.equal(webhookPayload(leadOf({ contactMethod: 'email' }), { contactId: 'c1' }).textConsent, 'No')
 })
 
 test('retries a slow or failing GHL once, but not a bad token', async () => {
@@ -102,13 +109,15 @@ test('retries a slow or failing GHL once, but not a bad token', async () => {
 	const denied = fakeGhl({ fail: () => 401 })
 	await assert.rejects(deliverConsultation(leadOf(), env, denied.fetch), /ghl-fields-401/)
 	assert.equal(denied.calls.length, 1)
-	await assert.rejects(deliverConsultation(leadOf(), {}, down.fetch), /not-configured/)
+	for (const key of ['GHL_PRIVATE_TOKEN', 'GHL_LOCATION_ID', 'GHL_BUSINESS_WEBHOOK_URL']) await assert.rejects(deliverConsultation(leadOf(), { ...env, [key]: '' }, down.fetch), /not-configured/)
+	const hookDown = fakeGhl({ fail: (path) => (path.startsWith('/hooks/') ? 500 : null) })
+	await assert.rejects(deliverConsultation(leadOf(), env, hookDown.fetch), /ghl-webhook-500/)
 })
 
-test('the workflow tag is not added when an earlier step fails or consent cannot be saved', async () => {
+test('the workflow is not started when an earlier step fails or consent cannot be saved', async () => {
 	const noteFails = fakeGhl({ fail: (path) => (path.endsWith('/notes') ? 500 : null) })
 	await assert.rejects(deliverConsultation(leadOf(), env, noteFails.fetch), /ghl-note-500/)
-	assert.ok(!noteFails.calls.some((c) => c.body?.tags?.includes('consultation-request')))
+	assert.ok(!noteFails.calls.some((c) => c.path.startsWith('/hooks/')))
 	const noConsentField = fakeGhl({ fields: FIELD_NAMES.filter((n) => n !== 'Business Text Consent') })
 	await assert.rejects(deliverConsultation(leadOf(), env, noConsentField.fetch), /consent-field-missing/)
 	assert.equal(noConsentField.calls.length, 1)
@@ -142,7 +151,7 @@ test('the API reports failure honestly and logs no personal details or token', a
 		for (const k of Object.keys(env)) if (k in saved) process.env[k] = saved[k]; else delete process.env[k]
 	}
 	assert.ok(logged.length)
-	assert.ok(!/sam|rivera|555|secret-token/i.test(logged.join('\n')), logged.join('\n'))
+	assert.ok(!/sam|rivera|555|secret-token|webhook-trigger/i.test(logged.join('\n')), logged.join('\n'))
 })
 
 test('the rate limit resets after its window', () => {

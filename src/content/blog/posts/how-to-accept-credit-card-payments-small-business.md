@@ -138,7 +138,7 @@ Before you sign anything, ask four questions: How fast are payouts? Is there a c
 
 ## Where Elevate Destin fits
 
-Our [Elevate Business](/business/) team helps Emerald Coast owners with websites, local SEO and the systems behind them. Merchant services are coming soon. Right now you can [request a free processing review](/business/#consultation): we look at how you take payments today and walk you through your options in plain language, with no pressure. If you are curious who we are, read more [about Elevate Destin](/about/).
+Our [Elevate Business](/business/) team helps Emerald Coast owners with websites, local SEO and the systems behind them. Merchant services are available now, and you can [request a free processing review](/business/#consultation): we look at how you take payments today and walk you through your options in plain language, with no pressure. If you are curious who we are, read more [about Elevate Destin](/about/).
 
 ## Frequently asked questions
 

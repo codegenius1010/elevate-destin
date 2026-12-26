@@ -47,7 +47,7 @@ Services list outcomes, not prices. Validation rejects dollar amounts, percentag
 
 ### Consultation form
 
-The form posts to `api/consultation.js`, which saves requests to GoHighLevel. The choices and the texting consent wording live in `src/content/consultation.js`. The GoHighLevel custom field names are in `server/business/consultation.js` and must match the fields in GoHighLevel exactly. The form replaces the Instagram instructions only when `VITE_FORM_ENDPOINT_CONSULTATION` is set at build time.
+The form posts to `api/consultation.js`, which saves the contact in GoHighLevel and then calls the "Business: new request" workflow's Inbound Webhook (`GHL_BUSINESS_WEBHOOK_URL`). That workflow sends the reply and adds the request to the pipeline. If you change the keys in `webhookPayload`, choose a new sample request in the workflow trigger. The choices and the texting consent wording live in `src/content/consultation.js`. The GoHighLevel custom field names are in `server/business/consultation.js` and must match the fields in GoHighLevel exactly. The form replaces the Instagram instructions only when `VITE_FORM_ENDPOINT_CONSULTATION` is set at build time.
 
 ## Forms (`forms.js`)
 

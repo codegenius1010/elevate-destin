@@ -7,11 +7,14 @@ export function Privacy({ crumbs }) {
 	const { site } = content
 	return (
 		<Layout stickyJoin={false}>
-			<PageHero crumbs={crumbs} tone="paper" eyebrow="Privacy" title="Privacy at Elevate Destin" intro="Last updated December 22, 2026" />
+			<PageHero crumbs={crumbs} tone="paper" eyebrow="Privacy" title="Privacy at Elevate Destin" intro="Last updated December 25, 2026" />
 			<section className="section section--paper section--flush-top">
 				<div className="wrap prose">
 					<h2>What we collect</h2>
 					<p>When you send us a podcast guest application, a business consultation request, or a partnership inquiry, we collect the details you enter in the form, such as your name, business, email, optional phone number, and message. We also note the page you submitted from and, if you arrived from one of our campaigns, the campaign tags in the link (UTM parameters).</p>
+					<h2>Business consultation requests</h2>
+					<p>When you request a consultation, we collect your name, business name, email, what you'd like help with and how you'd like to be reached. If you share them, we also collect your phone number, website or Instagram, and what you tell us about your business. We use these details to respond to your request. They are stored in our customer relationship management system, GoHighLevel (LeadConnector).</p>
+					<p>If you ask us to text you, we record your consent, the date and time, and the wording you agreed to. We only text you about your request. Message and data rates may apply, and you can reply STOP at any time to opt out. We do not share your phone number or texting consent with others for their marketing.</p>
 					<h2>Elevate Date Nights priority list</h2>
 					<p>When you join the Date Nights priority list, we collect your name, email, and (if you give it) phone number, the experience you are interested in, and, if you choose to share them, a preferred date and the occasion. We also record that you confirmed you are 21 or older, that you asked us to contact you about availability, whether you opted in to marketing emails, the page you signed up from, and any campaign tags (UTM parameters) in the link that brought you to the site.</p>
 					<p>We use these details to tell you when reservations open and to plan our first dates. Joining the list is not a reservation, and we never ask for payment details on it. We send Date Night offers and news by email only if you checked the separate, optional marketing box, and every marketing email has an unsubscribe link. You can ask us to update or delete your details at any time.</p>

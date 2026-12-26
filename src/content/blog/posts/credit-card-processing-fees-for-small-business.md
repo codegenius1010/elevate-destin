@@ -141,7 +141,7 @@ The statute has not been repealed, though, and how it applies today is a legal q
 
 A review is worth your time when your effective rate is well above your headline rate, when your statement uses tiers, when you see fees you cannot explain, when your volume has changed, or before you renew a lease or contract.
 
-At [Elevate Business](/business/), we help Emerald Coast business owners understand what they pay to accept cards. Our merchant services offering is launching soon, and you can [request a complimentary processing review](/business/#consultation) now. We look at your statement with you, explain each line in plain language, and show you where your options are, with no pressure to switch. We will not promise a number before we have seen your statement.
+At [Elevate Business](/business/), we help Emerald Coast business owners understand what they pay to accept cards. Our merchant services are available now, and you can [request a complimentary processing review](/business/#consultation). We look at your statement with you, explain each line in plain language, and show you where your options are, with no pressure to switch. We will not promise a number before we have seen your statement.
 
 You can also [learn more about Elevate Destin](/about/), meet the local businesses on our [partners page](/partners/), or connect with other owners at our [upcoming events](/events/).
 

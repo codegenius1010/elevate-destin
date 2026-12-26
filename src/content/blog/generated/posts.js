@@ -865,7 +865,7 @@ export default [
 			"https://www.visa.cl/content/dam/VCOM/global/support-legal/documents/merchant-surcharging-considerations-and-requirements.pdf",
 			"https://www.visa.com/en-us/support/business/regulation-fees"
 		],
-		"wordCount": 1980,
+		"wordCount": 1979,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
@@ -2476,7 +2476,7 @@ export default [
 			"https://www.pcisecuritystandards.org/merchants/",
 			"https://www.pcisecuritystandards.org/standards/pci-dss/"
 		],
-		"wordCount": 1956,
+		"wordCount": 1955,
 		"readingMinutes": 9,
 		"h1Count": 0
 	},
