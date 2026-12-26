@@ -1,7 +1,7 @@
 import React from 'react'
 import { Coffee, Mic, Sparkles, Users } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
-import { Breadcrumbs, ButtonLink, Eyebrow, InstagramLink, SectionHead, TextLink, useSite } from '../components/ui.jsx'
+import { Breadcrumbs, ButtonLink, Eyebrow, InstagramLink, PersonCard, SectionHead, TextLink, useSite } from '../components/ui.jsx'
 import { formatDate } from '../content/queries.js'
 
 function EpisodeCard({ ep }) {
@@ -67,16 +67,7 @@ export default function Podcast({ episodes, crumbs }) {
 						<Eyebrow>{podcast.hosts.length > 1 ? 'Your hosts' : 'Your host'}</Eyebrow>
 						<h2 id="hosts-title">{podcast.hosts.length > 1 ? <>Meet the <em>hosts.</em></> : <>Meet the <em>host.</em></>}</h2>
 						<ul className="hosts">
-							{podcast.hosts.map((h) => (
-								<li key={h.id} className="host">
-									{h.image && <div className="host__photo"><img src={h.image.src} width={h.image.width} height={h.image.height} alt={h.image.alt} loading="lazy" /></div>}
-									<div className="host__copy">
-										{h.name && <p className="host__name">{h.name}</p>}
-										<h3>{h.headline}</h3>
-										{h.bio.map((t) => <p key={t}>{t}</p>)}
-									</div>
-								</li>
-							))}
+							{podcast.hosts.map((h) => <li key={h.id}><PersonCard person={h} /></li>)}
 						</ul>
 					</div>
 				</section>

@@ -42,7 +42,7 @@ Add a business only after the interview or feature has actually happened and the
 
 ## Business services (`services.js`)
 
-Each service has a summary, `gets` ("What you get") and `benefits` ("Why it helps"). `serviceGroups` in the same file sets the four groups on `/business/`, their order, and the "Sound familiar?" links. To pause a service, set its `status` to `hidden`: the page, consultation form and structured data all follow.
+Each service has a summary, `gets` ("What you get") and `benefits` ("Why it helps"). `serviceGroups` in the same file sets the four groups on `/business/`, their order, and the "Sound familiar?" links. The bio near the form is `businessLead` in `site.js`. To pause a service, set its `status` to `hidden`: the page, consultation form and structured data all follow.
 
 Services list outcomes, not prices. Validation rejects dollar amounts, percentages and guarantees in service copy, because no pricing has been approved. Don't add claims about merchant services savings or rates, or name a processor, until they are verified in writing. Keep the commission note on that card.
 

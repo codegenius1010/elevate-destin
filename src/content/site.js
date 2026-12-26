@@ -83,6 +83,23 @@ export const site = {
 	],
 }
 
+const aaron = {
+	name: 'Aaron Gendle',
+	image: { src: '/images/podcast-host.webp', width: 304, height: 440, alt: 'Aaron Gendle, smiling, in a gray blazer, dark vest and white shirt' },
+}
+
+// Shown on /business/, just before the FAQ and consultation form.
+export const businessLead = {
+	...aaron,
+	headline: '20 years in tech, now working for local business.',
+	bio: [
+		"I've spent 20 years in technology, from writing software to leading data and AI teams, much of it in insurance and financial services.",
+		"I've connected systems that didn't talk to each other, automated work people were doing by hand, and built AI tools that answer questions and save time.",
+		'Elevate Business brings that experience to local owners, in plain English and at a size that makes sense for you.',
+	],
+	credentials: 'M.S. in Systems Engineering, National University. Big Data and Social Analytics Certificate, MIT.',
+}
+
 export const podcastSettings = {
 	// Working title. Change it here and it updates everywhere.
 	name: 'Beyond the Beach',
@@ -94,15 +111,14 @@ export const podcastSettings = {
 	// `name` is optional. Leave it empty and the page shows the headline on its own.
 	hosts: [
 		{
+			...aaron,
 			id: 'host',
-			name: '',
 			headline: 'A career in tech. A soft spot for a good story.',
 			bio: [
 				"Before this show, I hosted the Daily Authors podcast and interviewed more than 100 authors. I've been on the other side of the page too, writing a book.",
 				"My day job has always been technology. I've spent my entire career in tech and data, and now I specialize in AI and automation.",
 				"Now I'm turning the microphone toward home, to the people building something on the Emerald Coast.",
 			],
-			image: { src: '/images/podcast-host.webp', width: 304, height: 440, alt: 'The podcast host, smiling, in a gray blazer, dark vest and white shirt' },
 		},
 	],
 	// Add platform links once the show is live: { label: 'YouTube', url }

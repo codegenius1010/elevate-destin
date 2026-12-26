@@ -457,6 +457,7 @@ h1 em, h2 em, .h3-size em { font-style: normal; color: var(--lilac-text); }
 .host__copy { max-width: 60ch; font-size: 1.125rem; }
 .host__copy h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
 .host__copy h3 ~ p { margin-top: 16px; }
+.host__copy .host__credentials { font-size: .9375rem; color: var(--muted); }
 .host__name { font-weight: 700; color: var(--lilac-text); margin-bottom: 8px; }
 @media (max-width: 760px) { .host { grid-template-columns: 1fr; } .host__photo { max-width: 360px; } }
 

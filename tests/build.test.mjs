@@ -34,7 +34,14 @@ test('the podcast page introduces the host, with a photo that exists', () => {
 	assert.match(s, /more than 100 authors/)
 	const src = s.match(/class="host__photo"><img src="([^"]+)"/)?.[1]
 	assert.ok(src && existsSync(join(dist, src)), 'host photo missing')
-	assert.doesNotMatch(s, /class="host__name"><\/p>/)
+	assert.match(s, /class="host__name">Aaron Gendle</)
+})
+
+test('the business page introduces Aaron before the consultation form', () => {
+	const s = read('business/index.html')
+	const lead = s.indexOf('id="lead-title"')
+	assert.ok(lead > 0 && lead < s.indexOf('id="consultation"'))
+	assert.match(s, /20 years in technology/)
 })
 
 test('pages are prerendered with real content (not an empty root)', () => {

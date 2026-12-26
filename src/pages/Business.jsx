@@ -1,9 +1,10 @@
 import React, { useId, useState } from 'react'
 import { ArrowRight, Check, Clapperboard, ClipboardCheck, CreditCard, MapPin, Monitor, Plus, Receipt, Server, Sparkles, UserCheck, Users } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
-import { ButtonLink, Eyebrow, PageHero, SectionHead, useSite } from '../components/ui.jsx'
+import { ButtonLink, Eyebrow, PageHero, PersonCard, SectionHead, useSite } from '../components/ui.jsx'
 import { InquiryForm } from '../components/InquiryForm.jsx'
 import { groupServices } from '../content/services.js'
+import { businessLead } from '../content/site.js'
 
 const ICONS = { monitor: Monitor, 'credit-card': CreditCard, clapperboard: Clapperboard, 'map-pin': MapPin, sparkles: Sparkles, server: Server, 'clipboard-check': ClipboardCheck, 'user-check': UserCheck, receipt: Receipt, users: Users }
 
@@ -115,14 +116,22 @@ export default function Business({ services, crumbs }) {
 				</div>
 			</section>
 
-			<section className="section section--paper" aria-labelledby="faq-title">
+			<section className="section section--paper" aria-labelledby="lead-title">
+				<div className="wrap">
+					<Eyebrow>Who's behind it</Eyebrow>
+					<h2 id="lead-title">Meet <em>Aaron.</em></h2>
+					<div className="hosts"><PersonCard person={businessLead} /></div>
+				</div>
+			</section>
+
+			<section className="section section--stone" aria-labelledby="faq-title">
 				<div className="wrap faq">
 					<div><Eyebrow>Good to know</Eyebrow><h2 id="faq-title">Questions, <em>answered.</em></h2></div>
 					<div className="faq__list">{FAQS.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
 				</div>
 			</section>
 
-			<section className="section section--stone" id="consultation" aria-labelledby="consult-title">
+			<section className="section section--paper" id="consultation" aria-labelledby="consult-title">
 				<div className="wrap form-layout">
 					<aside className="form-aside">
 						<Eyebrow>Free consultation</Eyebrow>
