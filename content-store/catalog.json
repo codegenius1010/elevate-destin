@@ -1,9 +1,9 @@
 {
   "catalog_version": 1,
-  "status": "draft",
+  "status": "approved",
   "currency": "USD",
-  "effective_at": null,
-  "authorization_ref": null,
+  "effective_at": "2026-12-26T00:00:00Z",
+  "authorization_ref": "owner-2026-12-26-website-plans-only",
   "plans": [
     { "id": "website-essentials", "monthly": 99, "setup": 0, "from": false, "active": true, "public": true },
     { "id": "website-growth", "monthly": 149, "setup": 0, "from": false, "active": true, "public": true },

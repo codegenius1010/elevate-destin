@@ -65,6 +65,8 @@ Add to **Preview** first, then Production once the tests pass. `VITE_` values ta
 
 Send each form once with your own email. Check the contact, tags, note, opportunity, `formType` and reply. Send the same email from the podcast form and check that no business tag or opportunity is added by it. Then delete the test records.
 
-## Approving website prices
+## Website prices
 
-Prices are in `content-store/catalog.json` with `status: draft`, so the live site says "Request a quote". To publish them, set `status` to `approved`, add an `authorization_ref` (who approved it and when) and a past `effective_at` such as `2027-01-05T00:00:00Z`, then rebuild. Both plans need a price.
+Prices are in `content-store/catalog.json`. The two website plans are approved ($99 and $149 a month, no standard setup fee). The other services in that file have `public: false`: their prices are **not** approved and never reach the website.
+
+To change a price, raise `catalog_version`, update `authorization_ref` (who approved it and when) and `effective_at`, then rebuild. To take prices down, set `status` to `draft`; pages go back to "Request a quote". Customer terms are drafted in [WEBSITE_PLAN_TERMS.md](WEBSITE_PLAN_TERMS.md).

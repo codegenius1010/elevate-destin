@@ -23,3 +23,10 @@ export const PLAN_OPTIONS = [
 	{ value: 'not-sure', label: 'Not sure yet' },
 ]
 export const priceOf = (cat, id) => cat?.prices?.[id] ?? null
+
+/** Lowest website price, and whether setup is $0 on every plan. Null unless every plan has a price. */
+export function websitePricing(cat) {
+	const prices = websitePlans.map((p) => priceOf(cat, p.id))
+	if (!prices.every(Boolean)) return null
+	return { from: Math.min(...prices.map((p) => p.monthly)), noSetup: prices.every((p) => p.setup === 0) }
+}

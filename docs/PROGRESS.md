@@ -7,7 +7,7 @@ Updated 2026-12-26. Branch `website-growth-platform`, which includes `business-p
 | Priority | Item | Where |
 | --- | --- | --- |
 | P0 | Consultation, website request, growth audit and guest forms, delivered to GoHighLevel | `api/`, `server/`, `src/content/forms.js` |
-| P0 | Website plans page, with prices locked until approved | `/business/websites/`, `content-store/catalog.json` |
+| P0 | Website plans page, with approved prices ($99 and $149 a month, no standard setup fee) | `/business/websites/`, `content-store/catalog.json` |
 | P0 | Free growth audit page | `/business/growth-audit/` |
 | P0 | Remote guest application, kept apart from sales | `/podcast/become-a-guest/` |
 | P1 | "Elevate Destin for Business" landing page, own look and menu | `/business/` |
@@ -25,20 +25,26 @@ Updated 2026-12-26. Branch `website-growth-platform`, which includes `business-p
 | --- | --- |
 | Pages, menus, structured data, sitemap | Ready; in Preview only |
 | The four forms | Tested against a stand-in for GoHighLevel. **Never tested against the real account** |
-| Prices | Hidden. Preview can show drafts with `SHOW_DRAFT_PRICING=1` |
+| Website prices | Approved 2026-12-26; go live with the merge. All other service prices stay private |
+| Website plan terms | [Draft](WEBSITE_PLAN_TERMS.md); limits and first term need confirming |
+| Interview materials | [Kit](PODCAST_INTERVIEW_KIT.md) ready; the permission form needs an attorney's review |
 | Calendar booking | Ready for links; none set |
 | Checkout and customer intake | Not built. Needs a billing provider and an approved private intake form |
+| Privacy page | Updated for guest applications, website and audit requests, and referral codes |
 | Directory and episodes | Templates tested with fixtures; nothing published |
 | Elevate OS | File import works. The endpoint is off, and has a mock mode only |
 
-## Owner decisions
+## Decided by the owner, 2026-12-26
 
-1. **Prices:** approve $99 and $149 with no standard setup fee, plus the written scope, update limits and cancellation terms.
-2. **Privacy page:** it should mention guest applications in GoHighLevel, website and audit requests, and referral codes. Not changed. Marketing consent on the guest form waits on this.
-3. **Services to offer now:** the AI receptionist, and dashboards and integrations, are listed as available. Merchant services too; the plan suggests holding it until a processor is approved.
-4. **Guest benefits:** the plan's list of clips and other deliverables is hidden until you confirm you can provide it (`guestOffer` in `site.js`).
-5. **Name and menu:** "Elevate Destin for Business", and Date Nights moving from the main menu to the Events page and footer.
-6. **Later:** billing provider, intake form, durable store and asset host for Elevate OS.
+Website prices · privacy wording · all services stay listed, including the AI receptionist, dashboards and merchant services · guest benefits · "Elevate Destin for Business" · Date Nights in the Events page and footer instead of the main menu.
+
+## Still open
+
+1. **GoHighLevel setup**, which the owner will do later. Until then, all four forms show the Instagram option.
+2. **Website plan terms:** update limits, first term and notice, before the first sale.
+3. **Merge approval.**
+4. **Before signing up a merchant services customer:** a processor agreement, since the page mentions a commission.
+5. **Later:** billing provider, intake form, optional marketing consent on the guest form, durable store and asset host for Elevate OS.
 
 ## Known limits
 
@@ -47,6 +53,6 @@ Updated 2026-12-26. Branch `website-growth-platform`, which includes `business-p
 
 ## Next three tasks
 
-1. Set up GoHighLevel and test each form in Preview.
-2. Decide prices and privacy wording, then approve the merge.
-3. Record and publish the first three guest interviews with their profiles.
+1. Approve the merge (it can happen before GoHighLevel is ready).
+2. Set up GoHighLevel and test each form in Preview.
+3. Record and publish the first three guest interviews, using the interview kit.

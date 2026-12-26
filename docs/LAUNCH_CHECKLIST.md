@@ -17,8 +17,9 @@ Setup steps: [BUSINESS_AND_PODCAST_SETUP.md](BUSINESS_AND_PODCAST_SETUP.md). Ope
 
 - [ ] GoHighLevel fields, pipelines and two workflows built
 - [ ] Variables set in Preview, and one test of each form checked in GoHighLevel
-- [ ] Privacy page wording approved
-- [ ] Website prices and written terms approved (or launch with "Request a quote")
+- [x] Privacy page wording updated
+- [x] Website prices approved
+- [ ] [Website plan terms](WEBSITE_PLAN_TERMS.md) confirmed, before the first sale
 - [ ] Merge approved, variables copied to Production, one live test of each form
 
 **Roll back:** in Vercel, open the previous production deployment and choose Instant Rollback, then revert the merge commit. To turn off only the forms, empty their `VITE_FORM_ENDPOINT_*` variable and redeploy.

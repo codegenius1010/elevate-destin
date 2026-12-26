@@ -125,7 +125,7 @@ export const podcastSettings = {
 	status: 'coming-soon', // 'coming-soon' | 'live'
 	// What guests receive. Shown only when `confirmed` is true, so nothing is promised before you've agreed you can deliver it.
 	guestOffer: {
-		confirmed: false,
+		confirmed: true,
 		items: ['The full edited interview', 'Three short clips, when the recording allows', 'A business profile on elevatedestin.com', 'Links and files you can share yourself'],
 	},
 	// Host profiles: { id, name, headline, bio: [paragraphs], image: { src, width, height, alt } }

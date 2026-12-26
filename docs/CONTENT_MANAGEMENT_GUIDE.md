@@ -44,7 +44,7 @@ Add a business only after the interview or feature has actually happened and the
 
 Each service has a summary, `gets` ("What you get") and `benefits` ("Why it helps"). `serviceGroups` in the same file sets the seven categories on `/business/`, the page each one's details live on, and the "Sound familiar?" links. Page copy for `/business/automation/`, `/business/marketing/`, `/business/websites/` and `/business/growth-audit/` is in `business-pages.js`. The bio near the form is `businessLead` in `site.js`. To pause a service, set its `status` to `hidden`: the page, consultation form and structured data all follow.
 
-Services list outcomes, not prices. Validation rejects dollar amounts, percentages and guarantees in service copy, because no service pricing has been approved. Website plan prices are separate: see [Approving website prices](BUSINESS_AND_PODCAST_SETUP.md#approving-website-prices). Don't add claims about merchant services savings or rates, or name a processor, until they are verified in writing. Keep the commission note on that card.
+Services list outcomes, not prices. Validation rejects dollar amounts, percentages and guarantees in service copy, because no service pricing has been approved. Website plan prices are separate: see [Website prices](BUSINESS_AND_PODCAST_SETUP.md#website-prices). Don't add claims about merchant services savings or rates, or name a processor, until they are verified in writing. Keep the commission note on that card.
 
 ### Business forms
 

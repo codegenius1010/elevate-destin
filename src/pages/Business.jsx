@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { BusinessCta, CategoryCard, Faq, FormSection } from '../components/business.jsx'
 import { ButtonLink, Eyebrow, PageHero, PersonCard, SectionHead, useSite } from '../components/ui.jsx'
+import { websitePricing } from '../content/catalog.js'
 import { businessFaqs } from '../content/business-pages.js'
 import { groupServices } from '../content/services.js'
 import { businessLead } from '../content/site.js'
@@ -21,7 +22,8 @@ const PROMISES = [
 ]
 
 export default function Business({ services, crumbs }) {
-	const { site, podcast } = useSite().content
+	const { site, podcast, catalog } = useSite().content
+	const pricing = websitePricing(catalog)
 	const groups = groupServices(services)
 	return (
 		<Layout section="business" stickyCta={{ href: '#consultation', label: 'Free Consultation' }}>
@@ -54,7 +56,7 @@ export default function Business({ services, crumbs }) {
 				<div className="wrap">
 					<SectionHead id="offers-title" light eyebrow="Two easy first steps" title={<>Start small. <em>See how we work.</em></>} />
 					<div className="offers">
-						<article><h3>A website, looked after for you</h3><p>One page or five, with hosting and standard maintenance included. You approve it before it goes live.</p><ButtonLink href="/business/websites/">Request a Website</ButtonLink></article>
+						<article><h3>A website, looked after for you</h3><p>One page or five, with hosting and standard maintenance included. You approve it before it goes live.{pricing && ` Starting at $${pricing.from} a month${pricing.noSetup ? ', with no setup fee for the standard scope' : ''}.`}</p><ButtonLink href="/business/websites/">Request a Website</ButtonLink></article>
 						<article><h3>A free growth audit</h3><p>A person reviews how you look online and sends you a short, private list of practical suggestions.</p><ButtonLink href="/business/growth-audit/" variant="outline-light">Request a Free Growth Audit</ButtonLink></article>
 					</div>
 				</div>

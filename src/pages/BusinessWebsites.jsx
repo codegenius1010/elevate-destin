@@ -2,7 +2,7 @@ import React from 'react'
 import { Layout } from '../components/Layout.jsx'
 import { BusinessCta, CheckList, Faq, FormSection, NextSteps, ServiceCard } from '../components/business.jsx'
 import { ButtonLink, PageHero, SectionHead } from '../components/ui.jsx'
-import { priceOf, websitePlans } from '../content/catalog.js'
+import { priceOf, websitePlans, websitePricing } from '../content/catalog.js'
 import { websitesPage } from '../content/business-pages.js'
 import { EVENTS } from '../lib/analytics.js'
 
@@ -27,16 +27,14 @@ function PlanCard({ plan, price }) {
 }
 
 export default function BusinessWebsites({ services, catalog, crumbs }) {
-	const priced = Boolean(catalog) && websitePlans.every((p) => priceOf(catalog, p.id))
-	const noSetup = priced && websitePlans.every((p) => priceOf(catalog, p.id).setup === 0)
-	const lowest = priced ? Math.min(...websitePlans.map((p) => priceOf(catalog, p.id).monthly)) : null
+	const pricing = websitePricing(catalog)
 	return (
 		<Layout section="business" stickyCta={{ href: '#request', label: 'Request Your Website' }}>
 			{catalog?.draft && <p className="draft-banner" role="note">Draft prices for review. They aren't approved, and never appear on the live site.</p>}
 			<PageHero
 				crumbs={crumbs} eyebrow="Websites for local business"
-				title={noSetup ? <>A professional website. <em>No upfront development fee.</em></> : <>A professional website, <em>built and looked after for you.</em></>}
-				intro={`A mobile-friendly website with hosting and ongoing standard maintenance${lowest ? `, starting at $${lowest} a month` : ''}. Made for businesses in Destin, 30A and across the Emerald Coast.`}
+				title={pricing?.noSetup ? <>A professional website. <em>No upfront development fee.</em></> : <>A professional website, <em>built and looked after for you.</em></>}
+				intro={`A mobile-friendly website with hosting and ongoing standard maintenance${pricing ? `, starting at $${pricing.from} a month` : ''}. Made for businesses in Destin, 30A and across the Emerald Coast.`}
 			>
 				<div className="actions">
 					<BusinessCta location="websites_hero" href="#request">Request Your Website</BusinessCta>

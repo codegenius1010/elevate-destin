@@ -255,9 +255,18 @@ test('business pages: one H1, short titles, no invented proof, no claims, and a 
 
 test('prices are published only from an approved catalog', () => {
 	const catalog = JSON.parse(readFileSync('content-store/catalog.json', 'utf8'))
-	if (catalog.status === 'approved' || process.env.SHOW_DRAFT_PRICING === '1') return
-	for (const p of BUSINESS_PAGES) assert.ok(!/\$\d/.test(visible(read(`${p}/index.html`))), p)
-	for (const [f, s] of text.filter(([x]) => x.endsWith('.js'))) assert.ok(!/monthly:\s*(99|149|299|599|999)\b/.test(s), `${f} contains draft prices`)
+	if (process.env.SHOW_DRAFT_PRICING === '1') return
+	const shown = catalog.status === 'approved' ? catalog.plans.filter((x) => x.active && x.public) : []
+	const allowed = shown.map((x) => x.monthly)
+	for (const p of BUSINESS_PAGES) for (const [, n] of visible(read(`${p}/index.html`)).replace(/<!-- -->/g, '').matchAll(/\$(\d+)/g)) assert.ok(n === '0' || allowed.includes(+n), `${p} shows $${n}`)
+	const websites = read('business/websites/index.html').replace(/<!-- -->/g, '')
+	for (const n of allowed) assert.ok(websites.includes(`$${n}</strong>`), `$${n} is missing`)
+	// Prices that aren't public never reach the browser files, even once the website plans are approved.
+	const hidden = catalog.plans.filter((x) => !shown.includes(x))
+	for (const [f, s] of text.filter(([x]) => x.endsWith('.js'))) {
+		assert.ok(!hidden.some((x) => new RegExp(`"?${x.id}"?\\s*:\\s*\\{\\s*"?monthly`).test(s)), `${f} contains a private price`)
+		assert.ok(!/monthly"?:\s*(299|599|999)\b/.test(s), `${f} contains a private price`)
+	}
 })
 
 test('test data, store records and internal modules never ship', () => {
