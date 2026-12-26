@@ -28,6 +28,23 @@ test('every page has a unique title, a description, and a canonical URL', () => 
 	}
 })
 
+test('the podcast page introduces the host, with a photo that exists', () => {
+	const s = read('podcast/index.html')
+	assert.match(s, /Meet the <em>host\.<\/em>/)
+	assert.match(s, /more than 100 authors/)
+	const src = s.match(/class="host__photo"><img src="([^"]+)"/)?.[1]
+	assert.ok(src && existsSync(join(dist, src)), 'host photo missing')
+	assert.match(s, /class="host__name">Aaron Gendle</)
+})
+
+test('the business page introduces Aaron before the consultation form', () => {
+	const s = read('business/index.html')
+	const lead = s.indexOf('id="founder-title"')
+	assert.ok(lead > 0 && lead < s.indexOf('id="consultation"'))
+	assert.match(s, /Aaron Gendle/)
+	assert.match(s, /20 years in technology/)
+})
+
 test('pages are prerendered with real content (not an empty root)', () => {
 	assert.match(read('index.html'), /Good People\. <em>Better Connections\.<\/em>/)
 	assert.match(read('events/white-social-2026/index.html'), /Breanne Ponack Photography/)
@@ -156,7 +173,7 @@ test('Organization JSON-LD on every page, and breadcrumbs on inner pages', () =>
 		if (f.endsWith('404.html') || f.includes('white-social' + (process.platform === 'win32' ? '\\' : '/') + 'index')) continue
 		const types = jsonLd(readFileSync(f, 'utf8')).map((d) => d['@type'])
 		assert.ok(types.includes('Organization'), `${f} has no Organization`)
-		if (pagePath(f) !== '/') assert.ok(types.includes('BreadcrumbList'), `${f} has no BreadcrumbList`)
+		if (pagePath(f) !== '/' && pagePath(f) !== '/onboarding/') assert.ok(types.includes('BreadcrumbList'), `${f} has no BreadcrumbList`)
 	}
 })
 
@@ -200,4 +217,101 @@ test('vercel.json keeps the bare domain and /white-social/ redirecting permanent
 	const v = JSON.parse(readFileSync('vercel.json', 'utf8'))
 	assert.ok(v.redirects.some((r) => r.has?.[0]?.value === 'elevatedestin.com' && r.destination.startsWith(SITE) && r.permanent))
 	assert.ok(v.redirects.some((r) => r.source === '/white-social/' && r.destination === '/events/white-social-2026/' && r.permanent))
+})
+
+const BUSINESS_PAGES = ['business', 'business/websites', 'business/automation', 'business/marketing', 'business/growth-audit']
+const visible = (s) => s.replace(/<script[\s\S]*?<\/script>/g, '')
+
+test('every available service is described once, on the page its category links to', async () => {
+	const { services, serviceGroups, serviceUrl } = await import('../src/content/services.js')
+	const s = read('business/index.html')
+	const available = services.filter((x) => x.status === 'available')
+	const ld = jsonLd(s).filter((d) => d['@type'] === 'Service')
+	assert.deepEqual(ld.map((d) => d.name).sort(), available.map((x) => x.title).sort())
+	assert.ok(ld.every((d) => d.provider['@id'] === `${SITE}/#organization` && !d.offers))
+	for (const x of available) {
+		const [page, anchor] = serviceUrl(x.id).split('#')
+		assert.equal(read(`${page}index.html`).split(`id="${anchor}"`).length, 2, x.id)
+	}
+	for (const g of serviceGroups) {
+		assert.ok(s.includes(`id="${g.id}"`), g.id)
+		assert.equal(s.split(`href="#${g.id}"`).length - 1, g.problems.length, g.id)
+	}
+})
+
+test('business pages: one H1, short titles, no invented proof, no claims, and a form on every page', () => {
+	for (const p of BUSINESS_PAGES) {
+		const s = read(`${p}/index.html`)
+		assert.equal(s.match(/<h1/g).length, 1, p)
+		assert.ok(s.match(/<title>([^<]+)</)[1].length <= 60, `${p} title`)
+		const description = s.match(/<meta name="description" content="([^"]+)"/)[1]
+		assert.ok(description.length >= 100 && description.length <= 160, `${p} description: ${description.length}`)
+		assert.match(s, /form-fallback|<form/, p)
+		assert.ok(!/(launching|coming) soon|testimonial|we guarantee|guaranteed/i.test(visible(s)), p)
+		assert.match(s, /property="og:image" content="https:\/\/www\.elevatedestin\.com\/images\/business-og\.jpg"/)
+	}
+	assert.ok(existsSync(join(dist, 'images/business-og.jpg')))
+})
+
+test('prices are published only from an approved catalog', () => {
+	const catalog = JSON.parse(readFileSync('content-store/catalog.json', 'utf8'))
+	if (process.env.SHOW_DRAFT_PRICING === '1') return
+	const shown = catalog.status === 'approved' ? catalog.plans.filter((x) => x.active && x.public) : []
+	const allowed = shown.map((x) => x.monthly)
+	for (const p of BUSINESS_PAGES) for (const [, n] of visible(read(`${p}/index.html`)).replace(/<!-- -->/g, '').matchAll(/\$(\d+)/g)) assert.ok(n === '0' || allowed.includes(+n), `${p} shows $${n}`)
+	const websites = read('business/websites/index.html').replace(/<!-- -->/g, '')
+	for (const n of allowed) assert.ok(websites.includes(`$${n}</strong>`), `$${n} is missing`)
+	// Prices that aren't public never reach the browser files, even once the website plans are approved.
+	const hidden = catalog.plans.filter((x) => !shown.includes(x))
+	for (const [f, s] of text.filter(([x]) => x.endsWith('.js'))) {
+		assert.ok(!hidden.some((x) => new RegExp(`"?${x.id}"?\\s*:\\s*\\{\\s*"?monthly`).test(s)), `${f} contains a private price`)
+		assert.ok(!/monthly"?:\s*(299|599|999)\b/.test(s), `${f} contains a private price`)
+	}
+})
+
+test('test data, store records and internal modules never ship', () => {
+	for (const [f, s] of text) assert.ok(!/(evt|profile|episode|article|authorization|rights)_fixture|fixture-(business|episode)|\(test only\)|authorization_ref|rights_ref|INTEGRATION_MODE|SIGNING_SECRET/i.test(s), f)
+	const state = JSON.parse(read('integration/publication-state.json'))
+	assert.equal(state.schema_version, '1')
+	for (const i of state.items) assert.deepEqual(Object.keys(i).sort(), ['canonical_url', 'content_id', 'revision', 'state', 'type'])
+})
+
+test('the generated copy of Elevate OS content matches the store', async () => {
+	const { createFileStore } = await import('../server/integration/store.js')
+	const { siteEntries } = await import('../server/integration/to-site.js')
+	const { importedBusinesses, importedEpisodes } = await import('../src/content/imported.js')
+	const { businesses, episodes } = siteEntries(createFileStore('content-store').listContent())
+	assert.deepEqual([importedBusinesses, importedEpisodes], [businesses, episodes].map((x) => JSON.parse(JSON.stringify(x))), 'run npm run os -- build')
+})
+
+test('the podcast stays separate from sales, and unconfirmed guest benefits are not promised', async () => {
+	const { podcastSettings } = await import('../src/content/site.js')
+	const s = visible(read('podcast/become-a-guest/index.html'))
+	assert.match(s, /Buying a service never affects|buying a service never affects/)
+	if (!podcastSettings.guestOffer.confirmed) assert.ok(!/Three short clips|What you receive/.test(s))
+	assert.match(s, /30-minute/)
+})
+
+test('the onboarding page is unlisted and collects nothing', () => {
+	const s = read('onboarding/index.html')
+	assert.match(s, /content="noindex/)
+	assert.ok(!/<form|<input/.test(s))
+	assert.ok(!read('sitemap.xml').includes('/onboarding/'))
+})
+
+test('the sticky button and navigation change on the business pages only', () => {
+	const sticky = (p) => read(p).match(/class="mobile-join".*?<\/div>/s)?.[0] ?? ''
+	assert.match(sticky('business/index.html'), /href="#consultation".*Free Consultation/s)
+	for (const p of ['index.html', 'events/index.html', 'partners/index.html', 'about/index.html']) {
+		assert.match(sticky(p), /Join the Community/, p)
+		assert.ok(!read(p).includes('class="biz"'), p)
+	}
+	for (const p of BUSINESS_PAGES) {
+		assert.match(read(`${p}/index.html`), /class="biz"/)
+		assert.match(read(`${p}/index.html`).replace(/<!-- -->/g, ''), /Back to the Elevate Destin community/)
+	}
+})
+
+test('no server secret names or GHL calls reach the browser bundle', () => {
+	for (const [f, s] of text) assert.ok(!/GHL_|leadconnectorhq/.test(s), f)
 })

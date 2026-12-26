@@ -3,11 +3,15 @@ import Home from './pages/Home.jsx'
 import Events from './pages/Events.jsx'
 import EventPage from './pages/EventPage.jsx'
 import Podcast from './pages/Podcast.jsx'
-import PodcastGuest from './pages/PodcastGuest.jsx'
+import PodcastGuest, { guestFaqs } from './pages/PodcastGuest.jsx'
 import Episode from './pages/Episode.jsx'
 import Spotlight from './pages/Spotlight.jsx'
 import BusinessProfile from './pages/BusinessProfile.jsx'
 import Business from './pages/Business.jsx'
+import BusinessAudit from './pages/BusinessAudit.jsx'
+import BusinessService from './pages/BusinessService.jsx'
+import BusinessWebsites from './pages/BusinessWebsites.jsx'
+import Onboarding from './pages/Onboarding.jsx'
 import Partners from './pages/Partners.jsx'
 import About from './pages/About.jsx'
 import { BlogIndex, BlogPost } from './pages/Blog.jsx'
@@ -17,7 +21,9 @@ import {
 	getBusinesses, getEpisodes, getEvent, getGallery, getInitiative, getMedia, getPastEvents,
 	getServices, getUpcomingEvents, isPast, formatDate, getPosts, getCluster,
 } from './content/queries.js'
-import { blogPostingLd, breadcrumbLd, eventLd, faqLd, localBusinessLd, organizationLd, packageServiceLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
+import { auditPage, businessFaqs, servicePages, websitesPage } from './content/business-pages.js'
+import { groupServices } from './content/services.js'
+import { blogPostingLd, breadcrumbLd, businessServicesLd, eventLd, faqLd, localBusinessLd, organizationLd, packageServiceLd, podcastEpisodeLd, videoLd, websiteLd } from './lib/seo.js'
 
 const isBookable = (mode, status) => mode === 'live' && status === 'live'
 
@@ -30,6 +36,8 @@ export const normalizePath = (p) => {
 }
 
 const HOME = { label: 'Home', href: '/' }
+const BIZ = { label: 'For Business', href: '/business/' }
+const businessImageAlt = 'Elevate Destin for Business: More customers. Less work. Smarter growth.'
 
 export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	const path = normalizePath(rawPath)
@@ -110,9 +118,10 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	if (path === '/podcast/become-a-guest/') {
 		const c = crumbs({ label: 'Podcast', href: '/podcast/' }, { label: 'Become a guest', href: path })
 		return page(PodcastGuest, { crumbs: c }, {
-			title: `Be a Guest on ${podcast.name} | Destin Business Owners & Entrepreneurs`,
-			description: `Apply to be a guest on ${podcast.name}, the Elevate Destin podcast spotlighting local business owners and entrepreneurs on the Emerald Coast. Free to apply, no purchase required.`,
+			title: `Be a Podcast Guest in Destin, FL | ${podcast.name}`,
+			description: `Apply to be a guest on ${podcast.name}: a free, 30-minute remote video interview for Destin and Emerald Coast business owners. No purchase needed.`,
 			crumbs: c,
+			jsonLd: [faqLd(guestFaqs)],
 		})
 	}
 
@@ -151,7 +160,8 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 		const b = getBusinesses(content, opts).find((x) => x.slug === m[1])
 		if (b) {
 			const c = crumbs({ label: 'Local Spotlight', href: '/local-spotlight/' }, { label: b.name, href: path })
-			return page(BusinessProfile, { b, episodes: getEpisodes(content, opts).filter((e) => (b.episodes ?? []).includes(e.slug) || e.business?.profile === b.slug), crumbs: c }, {
+			const related = getBusinesses(content, opts).filter((x) => x.slug !== b.slug && !x.sponsored && (x.category === b.category || x.city === b.city)).slice(0, 3)
+			return page(BusinessProfile, { b, related, episodes: getEpisodes(content, opts).filter((e) => (b.episodes ?? []).includes(e.slug) || e.business?.profile === b.slug), crumbs: c }, {
 				title: b.seo?.title ?? `${b.name}, ${b.city} | Local Spotlight`,
 				description: b.seo?.description ?? b.description,
 				image: b.cover,
@@ -163,17 +173,55 @@ export function resolveRoute(rawPath, content, { now, includeDrafts = false }) {
 	}
 
 	if (path === '/business/') {
-		const c = crumbs({ label: 'Business Solutions', href: path })
+		const c = crumbs({ label: 'For Business', href: path })
 		return page(Business, { services: getServices(content), crumbs: c }, {
-			title: `Destin Website Design, Social Media & Local SEO | Elevate Business`,
-			description: 'Website development, social media marketing, local SEO, payment processing, and AI automation for Destin and Emerald Coast businesses. Request a free business growth consultation.',
+			title: 'Destin Web Design, Local SEO & Automation | Elevate',
+			description: 'Websites, local SEO, social media and automated follow-up for Destin, 30A and Emerald Coast businesses. Request a free growth consultation.',
+			image: '/images/business-og.jpg',
+			imageAlt: businessImageAlt,
 			crumbs: c,
-			jsonLd: [{
-				'@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'Elevate Business by Elevate Destin', url: `${site.url}/business/`,
-				areaServed: site.areaServed.map((n) => ({ '@type': 'Place', name: `${n}, FL` })), parentOrganization: { '@id': `${site.url}/#organization` },
-				hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Business services', itemListElement: getServices(content).map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title, description: s.summary } })) },
-			}],
+			jsonLd: [...businessServicesLd(site, getServices(content)), faqLd(businessFaqs)],
 		})
+	}
+
+	if (path === '/business/websites/') {
+		const c = crumbs(BIZ, { label: 'Websites', href: path })
+		const services = groupServices(getServices(content)).find((g) => g.id === 'web')?.services ?? []
+		return page(BusinessWebsites, { services, catalog: content.catalog, crumbs: c }, {
+			title: 'Small Business Websites in Destin, FL | Elevate',
+			description: 'Mobile-friendly websites for Destin, 30A and Emerald Coast businesses, with hosting and standard maintenance included. Compare two simple plans.',
+			image: '/images/business-og.jpg', imageAlt: businessImageAlt,
+			crumbs: c,
+			jsonLd: [...businessServicesLd(site, services), faqLd(websitesPage.faqs)],
+		})
+	}
+
+	if (path === '/business/growth-audit/') {
+		const c = crumbs(BIZ, { label: 'Free growth audit', href: path })
+		return page(BusinessAudit, { crumbs: c }, {
+			title: 'Free Online Business Audit in Destin, FL | Elevate',
+			description: 'A person reviews your website, local search presence and reviews, then sends you practical suggestions. Free and private for Emerald Coast businesses.',
+			image: '/images/business-og.jpg', imageAlt: businessImageAlt,
+			crumbs: c,
+			jsonLd: [faqLd(auditPage.faqs)],
+		})
+	}
+
+	const servicePage = Object.values(servicePages).find((p) => p.path === path)
+	if (servicePage) {
+		const c = crumbs(BIZ, { label: servicePage.crumb, href: path })
+		const groups = groupServices(getServices(content)).filter((g) => servicePage.groups.includes(g.id)).sort((a, b) => servicePage.groups.indexOf(a.id) - servicePage.groups.indexOf(b.id))
+		const articles = servicePage.articles.map((s) => getPosts(content, now, opts).find((p) => p.slug === s)).filter(Boolean)
+		return page(BusinessService, { page: servicePage, groups, articles, crumbs: c }, {
+			...servicePage.seo,
+			image: '/images/business-og.jpg', imageAlt: businessImageAlt,
+			crumbs: c,
+			jsonLd: [...businessServicesLd(site, groups.flatMap((g) => g.services)), faqLd(servicePage.faqs)],
+		})
+	}
+
+	if (path === '/onboarding/') {
+		return page(Onboarding, { crumbs: crumbs(BIZ, { label: 'New customers', href: path }) }, { title: `New Customer Checklist | ${site.name}`, description: 'What to have ready before your private intake form arrives, and how to share access safely.', noindex: true })
 	}
 
 	if (path === '/partners/') {
@@ -300,11 +348,15 @@ export function listRoutes(content, now) {
 		...getUpcomingEvents(content, now).map((e) => ({ path: `/events/${e.slug}/`, priority: '0.8' })),
 		...getPastEvents(content, now).map((e) => ({ path: `/events/${e.slug}/`, priority: '0.7' })),
 		{ path: '/podcast/', priority: '0.8' },
-		{ path: '/podcast/become-a-guest/', priority: '0.6' },
+		{ path: '/podcast/become-a-guest/', priority: '0.8' },
 		...getEpisodes(content).map((e) => ({ path: `/podcast/${e.slug}/`, priority: '0.7', lastmod: e.publishedAt })),
 		{ path: '/local-spotlight/', priority: '0.6', sitemap: getBusinesses(content).length > 0 },
 		...getBusinesses(content).map((b) => ({ path: `/local-spotlight/${b.slug}/`, priority: '0.6' })),
-		{ path: '/business/', priority: '0.7' },
+		{ path: '/business/', priority: '0.9' },
+		{ path: '/business/websites/', priority: '0.8' },
+		{ path: '/business/growth-audit/', priority: '0.8' },
+		...Object.values(servicePages).map((p) => ({ path: p.path, priority: '0.8' })),
+		{ path: '/onboarding/', sitemap: false },
 		{ path: '/partners/', priority: '0.5' },
 		{ path: '/about/', priority: '0.6' },
 		{ path: '/blog/', priority: '0.7', sitemap: getPosts(content, now).length > 0 },

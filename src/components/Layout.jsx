@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
-import { Instagram, Menu, X } from 'lucide-react'
-import { JoinButton, useSite } from './ui.jsx'
+import { ArrowLeft, Instagram, Menu, X } from 'lucide-react'
+import { ButtonLink, JoinButton, useSite } from './ui.jsx'
+import { BusinessCta } from './business.jsx'
 import { EVENTS } from '../lib/analytics.js'
 
 function Brand({ onDark = true }) {
@@ -12,12 +13,16 @@ function Brand({ onDark = true }) {
 }
 
 function isActive(path, href) {
+	if (href.includes('#')) return false // a section of a page, not a page
 	return href === '/' ? path === '/' : path.startsWith(href)
 }
 
-function Header() {
+function Header({ business }) {
 	const { content, path } = useSite()
-	const nav = content.site.navigation.filter((n) => n.visible)
+	const nav = business ? content.site.businessNavigation : content.site.navigation.filter((n) => n.visible)
+	const cta = (location, className) => business
+		? <BusinessCta location={location} className={className} href={path === '/business/' || path === '/business/automation/' || path === '/business/marketing/' ? '#consultation' : '/business/#consultation'}>Free Consultation</BusinessCta>
+		: <JoinButton className={className} location={location} />
 	const [open, setOpen] = useState(false)
 	const toggleRef = useRef(null)
 
@@ -37,14 +42,16 @@ function Header() {
 
 	return (
 		<header className="site-header">
+			{business && <div className="community-bar"><div className="wrap"><a href="/"><ArrowLeft size={14} aria-hidden="true" />Back to the {content.site.name} community</a></div></div>}
 			<div className="wrap site-header__inner">
 				<Brand />
+				{business && <a className="division-label" href="/business/">For Business</a>}
 				<nav className="site-nav" aria-label="Main">
 					<ul>
-						{nav.map((n) => <li key={n.href}><a href={n.href} {...(isActive(path, n.href) ? { 'aria-current': 'page' } : {})}>{n.label}</a></li>)}
+						{nav.map((n) => <li key={n.href}><a href={n.href} className={n.highlight ? 'site-nav__highlight' : undefined} {...(isActive(path, n.href) ? { 'aria-current': 'page' } : {})}>{n.label}</a></li>)}
 					</ul>
 				</nav>
-				<JoinButton className="site-header__cta" location="header" />
+				{cta('header', 'site-header__cta')}
 				<button
 					ref={toggleRef}
 					type="button"
@@ -64,7 +71,7 @@ function Header() {
 						{nav.map((n) => <li key={n.href}><a href={n.href} {...(isActive(path, n.href) ? { 'aria-current': 'page' } : {})} onClick={() => setOpen(false)}>{n.label}</a></li>)}
 					</ul>
 				</nav>
-				<JoinButton location="mobile_menu" className="btn--block" />
+				{cta('mobile_menu', 'btn--block')}
 			</div>
 		</header>
 	)
@@ -114,7 +121,11 @@ function Footer() {
 						<div>
 							<h2>Business</h2>
 							<ul>
-								<li><a href="/business/">Business Solutions</a></li>
+								<li><a href="/business/">{site.businessBrand}</a></li>
+								<li><a href="/business/websites/">Websites</a></li>
+								<li><a href="/business/automation/">AI and automation</a></li>
+								<li><a href="/business/marketing/">Marketing and local SEO</a></li>
+								<li><a href="/business/growth-audit/">Free growth audit</a></li>
 								<li><a href="/business/#consultation">Free consultation</a></li>
 								<li><a href="/partners/">Partners and sponsors</a></li>
 							</ul>
@@ -130,14 +141,34 @@ function Footer() {
 	)
 }
 
-export function Layout({ children, stickyJoin = true }) {
+/** The mobile sticky button. By default it's "Join the Community"; `cta` ({ label, href }) replaces it, and hides while its on-page target is visible. */
+function StickyButton({ cta }) {
+	const [hidden, setHidden] = useState(false)
+	const target = cta?.href.startsWith('#') ? cta.href.slice(1) : null
+	useEffect(() => {
+		const el = target && document.getElementById(target)
+		if (!el || !('IntersectionObserver' in window)) return
+		const io = new IntersectionObserver(([entry]) => setHidden(entry.isIntersecting))
+		io.observe(el)
+		return () => io.disconnect()
+	}, [target])
 	return (
-		<>
+		<div className="mobile-join" hidden={hidden}>
+			{cta ? <ButtonLink href={cta.href} className="btn--block">{cta.label}</ButtonLink> : <JoinButton location="sticky_mobile" className="btn--block" />}
+		</div>
+	)
+}
+
+/** `section="business"` switches to the business navigation and colors. */
+export function Layout({ children, stickyJoin = true, stickyCta, section }) {
+	const business = section === 'business'
+	return (
+		<div className={business ? 'biz' : undefined}>
 			<a className="skip-link" href="#main">Skip to content</a>
-			<Header />
+			<Header business={business} />
 			<main id="main" tabIndex={-1}>{children}</main>
 			<Footer />
-			{stickyJoin && <div className="mobile-join"><JoinButton location="sticky_mobile" className="btn--block" /></div>}
-		</>
+			{stickyJoin && <StickyButton cta={stickyCta} />}
+		</div>
 	)
 }

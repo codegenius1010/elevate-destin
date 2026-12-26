@@ -1,6 +1,7 @@
 import React from 'react'
 import { Store } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
+import { FilterableList } from '../components/FilterableList.jsx'
 import { ButtonLink, PageHero, SectionHead, useSite } from '../components/ui.jsx'
 import { categoryLabel } from '../content/queries.js'
 
@@ -24,8 +25,12 @@ export default function Spotlight({ businesses, crumbs }) {
 	const { content } = useSite()
 	// Only categories that actually have published profiles are shown. No empty category pages.
 	const used = content.spotlightCategories.filter((c) => businesses.some((b) => b.category === c.id))
-	const featured = businesses.filter((b) => b.featured)
-	const rest = businesses.filter((b) => !b.featured)
+	// Neutral A to Z order. Paid placements are never mixed in: they have their own labeled section.
+	const byName = (a, b) => a.name.localeCompare(b.name)
+	const editorial = businesses.filter((b) => !b.sponsored).sort(byName)
+	const sponsored = businesses.filter((b) => b.sponsored).sort(byName)
+	const items = (list) => list.map((b) => ({ key: b.slug, category: b.category, city: b.city, text: [b.name, b.description, b.city, b.serviceArea, b.owner?.name, categoryLabel(content, b.category), ...(b.offerings ?? [])].join(' '), node: <BusinessCard b={b} /> }))
+	const list = { noun: { one: 'business', many: 'businesses' }, categoryLabel: (id) => categoryLabel(content, id) }
 	return (
 		<Layout>
 			<PageHero crumbs={crumbs} eyebrow="Elevate Media · Local Spotlight" title={<>Emerald Coast businesses, <em>and the people behind them.</em></>} intro="Editorial features on the local business owners and entrepreneurs who give Destin, 30A, and the Emerald Coast their character." />
@@ -34,7 +39,9 @@ export default function Spotlight({ businesses, crumbs }) {
 				<section className="section section--paper" aria-labelledby="profiles-title">
 					<div className="wrap">
 						<SectionHead id="profiles-title" eyebrow="Featured" title="In the spotlight" intro={used.length > 1 ? `Featuring ${used.map((c) => c.label.toLowerCase()).join(', ')}.` : undefined} />
-						<ul className="card-grid">{[...featured, ...rest].map((b) => <li key={b.slug}><BusinessCard b={b} /></li>)}</ul>
+						{editorial.length > 0 && <FilterableList {...list} items={items(editorial)} />}
+						{sponsored.length > 0 && <div className="sponsored-list"><h2 className="h3-size">Sponsored listings</h2><FilterableList {...list} items={items(sponsored)} /></div>}
+						<div className="cta-row"><p className="h3-size">Know a local owner with a great story?</p><ButtonLink href="/podcast/become-a-guest/" variant="ink">Get Featured, Free</ButtonLink></div>
 						<p className="fine-print">Spotlights are editorial unless marked "Sponsored." Sponsored placements are paid and always labeled.</p>
 					</div>
 				</section>

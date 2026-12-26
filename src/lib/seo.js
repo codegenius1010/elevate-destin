@@ -1,5 +1,7 @@
 // Builds the <head> markup for each prerendered page, plus JSON-LD helpers.
 
+import { serviceUrl } from '../content/services.js'
+
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const abs = (site, path) => (path && /^https?:/.test(path) ? path : `${site.url}${path ?? ''}`)
 
@@ -190,6 +192,18 @@ export function packageServiceLd(site, pkg, bookable) {
 			: offer({ name: pkg.name, price: pkg.price }),
 	}
 }
+
+/** Business services, one Service each. No prices, ratings, or reviews. */
+export const businessServicesLd = (site, services) => services.map((s) => ({
+	'@context': 'https://schema.org',
+	'@type': 'Service',
+	'@id': `${site.url}${serviceUrl(s.id)}`,
+	name: s.title,
+	description: s.summary,
+	url: `${site.url}${serviceUrl(s.id)}`,
+	provider: { '@id': `${site.url}/#organization` },
+	areaServed: site.areaServed.map((name) => ({ '@type': 'Place', name: `${name}, FL` })),
+}))
 
 /** FAQPage data. Google shows FAQ rich results only for some sites, but the markup still describes the page. */
 export const faqLd = (faqs) => !faqs?.length ? null : ({

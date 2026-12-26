@@ -1,0 +1,30 @@
+{
+  "schema_version": "1",
+  "event_id": "evt_fixture_006",
+  "event_type": "catalog.approved.v1",
+  "occurred_at": "2026-12-26T12:00:00Z",
+  "catalog": {
+    "catalog_version": 2,
+    "currency": "USD",
+    "effective_at": "2026-12-26T12:00:00Z",
+    "authorization_ref": "approval_fixture_004",
+    "plans": [
+      {
+        "id": "website-essentials",
+        "monthly": 11,
+        "setup": 0,
+        "from": false,
+        "active": true,
+        "public": true
+      },
+      {
+        "id": "website-growth",
+        "monthly": 22,
+        "setup": 0,
+        "from": false,
+        "active": true,
+        "public": true
+      }
+    ]
+  }
+}

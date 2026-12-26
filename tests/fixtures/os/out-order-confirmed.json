@@ -1,0 +1,13 @@
+{
+  "schema_version": "1",
+  "event_id": "evt_fixture_103",
+  "event_type": "customer.order.confirmed.v1",
+  "occurred_at": "2026-12-26T12:00:00Z",
+  "order": {
+    "order_ref": "order_fixture_001",
+    "customer_ref": "contact_fixture_001",
+    "catalog_version": 2,
+    "plan_id": "website-growth",
+    "status": "confirmed"
+  }
+}

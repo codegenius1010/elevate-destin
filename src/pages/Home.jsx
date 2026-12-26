@@ -1,14 +1,12 @@
 import React from 'react'
-import { ArrowRight, Camera, Clapperboard, CreditCard, MapPin, Mic, Music, Sparkles, Monitor, Store } from 'lucide-react'
+import { ArrowRight, Camera, Mic, Music, Store } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { ButtonLink, Eyebrow, InstagramLink, JoinButton, Picture, SectionHead, TextLink, useSite } from '../components/ui.jsx'
 import { ImpactBlock, NoUpcoming, UpcomingFeature } from '../components/events.jsx'
 import { VideoCard } from '../components/Video.jsx'
+import { CheckList } from '../components/business.jsx'
 import { formatDate } from '../content/queries.js'
-
-const SERVICE_ICONS = { monitor: Monitor, 'credit-card': CreditCard, clapperboard: Clapperboard, 'map-pin': MapPin, sparkles: Sparkles }
-// The five services previewed on the homepage; the full list lives on /business/.
-const HOME_SERVICES = ['websites', 'merchant-services', 'social-media', 'local-seo', 'ai-automation']
+import { groupServices } from '../content/services.js'
 
 export default function Home({ upcoming, recap, initiative, businesses, services }) {
 	const { content } = useSite()
@@ -29,6 +27,7 @@ export default function Home({ upcoming, recap, initiative, businesses, services
 						<JoinButton location="hero" />
 						<ButtonLink href="/events/" variant="outline-light">Explore Events</ButtonLink>
 					</div>
+					<p className="hero__business">Own a local business? <a href="/business/" data-track="business_cta_click" data-track-location="home_hero">See how we help you grow<ArrowRight size={16} aria-hidden="true" /></a></p>
 				</div>
 				<p className="wrap hero__credit">Photo from The White Social · {recap?.photographer?.name ?? ''}</p>
 			</section>
@@ -154,17 +153,13 @@ export default function Home({ upcoming, recap, initiative, businesses, services
 			<section className="section section--paper section--tight" aria-labelledby="business-title">
 				<div className="wrap business-teaser">
 					<div>
-						<Eyebrow>Elevate Business</Eyebrow>
+						<Eyebrow>{site.businessBrand}</Eyebrow>
 						<h2 id="business-title" className="h3-size">Growing a local business? <em>We can help.</em></h2>
 						<p>Practical marketing, technology, and customer-experience help for Emerald Coast businesses, from people who know the community.</p>
-						<ButtonLink href="/business/#consultation" variant="ink">Request a Free Business Growth Consultation</ButtonLink>
+						<ButtonLink href="/business/" variant="ink" data-track="business_cta_click" data-track-location="home_business">Grow Your Business</ButtonLink>
+						<div className="business-teaser__links"><TextLink href="/business/websites/">Request a website</TextLink><TextLink href="/business/growth-audit/">Get a free growth audit</TextLink></div>
 					</div>
-					<ul className="service-list">
-						{services.filter((s) => HOME_SERVICES.includes(s.id)).map((s) => {
-							const Icon = SERVICE_ICONS[s.icon]
-							return <li key={s.id}><Icon size={22} strokeWidth={1.6} aria-hidden="true" /><span><strong>{s.title}</strong>{s.status === 'coming-soon' && <em> · launching soon</em>}</span></li>
-						})}
-					</ul>
+					<CheckList className="tick-list tick-list--lined" items={groupServices(services).map((g) => g.title)} />
 				</div>
 			</section>
 

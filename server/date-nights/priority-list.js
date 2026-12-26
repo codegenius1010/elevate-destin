@@ -105,17 +105,20 @@ export async function deliverLead(lead, env = process.env, fetchImpl = fetch) {
 				firstName: lead.firstName, lastName: lead.lastName, name: lead.fullName, email: lead.email,
 				...(lead.phone ? { phone: lead.phone } : {}),
 				source: 'Website: Date Nights priority list',
-				tags: leadTags(lead),
+				// No `tags` here: upsert would replace the contact's existing tags, such as those from a business request.
 			}),
 		})
 		if (!res.ok) throw new Error(`ghl-upsert-${res.status}`)
 		const data = await res.json().catch(() => ({}))
 		const id = data?.contact?.id
-		if (id) {
-			// The contact exists at this point; a failed note is logged, not shown to the visitor.
-			const note = await fetchImpl(`${GHL_API}/contacts/${encodeURIComponent(id)}/notes`, { method: 'POST', headers, body: JSON.stringify({ body: leadNote(lead) }) })
-			if (!note.ok) console.error(`priority-list: note failed with status ${note.status}`)
-		}
+		if (!id) throw new Error('ghl-upsert-no-contact')
+		const contact = `${GHL_API}/contacts/${encodeURIComponent(id)}`
+		// Tags put the contact in the Date Nights segment, so the sign-up isn't complete without them.
+		const tagged = await fetchImpl(`${contact}/tags`, { method: 'POST', headers, body: JSON.stringify({ tags: leadTags(lead) }) })
+		if (!tagged.ok) throw new Error(`ghl-tags-${tagged.status}`)
+		// The sign-up is saved at this point; a failed note is logged, not shown to the visitor.
+		const note = await fetchImpl(`${contact}/notes`, { method: 'POST', headers, body: JSON.stringify({ body: leadNote(lead) }) })
+		if (!note.ok) console.error(`priority-list: note failed with status ${note.status}`)
 		return 'api'
 	}
 	if (env.GHL_WEBHOOK_URL) {

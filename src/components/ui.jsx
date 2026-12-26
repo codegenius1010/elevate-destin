@@ -11,6 +11,22 @@ export function Eyebrow({ children, light = false }) {
 	return <p className={`eyebrow${light ? ' eyebrow--light' : ''}`}><span aria-hidden="true" />{children}</p>
 }
 
+/** Photo and first-person bio: the podcast host and the founder of the business side. */
+export function PersonCard({ person }) {
+	const { name, headline, bio, image, credentials } = person
+	return (
+		<div className="host">
+			{image && <div className="host__photo"><img src={image.src} width={image.width} height={image.height} alt={image.alt} loading="lazy" /></div>}
+			<div className="host__copy">
+				{name && <p className="host__name">{name}</p>}
+				<h3>{headline}</h3>
+				{bio.map((t) => <p key={t}>{t}</p>)}
+				{credentials && <p className="host__credentials">{credentials}</p>}
+			</div>
+		</div>
+	)
+}
+
 export function SectionHead({ eyebrow, title, intro, light, id, align = 'split', as: H = 'h2' }) {
 	return (
 		<div className={`section-head section-head--${align}`}>
@@ -47,7 +63,7 @@ export function InstagramLink({ location, className = 'text-link', label }) {
 	const { handle, profileUrl } = content.site.instagram
 	return (
 		<a className={className} href={profileUrl} target="_blank" rel="noopener noreferrer" data-track={EVENTS.INSTAGRAM} data-track-location={location}>
-			<Instagram size={17} aria-hidden="true" /><span>{label ?? `@${handle}`}</span><span className="sr-only"> on Instagram (opens in a new tab)</span>
+			<Instagram size={17} aria-hidden="true" /><span>{label ?? `@${handle}`}</span><span className="sr-only">{/instagram/i.test(label ?? '') ? '' : ' on Instagram'} (opens in a new tab)</span>
 		</a>
 	)
 }

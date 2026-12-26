@@ -3,6 +3,7 @@ import { ExternalLink, Headphones } from 'lucide-react'
 import { Layout } from '../components/Layout.jsx'
 import { Breadcrumbs, ButtonLink, Eyebrow, SectionHead, useSite } from '../components/ui.jsx'
 import { VideoCard, YouTubeEmbed } from '../components/Video.jsx'
+import { ShareButton } from '../components/ShareButton.jsx'
 import { categoryLabel, formatDate } from '../content/queries.js'
 import { track, EVENTS } from '../lib/analytics.js'
 
@@ -27,6 +28,7 @@ export default function Episode({ ep, business, related, crumbs }) {
 							{ep.durationMinutes ? ` · ${ep.durationMinutes} min` : ''}
 							{ep.business?.category ? ` · ${categoryLabel(content, ep.business.category)}` : ''}
 						</p>
+						{ep.sponsored && <p className="badge badge--coral">Sponsored episode</p>}
 					</div>
 					{ep.guest.photo && <img className="episode-hero__photo" src={ep.guest.photo} alt={ep.guest.name} width="480" height="600" />}
 				</div>
@@ -71,8 +73,13 @@ export default function Episode({ ep, business, related, crumbs }) {
 								<ul className="link-list">{ep.clips.map((c) => <li key={c.url}><a href={c.url} target="_blank" rel="noopener noreferrer">{c.title} <ExternalLink size={14} aria-hidden="true" /></a></li>)}</ul>
 							</>
 						)}
+						<ShareButton title={ep.title} kind="episode" />
 					</aside>
 				</div>
+			</section>
+
+			<section className="section section--paper section--tight">
+				<div className="wrap split-cta"><p className="h3-size">Know someone we should talk to, or have a story yourself?</p><ButtonLink href="/podcast/become-a-guest/" variant="ink">Apply to Be a Guest</ButtonLink></div>
 			</section>
 
 			{related.length > 0 && (
